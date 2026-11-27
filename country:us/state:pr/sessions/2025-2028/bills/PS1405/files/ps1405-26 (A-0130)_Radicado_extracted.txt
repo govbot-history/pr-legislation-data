@@ -1,0 +1,1140 @@
+Title: 
+Official Title: 
+Source: versions - Radicado
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+A-130
+GOBIERNO DE PUERTO RICO
+20ma.Asamblea 4ta. Sesión
+Legislativa Ordinaria
+SENADO DE PUERTO RICO
+P. del S. 1405
+20 de agosto de 2026
+Presentado por los señores Rivera Schatz, Ríos Santiago, la señora Jiménez Santoni, los
+señores Matías Rosario, Morales Rodríguez, la señora Barlucea Rodríguez, los señores Colón
+La Santa, González López, las señoras Padilla Alvelo, Moran Trinidad, Pérez Soto, el señor
+Reyes Berríos, la señora Román Rodríguez, los señores Rosa Ramos, Sánchez Álvarez, Santos
+Ortiz, las señoras Soto Aguilú, Soto Tolentino, y el señor Toledo López
+Referido a la Comisión de Gobierno
+LEY
+Para establecer el Programa C‑PACE en Puerto Rico; crear un marco regulatorio para la
+implementación de este programa innovador de financiamiento privado; autorizar
+la imposición especial voluntaria como mecanismo de repago para el
+financiamiento de mejoras permanentes cualificadas en propiedades elegibles;
+ordenar la creación de las Guías del Programa; y para otros fines relacionados.
+EXPOSICIÓN DE MOTIVOS
+Uno de los obstáculos principales al desarrollo económico de Puerto Rico es la
+ausencia de alternativas de financiamiento más allá de las estructuras comerciales
+tradicionales y los fondos federales. La liquidación del Banco Gubernamental de
+Fomento para Puerto Rico causó la desaparición de una fuente de financiamiento
+público caracterizada por su flexibilidad y capacidad de responder a las necesidades
+particulares del País. Ante esta realidad, es el deber ineludible de esta Asamblea
+Legislativa identificar mecanismos innovadores de financiamiento de éxito
+comprobado, adaptarlos a nuestro marco legal y, de ese modo, ampliar las alternativas
+disponibles para fomentar el desarrollo económico de Puerto Rico.
+
+2
+Como parte del ejercicio de este deber, la Asamblea Legislativa ha adoptado
+medidas dirigidas a viabilizar herramientas de financiamiento innovadoras, entre ellas
+la inclusión de la última sección de la Ley 60-2019, según enmendada, estableciendo el
+Programa de Zonas de Oportunidad en consonancia con la legislación federal
+recientemente extendida, así como la aprobación de las Leyes 157-2014 y 36-2023, que
+incorporan el programa utilizado con gran éxito en los estados de Estados Unidos
+conocido como “tax increment financing” o “TIF” para impulsar el desarrollo del
+Distrito del Centro de Convenciones de Puerto Rico y el redesarrollo de Roosevelt
+Roads, respectivamente.
+En este contexto, el programa conocido en los Estados Unidos como el
+Commercial Property Assessed Clean Energy (“C￼PACE”, por sus siglas en inglés)
+constituye un mecanismo innovador de financiamiento desarrollado en los Estados
+Unidos, que permite a los propietarios comerciales, industriales, agrícolas y
+residenciales multifamiliares acceder a financiamiento de bajo costo y largo plazo para
+el desarrollo de proyectos de mejoras permanentes cualificadas que fomenten la
+eficiencia energética, energía renovable, conservación de agua, protección ante
+huracanes, resiliencia, y el cumplimiento con el American with Disabilities Act (“ADA”).
+El programa C-PACE ha sido implementado exitosamente en sobre 37 estados
+y en el Distrito de Columbia, y goza de amplio reconocimiento a nivel nacional como un
+mecanismo efectivo para el financiamiento de infraestructura sustentable. Inclusive, la
+Agencia para la Protección Ambiental federal (“EPA” por sus siglas en inglés), avala y
+promueve dicho programa:https://www.epa.gov/statelocalenergy/commercial-
+property-assessed-clean-energy.
+El financiamiento es provisto típicamente por entidades de capital privado que,
+en colaboración con los gobiernos estatales y municipales, así como con los propietarios
+comerciales ofrecen financiamiento, servicios de underwriting y servicing y, en
+determinadas ocasiones, administran el cobro de la imposición especial que sirve como
+fuente de repago. El Programa C-PACE representa un tipo de alianza público-privada
+
+3
+en la que el Gobierno facilita o permite que las entidades de capital privado
+proporcionen financiamiento para el desarrollo de infraestructura que mejora y
+optimiza, entre otros, el desempeño energético, de conservación de agua, sustentable y
+resiliente de las propiedades comerciales.
+En los estados donde opera el Programa C-PACE, utiliza como mecanismo de
+repago del financiamiento la constitución de una imposición especial, libre y voluntaria,
+sobre una propiedad comercial, a ser impuesta a través del otorgamiento de un contrato
+entre el municipio donde está localizada la propiedad y su propietario. El
+financiamiento C-PACE puede cubrir hasta la totalidad de los costos de un proyecto
+para mejoras cualificadas y es asegurado mediante un gravamen legal sobre la
+propiedad.
+Al establecer y autorizar el Programa C-PACE, la Asamblea Legislativa
+determina que existe un claro fin público, toda vez que su implementación fomentará el
+desarrollo económico, reducirá los costos de seguros y disminuirá los gastos asociados a
+la respuesta y asistencia ante desastres y emergencias, sin comprometer fondos públicos
+ni la buena fe ni el crédito del Gobierno de Puerto Rico, sus corporaciones públicas,
+instrumentalidades o municipios. Asimismo, el Programa C-PACE contribuirá a la
+reducción de los costos de energía y agua, promoverá la sostenibilidad energética e
+hídrica y estimulará la inversión privada sin requerir la utilización de fondos públicos.
+De igual forma, fomentará la sostenibilidad y fortalecerá la infraestructura económica y
+la preservación del ambiente de Puerto Rico.
+La implementación del Programa C-PACE bajo la supervisión de la Autoridad de
+Alianzas Público-Privadas, permitirá establecer un marco regulatorio transparente,
+seguro y eficiente para su adecuada administración, en beneficio del interés público.
+DECRÉTESE POR LA ASAMBLEA LEGISLATIVA DE PUERTO RICO:
+1 Artículo 1.- Definiciones.
+
+4
+1 Para propósitos de esta Ley, los siguientes términos tendrán el significado que se
+2 indica a continuación:
+3 (a) Acreedor Hipotecario – Significa toda Persona beneficiado por una hipoteca
+4 constituida para garantizar obligaciones monetarias y no monetarias y/o garantías,
+5 personales o corporativas, ya sea como tenedor de un pagaré obligacional, o
+6 acreedor prendario, de manera directa o de cualquier otra forma que le permita
+7 hacer valer las obligaciones en una escritura de constitución de hipoteca. Por
+8 ejemplo, un Acreedor Hipotecario puede ser un prestamista, un representante
+9 autorizado del Acreedor Hipotecario o un agente de un sindicato de prestamistas.
+10 (b) Acuerdo de Cancelación de Acuerdo de Financiamiento y Contrato de Imposición –
+11 Significa un Acuerdo suscrito por el Propietario, el Proveedor de Capital y el
+12 Municipio Participante que da por terminado un Acuerdo de Financiamiento y
+13 Contrato de Imposición.
+14 (c) Acuerdo de Financiamiento - Significa un contrato mediante el cual un Propietario
+15 de Propiedad Comercial entra en un contrato de préstamo, y contratos
+16 suplementarios, con un Proveedor de Capital para Financiamiento C-PACE,
+17 incluyendo, pero sin limitarse a, el monto del principal, tasa de interés, repago de
+18 principal e intereses, prepago total o parcial, colateral, remedios por incumplimiento
+19 y ejecución del Gravamen C-PACE, constituido mediante el Contrato de Imposición,
+20 cargos por financiamiento, costos y honorarios.
+21 (d) Administrador del Programa – Significa la entidad privada independiente
+22 contratada según se dispone en el Artículo 3 para administrar el Programa C-PACE
+
+5
+1 de conformidad con las disposiciones de esta legislación y los reglamentos y Guías
+2 del Programa.
+3 (e) Autoridad de las P3 – Significa la Autoridad para las Alianzas Público-Privadas,
+4 una corporación pública e instrumentalidad del Gobierno de Puerto Rico, creada
+5 mediate la Ley 29-2009, la cual será responsable del desarrollo, implementación y
+6 supervisión del Programa C-PACE en Puerto Rico conforme a esta Ley.
+7 (f) Aviso de Cesión de Acuerdo de Financiamiento y de Contrato de Imposición –
+8 Contendrá la información provista en el Párrafo (e) del Artículo 9 de esta Ley.
+9 (g) Aviso de Consentimiento y Subordinación por Titular de Derechos Reales-
+10 Contendrá la información provista en el Párrafo (c) del Artículo 9 de esta Ley.
+11 (h) Aviso de Consentimiento y Subordinación por Titular de Convenio de Vivienda
+12 Asequible – Contendrá la información provista en el Párrafo (d) del Artículo 9 de
+13 esta Ley.
+14 (i) Aviso de Acuerdo de Financiamiento y de Contrato de Imposición – Contendrá la
+15 información provista en el Párrafo (b) del Artículo 9 de esta Ley.
+16 (j) Aviso de Cancelación de Acuerdo de Financiamiento y Contrato de Imposición -
+17 Contendrá la información provista en el Párrafo (f) del Artículo 9 de esta Ley.
+18 (k) Aviso de Incumplimiento – Significa una notificación escrita del Proveedor de
+19 Capital al Propietario con copia al Municipio Participante notificando la ocurrencia
+20 de un Evento de Incumplimiento y el inicio del proceso por parte del Proveedor de
+21 Capital para hacer valer sus derechos y recursos bajo el Acuerdo de Financiamiento
+
+6
+1 y el Contrato de Imposición, esta Ley y todas las demás leyes y reglamentos
+2 aplicables.
+3 (l) Aviso(s) - Significa cada uno de los siguientes avisos y colectivamente el Aviso de
+4 Acuerdo de Financiamiento y de Contrato de Imposición, Aviso de Cesión de
+5 Acuerdo de Financiamiento y de Contrato de Imposición, Aviso de Cancelación de
+6 Acuerdo de Financiamiento y Contrato de Imposición, Aviso de Consentimiento y
+7 Subordinación por Titular de Derechos Reales, Aviso de Consentimiento y
+8 Subordinación por Titular de Convenio de Vivienda Asequible, Aviso de
+9 Incumplimiento y Notificación de Ejecución.
+10 (m) Cesión de Acuerdo de Financiamiento - Significa la cesión de un Acuerdo de
+11 Financiamiento del Propietario al Propietario Sucesor o del Proveedor de Capital al
+12 Proveedor de Capital Sucesor.
+13 (n) Cesión de Contrato de Imposición - Significa la cesión de un Contrato de Imposición
+14 del Propietario al Propietario Sucesor o del Proveedor de Capital al Proveedor de
+15 Capital Sucesor.
+16 (o) Código Civil – Significa la Ley 55-2020, según enmendada, mejor
+17 conocida como el “Código Civil de Puerto Rico” de 2020, y cualquier ley sucesora.
+18 (p) Código Municipal – Significa la Ley 107-2020, según enmendada, mejor conocida
+19 como el “Código Municipal de Puerto Rico” de 2020, y cualquier ley sucesora.
+20 (q) Consentimiento y Subordinación por Titular de Derechos Reales - Tendrá el
+21 significado dispuesto en el Párrafo (a) del Artículo 5 de esta Ley.
+
+7
+1 (r) Consentimiento y Subordinación por Titular de Convenio de Vivienda Asequible -
+2 Tendrá el significado dispuesto en el Párrafo (b) del Artículo 5 de esta Ley.
+3 (s) Contrato de Imposición – Significa un contrato escrito entre un Propietario,
+4 Proveedor de Capital y Municipio Participante para constituir una Imposición
+5 Especial sobre una Propiedad Comercial para garantizar el repago de un
+6 Financiamiento C-PACE. El Municipio Participante impondrá un cargo fijo por el
+7 otorgamiento del Contrato de Imposición pagadero en la fecha de otorgamiento del
+8 mismo igual a cincuenta (50) puntos base (“basis points”) del monto del principal de
+9 cada Acuerdo de Financiamiento, hasta un máximo de cincuenta mil dólares
+10 ($50,000.00) (“Cargo Máximo”) en adición a los honorarios de abogados del
+11 Municipio Participante. Cada cinco (5) años a partir de la fecha de vigencia de esta
+12 Ley (cada una de dichas fechas, una "Fecha de Ajuste"), el Cargo Máximo se ajustará
+13 automáticamente conforme al cambio porcentual en el Índice de Precios al
+14 Consumidor para Todos los Consumidores Urbanos (“CPI-U”, por sus siglas en
+15 inglés), según publicado por la Oficina de Estadísticas del Trabajo de los Estados
+16 Unidos (o su agencia sucesora), utilizando el primer año de cada período de cinco
+17 años como año base. El Cargo Máximo ajustado entrará en vigor en la Fecha de
+18 Ajuste correspondiente y permanecerá vigente hasta la siguiente Fecha de Ajuste
+19 sucesiva. En caso de que el CPI-U sea descontinuado o sustancialmente modificado,
+20 la Autoridad de las P3 designará un índice comparable a los efectos de calcular el
+21 ajuste. Ningún ajuste bajo esta Sección resultará en una reducción del Cargo
+22 Máximo por debajo del monto vigente inmediatamente antes de la Fecha de Ajuste
+
+8
+1 correspondiente. El Municipio Participante no impondrá, cobrará ni recibirá
+2 remuneración alguna por otorgar un Contrato de Imposición y por su participación
+3 en el Programa C-PACE por encima de la tarifa autorizada anteriormente.
+4 (t) Convenio de Vivienda Asequible – Significa un convenio, restricción,
+5 financiamiento, concesión de créditos contributivos, subsidios, vales de renta u otros
+6 beneficios que cubran cinco o más unidades de Vivienda Asequible.
+7 (u) CRIM – Significa el Centro de Recaudación de Impuestos Municipales una
+8 instrumentalidad del Gobierno de Puerto Rico creada mediante la Ley 83 de 31 de
+9 agosto de 1991, según enmendada y derogada por el Código Municipal.
+10 (v) Derecho(s) Real(es) – Tiene el significado dispuesto en el Artículo 697 del Código
+11 Civil y para propósitos de esta Ley, los Titulares de Derechos Reales tendrán los
+12 derechos y obligaciones que dispone el Código Civil, salvo lo dispuesto en contrario
+13 en esta Ley.
+14 (w) Escritura de Venta en Pública Subasta– Significa una escritura otorgada ante el
+15 Notario de Venta en Pública Subasta mediante la cual se vende la Propiedad
+16 Comercial al mejor postor en la pública subasta de la misma, incluyendo, como
+17 mínimo, la información requerida por el párrafo (k) del Artículo 12 de esta Ley.
+18 (x) Evento de Incumplimiento – Tendrá el significado que se acuerde en el Acuerdo de
+19 Financiamiento y/o en el Contrato de Imposición.
+20 (y) Financiamiento C-PACE o Financiamiento - Significa el financiamiento o
+21 refinanciamiento de Proyectos Cualificados bajo esta Ley.
+
+9
+1 (z) Gravamen C-PACE - Significa el gravamen estatutario creado e impuesto mediante
+2 esta Ley sobre una Propiedad Comercial, para asegurar el repago de la Imposición
+3 Especial. El Gravamen C-PACE es un gravamen preferente subordinado
+4 únicamente a los gravámenes y en el orden de prioridad descritos en el Párrafo (a)
+5 del Artículo 10 de esta Ley.
+6 (aa) Guías del Programa – (1) Significa guías y/o reglamentos escritos a ser
+7 desarrollados por el Administrador del Programa y aprobados por la Autoridad de
+8 las P3 estableciendo las guías, reglas, procesos, especificaciones, criterios de
+9 evaluación crediticia y aprobación, y formularios de solicitud estándar consistentes
+10 con la administración del Programa C-PACE y que no se detallan en esta legislación,
+11 incluyendo, sin limitación:
+12 (A) Un modelo de Aviso de Acuerdo de Financiamiento y Contrato de
+13 Imposición a ser firmado por el Propietario, el Proveedor Capital y el
+14 Municipio Participante que será radicado por el Proveedor de Capital en la
+15 sección correspondiente del Registro de la Propiedad donde ubique la
+16 Propiedad Comercial en cuestión mediante instancia o su equivalente
+17 solicitando la inscripción de una nota marginal notificando el otorgamiento
+18 del Acuerdo de Financiamiento y del Contrato de Imposición. Las notas
+19 marginales se inscribirán en el margen de la inscripción principal de la
+20 Propiedad Comercial a la que se refieran o en el margen disponible más
+21 cercano;
+
+10
+1 (B) Un modelo de Aviso de Cesión de Acuerdo de Financiamiento y de Contrato
+2 de Imposición a ser firmado por el Propietario, el Propietario Sucesor, el
+3 Proveedor de Capital, el Proveedor de Capital Sucesor y el Municipio
+4 Participante que será radicado por el Propietario en la sección
+5 correspondiente del Registro de la Propiedad donde ubique la Propiedad
+6 Comercial en cuestión mediante instancia o su equivalente solicitando la
+7 inscripción de una nota marginal notificando la cesión del Acuerdo de
+8 Financiamiento y del Contrato de Imposición. Las notas marginales se
+9 inscribirán en el margen de la inscripción principal de la Propiedad
+10 Comercial a la que se refieran o en el margen disponible más cercano;
+11 (C) Un modelo de Aviso de Consentimiento y Subordinación por Titular de
+12 Derechos Reales a ser firmado por el Propietario, el Proveedor de Capital y el
+13 Titular de Derechos Reales, que será radicado por el Propietario en la sección
+14 correspondiente del Registro de la Propiedad donde ubique la Propiedad
+15 Comercial en cuestión mediante instancia o su equivalente solicitando la
+16 inscripción de una nota marginal notificando el consentimiento del Titular de
+17 Derechos Reales al Acuerdo de Financiamiento, al Contrato de Imposición, la
+18 constitución del Gravamen C-PACE y la subordinación por el Titular de
+19 Derechos Reales sobre la Propiedad Comercial al Financiamiento C-PACE, el
+20 Contrato de Imposición y el Gravamen C-PACE. Las notas marginales se
+21 inscribirán en el margen de la inscripción principal de la Propiedad
+22 Comercial a la que se refieran o en el margen disponible más cercano;
+
+11
+1 (D) Un modelo de Aviso de Consentimiento y Subordinación por Titular de
+2 Convenio de Vivienda Asequible a ser firmado por el Propietario, el
+3 Proveedor de Capital y el Titular de Convenio de Vivienda Asequible, que
+4 será radicado por el Propietario en la sección correspondiente del Registro de
+5 la Propiedad donde ubique la Propiedad Comercial en cuestión mediante
+6 instancia o su equivalente solicitando la inscripción de una nota marginal
+7 notificando el consentimiento del Titular de Convenio de Vivienda Asequible
+8 al Acuerdo de Financiamiento, al Contrato de Imposición y a la constitución
+9 del Gravamen C-PACE, y la subordinación del Convenio de Vivienda
+10 Asequible sobre la Propiedad Comercial al Financiamiento C-PACE, al
+11 Contrato de Imposición y al Gravamen C-PACE. Las notas marginales se
+12 inscribirán en el margen de la inscripción principal de la Propiedad
+13 Comercial a la que se refieran o en el margen disponible más cercano;
+14 (E) Un modelo de Aviso de Cancelación de Acuerdo de Financiamiento y
+15 Contrato de Imposición a ser firmado por el Propietario, el Proveedor de
+16 Capital, y el Municipio Participante que será radicado en la sección
+17 correspondiente donde ubique la Propiedad Comercial en cuestión mediante
+18 instancia o su equivalente solicitando la inscripción de una nota marginal
+19 notificando la cancelación o expiración del Acuerdo de Financiamiento y del
+20 Contrato de Imposición. Las notas marginales se inscribirán en el margen de
+21 la inscripción principal de la Propiedad Comercial a la que se refieran o en el
+22 margen disponible más cercano; y
+
+12
+1 (2) La inscripción de notas marginales requeridas o autorizadas bajo esta Ley en el
+2 Registro de la Propiedad de Puerto Rico conllevará el pago de un arancel igual al
+3 arancel establecido periódicamente bajo la Ley Núm. 91 de 30 de agosto de 1970,
+4 según enmendada, conocida como la “Ley del Arancel de los Derechos que se han
+5 de Pagar por las Operaciones en el Registro de la Propiedad” ("Ley 91"), para la
+6 inscripción de notas marginales sin cuantía, actualmente $4.00 por nota. Si la Ley 91
+7 es derogada, sustituida o reemplazada por una ley sucesora, el arancel aplicable será
+8 el establecido en dicha ley sucesora para la inscripción de notas marginales sin
+9 cuantía expresa.
+10 (3) Las Guías del Programa incluirán todas las disposiciones y condiciones
+11 necesarias o convenientes para implementar, operar y administrar el Programa C-
+12 PACE, incluyendo penalidades por incumplimiento con las disposiciones de esta
+13 Ley, de las Guías del Programa y sus reglamentos. Incluirá requisitos para cualificar
+14 y aprobar a los Proveedores de Capital, incluyendo, entre otros, nombres de oficiales
+15 y directores, experiencia demostrada en la originación, manejo y “underwriting” de
+16 Programas de C-PACE, u otros requisitos según determine el Administrador del
+17 Programa de tiempo en tiempo. No obstante, cualquier banco comercial o
+18 institución financiera que ostente una licencia de la Oficina de Instituciones
+19 Financieras autorizando el ofrecimiento de financiamiento comercial en Puerto Rico
+20 podrá ofrecer Financiamiento C-PACE según dispone esta Ley. Las Guías del
+21 Programa serán un documento público.
+
+13
+1 (bb) Hipoteca – Tendrá el significado que dispone el Artículo 57 de la Ley
+2 Hipotecaria.
+3 (cc) Imposición Especial – Significa las imposiciones especiales voluntarias impuestas
+4 por los Municipios Participantes y el Dueño sobre Propiedad Comercial bajo el
+5 Programa C-PACE como fuente de repago de un Financiamiento C-PACE, a ser
+6 constituidas mediante Contratos de Imposición, cuyo cumplimiento estará
+7 asegurado a su vez por el Gravamen C-PACE.
+8 (dd) Ingeniero – Significa un ingeniero licenciado o firma de ingeniería, u otro
+9 profesional licenciado o cualificado en Puerto Rico según las Guías del Programa.
+10 (ee) Ley Hipotecaria – Significa la Ley 210-2015, según enmendada, mejor conocida
+11 como la “Ley del Registro de la Propiedad Inmobiliaria del Estado Libre Asociado
+12 de Puerto Rico”, o cualquier ley sucesora.
+13 (ff) Mejora Cualificada - Significa una mejora permanente construida sobre una
+14 Propiedad Comercial o instalada o adherida de alguna manera a una Propiedad
+15 Comercial y destinada a:
+16 (1) Disminuir el consumo o la demanda de energía mediante el uso de
+17 tecnologías, productos o actividades de eficiencia que reduzcan o apoyen la
+18 reducción del consumo de energía;
+19 (2) Apoyar la producción de energía renovable, incluso mediante el uso de un
+20 producto, dispositivo o grupo interconectado de productos o dispositivos detrás
+21 del metro de la Propiedad Comercial que provea energía térmica o regule la
+22 temperatura;
+
+14
+1 (3) Disminuir el consumo o la demanda de agua, aumentar la conservación y
+2 el almacenamiento de agua, y velar que la calidad del agua potable cumpla con
+3 las leyes y reglamentos federales y de Puerto Rico aplicables, mediante el uso de
+4 tecnologías, productos o actividades de eficiencia que reduzcan o apoyen la
+5 reducción del consumo de agua o aumenten la capacidad para el
+6 almacenamiento de agua;
+7 (4) Reducir o eliminar el plomo del agua que pueda utilizarse para beber o
+8 cocinar;
+9 (5) Aumentar la resiliencia del agua o de las aguas residuales, incluyendo
+10 mejoras a alcantarillados, mitigación de inundaciones y manejo de aguas
+11 pluviales, o aumentar la resistencia al viento, el almacenamiento de energía,
+12 construcción de microredes, o estructuras u otras mejoras que reduzcan el
+13 impacto de las aguas o la generación de energía en el uso de terrenos, y otros
+14 proyectos de resiliencia aprobados por las agencias correspondientes del
+15 gobierno federal o de Puerto Rico;
+16 (6) Proveer medios alternos o adicionales adecuados de ingreso y egreso
+17 público o privado a una Propiedad Comercial para su uso en caso de emergencia
+18 o evento catastrófico; y/o
+19 (7) Mejorar accesos y/o promover el cumplimiento con la ley federal
+20 American with Disabilities Act (“ADA”).
+21 (gg) Municipio – Tiene el significado que se le da en el Código Municipal.
+
+15
+1 (hh) Municipio Participante – Significa un Municipio que participa en un
+2 Financiamiento C-PACE mediante un Contrato de Imposición.
+3 (ii) Notario de Venta en Pública Subasta – Significa el notario público autorizado en
+4 Puerto Rico seleccionado por el Proveedor de Capital para llevar a cabo la venta
+5 mediante pública subasta, redactar la Escritura de Venta en Pública Subasta y hacer
+6 que la misma sea otorgada ante él por el Proveedor de Capital y el mejor postor.
+7 (jj) Notificación de Ejecución – Significa la notificación otorgada por el Proveedor de
+8 Capital ante un notario público debidamente autorizado en Puerto Rico a ser
+9 incluida como parte de una instancia que se presentará para inscripción como nota
+10 marginal en el Registro de la Propiedad, notificando al público de un Evento de
+11 Incumplimiento por parte del Propietario que le da la facultad al Proveedor de
+12 Capital de ejecutar el Gravamen C-PACE.
+13 (kk) Obligaciones Públicas Elegibles - Significa cualquier obligación monetaria
+14 vencida, morosa o pendiente de un Propietario con un Municipio Participante o
+15 con cualquier agencia, instrumentalidad o corporación pública del Gobierno de
+16 Puerto Rico, que:
+17 (1) surja de un impuesto, arancel, contribución especial, arbitrio, cargo u
+18 otra imposición fiscal establecida por ley, ordenanza municipal adoptada
+19 conforme a autorización estatutaria, o reglamento promulgado bajo
+20 autoridad estatutaria, incluyendo sin limitación contribuciones sobre la
+21 propiedad inmueble, patentes municipales, arbitrios municipales de
+
+16
+1 construcción, impuestos sobre ventas y uso o imposiciones o
+2 contribuciones especiales estatutarias;
+3 (2) sea fija, determinable, vencida y pagadera a la fecha de radicación de la
+4 Solicitud de Financiamiento, según evidenciado por un certificado de
+5 deuda, una notificación de morosidad contributiva, una determinación
+6 administrativa final, evidencia de intentos de cobro, o documentación
+7 oficial equivalente emitida por la entidad gubernamental correspondiente;
+8 (3) constituya un gravamen contra la Propiedad Comercial; y
+9 (4) no sea una obligación que surja de una relación contractual entre el
+10 Propietario y una entidad gubernamental que no se derive de una
+11 imposición estatutaria.
+12 (ll) Obligaciones Privadas Elegibles – Significa cualquier obligación monetaria con
+13 una entidad privada, asegurada mediante Hipoteca u otro Derecho Real que
+14 grave la Propiedad Comercial.
+15 (mm) Persona – Significa todo persona o entidad con la capacidad de ser titular de
+16 derechos y obligaciones, ya sea una persona natural o una persona jurídica como
+17 una corporación, compañía de responsabilidad limitada, sociedad, empresa,
+18 asociación, organización benéfica o religiosa o equivalente, con o sin fines de lucro,
+19 que actúa como una unidad con derechos y deberes propios para la aplicación de
+20 leyes y responsabilidades.
+21 (nn) Programa C-PACE o Programa - Significa el Programa de Energía Limpia
+22 Impuesta en Propiedades Comerciales, en inglés Commercial Property Assessed Clean
+
+17
+1 Energy Program, o C-PACE por sus siglas en inglés. Un programa a ser establecido en
+2 Puerto Rico por esta Ley que permite a los Propietarios de Propiedades Comerciales
+3 financiar Proyectos Cualificados a través de una Imposición Especial.
+4 (oo) Propiedad Comercial - Significa una propiedad privada comercial, turística,
+5 industrial o agrícola, o propiedad residencial con cinco (5) o más unidades, incluidas
+6 propiedades de organizaciones sin fines de lucro, organizaciones benéficas o
+7 religiosas. Propiedad Comercial también incluirá uno (1) o más apartamentos o
+8 unidades de Vivienda Asequible, en régimen de propiedad horizontal (condominio),
+9 condohotel, tiempo compartido, comunidad de bienes o cualquier otro régimen de
+10 propiedad reconocido por las leyes de Puerto Rico de tiempo en tiempo, ya sean
+11 ocupados, utilizados o administrados por el Propietario o destinados a alquiler,
+12 incluyendo los afiliados a un negocio elegible según definido en las leyes de
+13 incentivos aplicables.
+14 (pp) Propietario - Significa cualquier Persona que es propietario legal de Propiedad
+15 Comercial, incluyendo el titular registral que figura como propietario en el Registro
+16 de la Propiedad o su nominado (nominee) o el titular o su nominado (nominee) de un
+17 derecho de usufructo, derecho a arrendamiento, derecho de superficie o de
+18 cualquier otro Derecho Real creado conforme a contrato o un instrumento público,
+19 según aplique, sobre una Propiedad Comercial.
+20 (qq) Proveedor de Capital - Significa una entidad privada, incluyendo sus afiliadas,
+21 designados (“designees”), sucesores y cesionarios, que otorga, financia o refinancia
+22 préstamos bajo el Programa C-PACE.
+
+18
+1 (rr) Proveedor de Capital Sucesor- Significa el sucesor o cesionario del interés de un
+2 Proveedor de Capital en un Acuerdo de Financiamiento y Contrato de Imposición.
+3 (ss) Propietario Sucesor- Significa el sucesor o cesionario por cualquier mecanismo,
+4 ya sea voluntario o por operación de ley, del interés del Propietario en una
+5 Propiedad Comercial.
+6 (tt) Proyecto Cualificado - Significa un proyecto aprobado por el Administrador del
+7 Programa que propone la construcción, instalación o modificación de una Mejora
+8 Cualificada. Mejoras Cualificadas construidas, instaladas o adheridas dentro de los
+9 cinco (5) años anteriores al cierre del Financiamiento C-PACE serán considerados
+10 Proyectos Cualificados para fines de esta Ley y las Guías del Programa.
+11 (uu) Registro de la Propiedad - Significa el Registro de la Propiedad de Puerto Rico
+12 creado por la Ley Hipotecaria.
+13 (vv) Solicitud de Financiamiento - Significa una solicitud radicada por el Propietario a
+14 un Proveedor de Capital solicitando un Financiamiento C-PACE.
+15 (ww) Solicitud de Cualificación – Significa una solicitud radicada por el Propietario
+16 ante la Autoridad de las P3 con la información requerida por las Guías del Programa
+17 solicitando una determinación que las Mejoras Cualificadas propuestas por el
+18 Propietario cualifican para un Financiamiento C-PACE.
+19 (xx) Titular de Convenio de Vivienda Asequible – Significa el titular de un Convenio
+20 de Vivienda Asequible.
+
+19
+1 (yy) Titular de Derecho Real – Significa una Persona que ostente un Derecho Real
+2 sobre una Propiedad Comercial, incluyendo, pero sin limitarse a un Acreedor
+3 Hipotecario.
+4 (zz) Vivienda Asequible – Significa vivienda destinada a familias de ingresos bajos y
+5 moderados establecida por ley con el fin de asegurar acceso a una vivienda digna,
+6 con servicios esenciales y en ubicación apropiada, impulsado por incentivos para
+7 desarrolladores.
+8 Artículo 2. – Establecimiento y Autorización del Programa C-PACE.
+9 (a) Por la presente Ley, se establece y autoriza el establecimiento del Programa C-PACE
+10 en Puerto Rico a ser administrado por la Autoridad de las P3 y el Administrador del
+11 Programa. Todas las propiedades ubicadas en Puerto Rico son elegibles para
+12 participar del Programa C-PACE, excepto en casos de propiedades donde una ley o
+13 reglamento no lo permita.
+14 (b) El Financiamiento C-PACE se utilizará para financiar Mejoras Cualificadas,
+15 Obligaciones Privadas Elegibles y Obligaciones Públicas Elegibles más los costos,
+16 aranceles y cargos asociados, según autorizado en esta Ley o en las Guías del
+17 Programa.
+18 (c) Para proveer Financiamiento C-PACE, los Proveedores de Capital que no posean
+19 una licencia emitida por la Oficina del Comisionado de Instituciones Financieras
+20 tendrán que solicitar la licencia de Negocio de Intermediación Financiera emitida
+21 por la Oficina del Comisionado de Instituciones Financieras a tenor con la Ley 214-
+22 1995, según enmendada, mejor conocida como la “Ley para Reglamentar el Negocio
+
+20
+1 de Intermediación Financiera” (“Ley 214”), o cualquier ley sucesora. Los
+2 Proveedores de Capital no tendrán que mantener una oficina física en Puerto Rico
+3 para ser elegibles para obtener una licencia bajo la Ley 214.
+4 Artículo 3. - Administración del Programa C-PACE.
+5 Para asegurar la administración eficiente y diligente del Programa C-PACE, la
+6 Autoridad de las P3 contratará una entidad privada independiente con experiencia en
+7 la administración de Programas de C-PACE establecida en los estados de los Estados
+8 Unidos. Dicha selección se hará de conformidad con los procesos, leyes y reglamentos
+9 aplicables para la contratación de contratos de servicios y los procesos dispuestos en
+10 esta Ley. Los costos administrativos del establecimiento, operación y administración
+11 del Programa C-PACE, incluyendo la compensación pagadera al Administrador del
+12 Programa, serán sufragados por un cargo pagadero a la Autoridad de las P3 por el
+13 procesamiento de cada Solicitud de Cualificación igual a veinticinco (25) puntos base
+14 (“basis points”) del monto del principal de cada Financiamiento, hasta un máximo de
+15 cincuenta mil dólares ($50,000). Dichos costos serán ajustados el primero (1ero) de julio
+16 cada cinco años comenzando con el primero (1ero) de julio de 2031 por un por ciento
+17 igual al cambio porcentual en el índice de precios del consumidor (“consumer price
+18 index”) publicado por el Departamento del Trabajo y Recursos Humanos utilizando el
+19 índice al primero (1ero) de julio de 2026 como año base. La Autoridad de las P3, con la
+20 asistencia del Administrador del Programa, desarrollará las Guías del Programa,
+21 emitirá los reglamentos que sean necesarios para implementar el Programa C-PACE, y
+22 tendrá el poder para emitir determinaciones administrativas para facilitar el
+
+21
+1 establecimiento, operación y administración del Programa C-PACE. Además, la
+2 Autoridad de las P3 tendrá la facultad de interpretar las disposiciones de esta Ley y sus
+3 reglamentos, incluyendo las Guías del Programa. Esta Ley y sus reglamentos,
+4 incluyendo las Guías del Programa, se interpretarán de manera amplia por la
+5 Autoridad de las P3 para asegurar la consecución de los propósitos y objetivos del
+6 Programa.
+7 Artículo 4. - Proceso para Solicitar Financiamiento C-PACE; Facultad de los
+8 Municipios para Imponer una Imposición Especial como Fuente de Repago del
+9 Financiamiento C-PACE.
+10 (a) El Administrador del Programa establecerá en las Guías del Programa un proceso
+11 para evaluar, revisar y aprobar Solicitudes de Cualificación.
+12 (b) Una vez el Propietario y el Proveedor de Capital acuerden los términos del
+13 Financiamiento C-PACE, el Propietario someterá de manera informativa una
+14 Solicitud de Cualificación a la Autoridad de las P3 con copia al Municipio en cuya
+15 jurisdicción radica la Propiedad Comercial.
+16 (c) (1) El Propietario explicará en la Solicitud de Cualificación cómo la Mejora
+17 Cualificada propuesta provee uno (1) o más de los siguientes beneficios al público,
+18 según aplique:
+19 i. conservación de recursos de energía y agua;
+20 ii. reducción en costos y riesgos de salud;
+21 iii. reducción en costos y riesgos de necesidad de manejo de emergencias;
+22 iv. provea rutas de entrada y salida de la Propiedad Comercial; o
+
+22
+1 v. mejore el cobro de Obligaciones Privadas Elegibles u Obligaciones
+2 Públicas Elegibles, permitiendo que los fondos recaudados se
+3 reutilicen en la economía de Puerto Rico.
+4 (2) Para un edificio existente, el Propietario proveerá un análisis preparado por un
+5 Ingeniero. Dicho análisis incluirá:
+6 i. para mejoras de uso de energía o agua, dicho Ingeniero certificará que
+7 las Mejoras Cualificadas propuestas resultarán en conservación o en
+8 un uso más eficiente de energía y/o agua, o se añadirán recursos
+9 renovables de luz y/o agua; o
+10 ii. para mejoras de resiliencia, dicho Ingeniero certificará que las Mejoras
+11 Cualificadas propuestas resultarán en una mayor resiliencia.
+12 (3) Para nueva construcción, el Propietario proveerá una certificación de un
+13 Ingeniero donde establezca que las Mejoras Cualificadas propuestas cumplen
+14 con o exceden los requisitos del código de construcción vigente en cuanto a uno
+15 o más de los siguientes, según aplique:
+16 i. eficiencia energética;
+17 ii. eficiencia en el uso del agua;
+18 iii. energía renovable;
+19 iv. agua renovable; o
+20 v. estándares de resiliencia establecidos en los códigos de construcción de
+21 Puerto Rico vigentes o, si no existen, el cumplimiento con estándares
+22 de resiliencia nacionalmente disponibles y reconocidos según
+
+23
+1 establecido mediante reglamento o determinaciones administrativas de
+2 la Autoridad de las P3.
+3 (d) Para el refinanciamiento de Obligaciones Privadas Elegibles u Obligaciones Públicas
+4 Elegibles, el Propietario incluirá en la Solicitud de Cualificación:
+5 i. Un resumen del monto de las Obligaciones Privadas Elegibles u
+6 Obligaciones Públicas Elegibles, incluyendo principal, intereses,
+7 penalidades, recargos, aranceles y costos relacionados;
+8 ii. Un resumen de los términos principales de la Obligación Privada
+9 Elegible o la Obligación Pública Elegible, según sea el caso,
+10 incluyendo, por ejemplo, evidencia de planes de pago, moratorias,
+11 suspensiones;
+12 iii. Certificaciones de valor, certificados de deuda emitidos por el
+13 CRIM o el Municipio Participante, evidencia de incumplimientos
+14 y/o ejecución de gravámenes y cargas sobre la Propiedad
+15 Comercial, según aplique.
+16 (e) Una vez aprobada por escrito la Solicitud de Cualificación por el Administrador del
+17 Programa, el Propietario le someterá al Municipio Participante copia de dichos
+18 términos, lo cual iniciará el proceso para otorgar el Contrato de Imposición.
+19 (f) Una vez el Acuerdo de Financiamiento haya sido otorgado por el Propietario y el
+20 Proveedor de Capital, copia de dicha Acuerdo se le enviará al Municipio
+21 Participante dentro de los siete (7) días calendarios después de dicho otorgamiento.
+
+24
+1 (g) Los Municipios quedan facultados mediante esta Ley a imponer una Imposición
+2 Especial mediante Contrato de Imposición. El alcance de la Imposición Especial y
+3 del Gravamen C-PACE correspondiente se limitará a la Propiedad Comercial
+4 ubicada dentro de los linderos del Municipio Participante. Las Guías del Programa
+5 incluirán las reglas para casos donde una Propiedad Comercial ubique en más de un
+6 Municipio.
+7 (h) El Propietario, el Proveedor de Capital y el Municipio Participante otorgarán el
+8 Contrato de Imposición dentro de siete (7) días laborables después del Municipio
+9 Participante haber recibido el Acuerdo de Financiamiento a tenor con el Párrafo (f)
+10 de este Artículo. La Imposición Especial solo se podrá constituir mediante el
+11 otorgamiento de un Contrato de Imposición. El Gravamen C-PACE será efectivo en
+12 la fecha en que se presente el correspondiente Aviso en el Registro de la Propiedad
+13 según dispone el Artículo 9 de esta Ley.
+14 (i) Un Municipio no podrá imponer una Imposición Especial para repagar el
+15 financiamiento de la compra, arrendamiento, uso o construcción o instalación de
+16 productos o dispositivos que no constituyan Mejoras Cualificadas.
+17 (j) Según provisto en el Acuerdo de Financiamiento, la Imposición Especial se
+18 impondrá y utilizará exclusivamente para el repago del Financiamiento C-PACE. El
+19 Contrato de Imposición incorporará los términos aplicables del Acuerdo de
+20 Financiamiento, incluyendo los términos para el repago del Financiamiento C-
+21 PACE.
+22 Artículo 5.- Consentimiento de Titulares; Cesiones; y Cancelación.
+
+25
+1 (a) Consentimiento y Subordinación por Titular de Derechos Reales. En el caso de
+2 Derechos Reales constituidos antes de la fecha de efectividad de esta Ley, será una
+3 condición al otorgamiento del Acuerdo de Financiamiento y del Contrato de
+4 Imposición y a la efectividad y prelación del Gravamen C-PACE, que el Propietario,
+5 el Proveedor de Capital y el Titular de Derechos Reales otorguen un Consentimiento
+6 y Subordinación de Derechos Reales mediante el cual el Titular de un Derecho Real
+7 consiente al Acuerdo de Financiamiento, al Contrato de Imposición y a la prelación
+8 del Gravamen C-PACE sobre su Derecho Real, incluyendo la representación que
+9 dispone el Párrafo (e) de este Artículo 5. Simultáneamente con el otorgamiento del
+10 Consentimiento y Subordinación por Titular de Derechos Reales, el Proveedor de
+11 Capital enviará al Municipio Participante copia de dicho Consentimiento y
+12 Subordinación.
+13 (b) Consentimiento y Subordinación por Titular de Convenio de Vivienda Asequible -
+14 En el caso de Convenios de Vivienda Asequible constituidos antes de la fecha de
+15 efectividad de esta Ley, será una condición al otorgamiento del Acuerdo de
+16 Financiamiento y del Contrato de Imposición y a la prelación del Gravamen C-
+17 PACE, que el Propietario, el Proveedor de Capital y el Titular de Convenio de
+18 Vivienda Asequible, otorguen un Consentimiento y Subordinación mediante el cual
+19 el Titular de Convenio de Vivienda Asequible consiente al Acuerdo de
+20 Financiamiento, al Contrato de Imposición y a la prelación del Gravamen C-PACE
+21 sobre su Derecho de Convenio sobre Vivienda Asequible, incluyendo la
+22 representación que dispone el Párrafo (e) de este Artículo 5. Simultáneamente con el
+
+26
+1 otorgamiento del Consentimiento y Subordinación por Titular de Convenio de
+2 Vivienda Asequible, el Proveedor de Capital enviará al Municipio Participante copia
+3 de dicho Consentimiento y Subordinación.
+4 (c) Acuerdo de Cesión de Acuerdo de Financiamiento y del Contrato de Imposición. En
+5 el caso de una cesión del Acuerdo de Financiamiento y del Contrato de Imposición
+6 por parte del Propietario y/o del Proveedor de Capital, será una condición esencial
+7 a la efectividad de la cesión del Acuerdo de Financiamiento y del Contrato de
+8 Imposición que el Propietario, y/o el Propietario Sucesor, el Proveedor de Capital,
+9 y/o el Proveedor Sucesor y el Municipio Participante y el Titular de un Derecho
+10 Real o el Titular de un Convenio de Vivienda Asequible, según sea el caso, otorguen
+11 un Acuerdo de Cesión de Acuerdo de Financiamiento y del Contrato de Imposición
+12 mediante el cual las partes consienten a la cesión del Acuerdo de Financiamiento y
+13 Contrato de Imposición por el Propietario al Propietario Sucesor o por el Proveedor
+14 de Capital al Proveedor de Capital Sucesor, y el Titular de un Derecho Real o el
+15 Titular de un Convenio de Vivienda Asequible, según sea el caso, consiente a la
+16 prelación del Gravamen C-PACE sobre su Derecho Real o Convenio de Vivienda
+17 Asequible, incluyendo la representación que dispone el Párrafo (e) de este Artículo
+18 5.
+19 El Titular de un Derecho Real o el Titular de un Convenio de Vivienda Asequible,
+20 según sea el caso, no podrá objetar a la cesión a menos que la cesión incluya un
+21 cambio al Acuerdo de Financiamiento o al Contrato de Imposición que afecte los
+22 derechos del Titular de Derechos Reales o al Titular de un Convenio de Vivienda
+
+27
+1 Asequible, según sea el caso, de forma material y adversa según definido en las
+2 Guías del Programa.
+3 (d) Acuerdos de Cancelación – cuando ocurra un evento que dé por terminado un
+4 Acuerdo de Financiamiento y/o un Contrato de Imposición, las partes
+5 correspondientes suscribirán un Acuerdo de Cancelación de Acuerdo de
+6 Financiamiento y Contrato de Imposición. El Gravamen C-PACE continuará
+7 existiendo, pero no será efectivo hasta que se suscriban otro Acuerdo de
+8 Financiamiento y Contrato de Imposición para Financiamiento C-PACE para la
+9 misma Propiedad Comercial.
+10 (e) Ausencia de Evento de Incumplimiento - En el caso de Derechos Reales
+11 constituidos y de Convenios de Vivienda Asequible otorgados antes de la fecha de
+12 efectividad de esta Ley, el Titular de Derecho Real o el Titular de Convenio de
+13 Vivienda Asequible, según sea el caso, certificará que el otorgamiento del Acuerdo
+14 de Financiamiento y del Contrato de Imposición y la prelación del Gravamen C-
+15 PACE no constituyen un evento de incumplimiento bajo su Derecho Real o
+16 Convenio de Vivienda Asequible, respectivamente.
+17 Artículo 6. - Términos Básicos para Cualificar para el Programa C-PACE.
+18 Los siguientes serán los términos básicos para cualificar para el Programa C-
+19 PACE:
+20 (a) Cumplir con los requisitos de elegibilidad en esta Ley y aquellos a definirse en las
+21 Guías del Programa incluyendo, pero sin limitarse a, una certificación del
+22 Propietario al Administrador del Programa en la que se exprese que:
+
+28
+1 i. Es el dueño o beneficiario de un Derecho Real o de un arrendamiento
+2 inscrito de la Propiedad Comercial y libre de disputa o reclamaciones
+3 cuestionando su titularidad;
+4 ii. No se encuentran en incumplimiento de ninguna Obligación Privada
+5 Elegible u Obligación Pública Elegible o, de estar en incumplimiento,
+6 dichas obligaciones serán refinanciadas con los fondos del préstamo de
+7 Financiamiento C-PACE; y
+8 iii. Está solvente y no está sujeto a un procedimiento de quiebra o
+9 procedimiento judicial solicitando se nombre un síndico para
+10 administrar algunos o todos los bienes del Propietario.
+11 (b) El total de la deuda asegurada por una Hipoteca y/o gravamen sobre la Propiedad
+12 Comercial, incluyendo el Financiamiento C-PACE y el Gravamen C-PACE, no
+13 excederá el noventa por ciento (90%) del valor tasado de la Propiedad Comercial o
+14 del Proyecto Cualificado según requerido en cada caso por el Proveedor de Capital,
+15 basado en la tasación por un tasador con licencia en Puerto Rico dentro de los doce
+16 (12) meses anteriores al otorgamiento del Acuerdo de Financiamiento, salvo
+17 excepciones autorizadas por la Autoridad de las P3 para Propiedades Comerciales
+18 que utilicen créditos contributivos federales para financiar Viviendas Asequibles,
+19 como por ejemplo, “low-income housing tax credit” o “LIHTC” por sus siglas en
+20 inglés.
+21 (c) La Imposición Especial no puede exceder el treinta y cinco por ciento (35%) del valor
+22 en el mercado para construcciones o instalaciones nuevas de Mejoras Cualificadas y
+
+29
+1 el veinticinco por ciento (25%) para remodelaciones o modernizaciones (“retrofits”)
+2 de Mejoras Cualificadas, a menos que Autoridad de las P3, determine otorgar una
+3 dispensa cuando determine que favorece el interés público. Las Guías del Programa
+4 incluirán disposiciones para determinar el valor en el mercado de Mejoras
+5 Cualificadas.
+6 (d) El término de la Imposición Especial no excederá la vida útil promedio de las
+7 Mejoras Cualificadas.
+8 Artículo 7. – Costos Elegibles para Financiamiento C-PACE.
+9 (a) El monto del principal del Financiamiento C-PACE podrá incluir, entre otros:
+10 el costo incurrido por el Propietario durante los cinco (5) años inmediatamente
+11 previos a la fecha del cierre del Financiamiento C-PACE por concepto de: (i)
+12 materiales y mano de obra para la construcción, remodelación, reconstrucción,
+13 instalación o modificación de las Mejoras Cualificadas específicas o prorrateadas;
+14 (ii) la cantidad requerida para el refinanciamiento de Obligaciones Privadas
+15 Elegibles y Obligaciones Públicas Elegibles; (iii) cargos por permisos; honorarios de
+16 inspección;
+17 (iv) cargos del Proveedor de Capital; (v) honorarios y costos de abogados,
+18 ingenieros, arquitectos, tasadores, agrimensores y consultores; (vi) cargos por la
+19 Solicitud de Financiamiento y otros cargos administrativos; (vii) reservas de
+20 intereses; (viii) interés capitalizado por una cantidad determinada por el Propietario
+21 y el Proveedor de Capital; (ix) depósitos en plica (“escrow”) para contribuciones
+22 sobre la propiedad y seguros prepagados y (x) otros conceptos, y cualquier otro
+
+30
+1 costo incurrido por el Propietario y/o el Proveedor de Capital estipulado en el
+2 Acuerdo de Financiamiento.
+3 (b) El Propietario reconocerá en el Contrato de Imposición que podría ser
+4 responsable por el pago de cualquier saldo del principal e interés no pagado del
+5 Financiamiento C-PACE al momento del refinanciamiento o venta de la Propiedad
+6 Comercial, salvo que un nuevo Propietario asuma las obligaciones bajo el Acuerdo
+7 de Financiamiento y el Contrato de Imposición.
+8 Artículo 8. – Usos Accesorios de los Fondos del Financiamiento C-PACE para el
+9 Refinanciamiento de Obligaciones Privadas Elegibles y Obligaciones Públicas
+10 Elegibles
+11 (a) El financiamiento C-PACE podrá utilizarse en parte para refinanciar
+12 Obligaciones Privadas Elegibles y Obligaciones Públicas Elegibles del
+13 Propietario, siempre que:
+14 (1) el propósito principal y predominante del Financiamiento C-PACE sea el
+15 financiamiento de una o más Mejoras Cualificadas a la Propiedad
+16 Comercial objeto del mismo, según lo determine el Administrador del
+17 Programa de conformidad con esta Ley y las Guías del Programa; y
+18 (2) los fondos asignados al refinanciamiento de Obligaciones Privadas
+19 Elegibles y Obligaciones Públicas Elegibles sean accesorios y no excedan
+20 el costo del componente de Mejoras Cualificadas del Financiamiento C-
+21 PACE. A los efectos de esta Sección, la determinación de si una Mejora
+22 Cualificada constituye el propósito principal y predominante del
+
+31
+1 Financiamiento C-PACE será realizada por el Administrador del
+2 Programa a base de una revisión de la solicitud total de financiamiento,
+3 tomando en cuenta la distribución relativa de fondos entre la Mejora
+4 Cualificada y las Obligaciones Privadas Elegibles y/o las Obligaciones
+5 Públicas Elegibles. Una Solicitud de Financiamiento C-PACE en la cual los
+6 fondos propuestos a ser asignados al pago de Obligaciones Privadas
+7 Elegibles y Obligaciones Públicas Elegibles igualen o excedan los fondos
+8 asignados a Mejoras Cualificadas no cumplirá con el requisito establecido
+9 en este párrafo.
+10 (b) Las Obligaciones Públicas Elegibles conforme a esta Sección se incluirán en el
+11 monto principal del Financiamiento C-PACE y estarán garantizadas por y sujetas
+12 al Gravamen C-PACE establecido bajo esta Ley con la misma prioridad y fuerza
+13 legal que los fondos desembolsados para Mejoras Cualificadas. El
+14 refinanciamiento de Obligaciones Privadas Elegibles y Obligaciones Públicas
+15 Elegibles mediante Financiamiento C-PACE no alterará la prioridad del
+16 Gravamen C-PACE con respecto al componente de Mejoras Cualificadas, ni
+17 disminuirá los derechos del Proveedor de Capital bajo el Contrato de Imposición.
+18 Artículo 9 - Inscripciones en el Registro de la Propiedad.
+19 (a) Los Avisos serán inscribibles en el Registro de la Propiedad mediante nota marginal
+20 en la inscripción de la Propiedad Comercial correspondiente. El Proveedor de
+21 Capital radicará los Avisos en la sección correspondiente del Registro de la
+22 Propiedad y enviará evidencia de la radicación de cada Aviso dentro de los cinco (5)
+
+32
+1 días laborables después de la radicación al Propietario, Municipio Participante,
+2 Administrador del Programa y a las otras partes de cada Acuerdo objeto del Aviso.
+3 (b) Cada Aviso de Acuerdo de Financiamiento y de Contrato de Imposición incluirá:
+4 i. el nombre del Propietario;
+5 ii. el nombre del Titular del Derecho Real;
+6 iii. el nombre del Proveedor de Capital;
+7 iv. el nombre del Municipio Participante;
+8 v. una referencia a la escritura u otro documento constitutivo del Derecho
+9 Real objeto del Acuerdo;
+10 vi. la fecha en que se otorgó el Acuerdo de Financiamiento y el Contrato
+11 de Imposición;
+12 vii. el monto del principal del Financiamiento C-PACE y de la Imposición
+13 Especial;
+14 viii. el monto principal del Gravamen C-PACE y la fecha de efectividad del
+15 mismo;
+16 ix. el término del Acuerdo de Financiamiento, del Contrato de Imposición
+17 y del Gravamen C-PACE;
+18 x. la descripción legal de la Propiedad Comercial, incluyendo su data de
+19 inscripción;
+20 xi. una descripción breve del Proyecto Cualificado;
+
+33
+1 xii. una referencia al Párrafo (a) de este Artículo 9 que autoriza la
+2 inscripción del Aviso de Acuerdo de Financiamiento y de Contrato de
+3 Imposición;
+4 xiii. cualquier otra información requerida por las Guías del Programa; y
+5 xiv. posterior a la primera inscripción de la nota marginal, un resumen de
+6 cualquier cambio en la información requerida a ser incluida en la nota
+7 marginal por los incisos i. al xiii. de este Párrafo.
+8 (c) Cada Aviso de Consentimiento y Subordinación por Titular de Derechos Reales
+9 incluirá:
+10 i. el nombre del Propietario;
+11 ii. el nombre del Titular del Derecho Real;
+12 iii. el nombre del Proveedor de Capital;
+13 iv. el nombre del Municipio Participante;
+14 v. una referencia a la escritura u otro documento constitutivo del Derecho
+15 Real objeto del consentimiento y subordinación;
+16 vi. la fecha en que se otorgó el Acuerdo de Financiamiento y el Contrato
+17 de Imposición objeto del consentimiento y subordinación;
+18 vii. el monto original del principal del Financiamiento C-PACE y de la
+19 Imposición Especial;
+20 viii. el monto del Gravamen C-PACE y su fecha de efectividad;
+21 ix. el término del Acuerdo de Financiamiento, del Contrato de Imposición
+22 y del Gravamen C-PACE;
+
+34
+1 x. la descripción legal de la Propiedad Comercial, incluyendo su data de
+2 inscripción;
+3 xi. una descripción breve del Proyecto Cualificado;
+4 xii. una referencia al Párrafo (a) de este Artículo 9 que autoriza la
+5 inscripción del Aviso de Consentimiento y Subordinación por Titular
+6 de Derechos de Derechos Reales;
+7 xiii. cualquier otra información requerida por las Guías del Programa; y
+8 xiv. posterior a la inscripción de la primera nota marginal, un resumen de
+9 cualquier cambio en la información requerida a ser incluida en la nota
+10 marginal por los incisos i. al xiii. de este Párrafo.
+11 (d) Cada Aviso de Consentimiento y Subordinación por Titular de Convenio de
+12 Vivienda Asequible incluirá:
+13 i. el nombre del Propietario;
+14 ii. el nombre del Titular del Convenio de Vivienda Asequible;
+15 iii. el nombre del Proveedor de Capital;
+16 iv. el nombre del Municipio Participante;
+17 v. una descripción breve del Convenio de Vivienda Asequible objeto del
+18 consentimiento y subordinación, incluyendo la fecha en que se otorgó
+19 el Convenio de Vivienda Asequible;
+20 vi. la fecha en que se otorgó el Acuerdo de Financiamiento y el Contrato
+21 de Imposición objeto de consentimiento y subordinación;
+
+35
+1 vii. el monto original del principal del Financiamiento C-PACE y de la
+2 Imposición Especial;
+3 viii. el monto del principal del Gravamen C-PACE y su fecha de
+4 efectividad;
+5 ix. el término del Acuerdo de Financiamiento, del Contrato de Imposición
+6 y del Gravamen C-PACE;
+7 x. la descripción legal de la Propiedad Comercial, incluyendo su data de
+8 inscripción;
+9 xi. una descripción breve del Proyecto Cualificado;
+10 xii. una referencia al Párrafo (a) de este Artículo 9 que autoriza la
+11 inscripción del Aviso de Consentimiento y Subordinación por el
+12 Titular de Convenio de Vivienda Asequible;
+13 xiii. cualquier otra información requerida por las Guías del Programa; y
+14 xiv. posterior a la inscripción de la primera nota marginal, un resumen de
+15 cualquier cambio en la información requerida a ser incluida en la nota
+16 marginal por los incisos i. al xiii. de este Párrafo.
+17 (e) Cada Aviso de Cesión de Acuerdo de Financiamiento y de Contrato de Imposición
+18 incluirá:
+19 i. el nombre del Propietario;
+20 ii. el nombre del Propietario Sucesor;
+21 iii. el nombre del Proveedor de Capital;
+22 iv. el nombre del Proveedor de Capital Sucesor;
+
+36
+1 v. el nombre del Municipio Participante;
+2 vi. la fecha en que se otorgó el Acuerdo de Financiamiento y el Contrato de
+3 Imposición objeto de la cesión;
+4 vii. el monto original del principal del Financiamiento C-PACE y de la
+5 Imposición Especial;
+6 viii. el monto original del principal del Gravamen C-PACE y su fecha de
+7 efectividad;
+8 ix. el término del Acuerdo de Financiamiento, del Contrato de Imposición y
+9 del Gravamen C-PACE;
+10 x. la descripción legal de la Propiedad Comercial, incluyendo su data de
+11 inscripción;
+12 xi. una descripción breve del Proyecto Cualificado;
+13 xii. una referencia al Párrafo (a) de este Artículo 9 que autoriza la
+14 inscripción del Aviso de Acuerdo de Cesión de Acuerdo de
+15 Financiamiento y de Contrato de Imposición;
+16 xiii. cualquier otra información requerida por las Guías del Programa; y
+17 xiv. posterior a la inscripción de la primera nota marginal, un resumen de
+18 cualquier cambio en la información requerida a ser incluida en la nota
+19 marginal por los incisos i. al xiii. de este Párrafo.
+20 (f) Cada Aviso de Cancelación de Acuerdo de Financiamiento y Contrato de
+21 Imposición Especial incluirá:
+22 i. el nombre del Propietario;
+
+37
+1 ii. el nombre del Proveedor de Capital;
+2 iii. el nombre del Municipio Participante;
+3 iv. el nombre cualquier otra parte del Acuerdo de Cancelación;
+4 v. una breve descripción del Acuerdo de Financiamiento y Contrato de
+5 Imposición objeto de la cancelación;
+6 vi. la fecha en que se otorgó el Acuerdo de Financiamiento y el Contrato
+7 de Imposición;
+8 vii. el monto original del principal del Financiamiento C-PACE y de la
+9 Imposición Especial;
+10 viii. el monto original del principal del Gravamen C-PACE y su fecha de
+11 efectividad;
+12 ix. el término del Acuerdo de Imposición, del Contrato de Imposición y
+13 del Gravamen C-PACE;
+14 x. la fecha de efectividad de la cancelación de la Imposición;
+15 xi. la descripción legal de la Propiedad Comercial, incluyendo su data de
+16 inscripción;
+17 xii. una referencia al Párrafo (a) de este Artículo 9 que autoriza la
+18 inscripción del Aviso de Cancelación del Acuerdo de Financiamiento y
+19 del Contrato de Imposición;
+20 xiii. cualquier otra información requerida por las Guías del Programa; y
+
+38
+1 xiv. posterior a la inscripción de la primera nota marginal, un resumen de
+2 cualquier cambio en la información requerida a ser incluida en la nota
+3 marginal por los incisos i. al xiii. de este Párrafo.
+4 Artículo 10. – Efecto de la Inscripción del Aviso de Acuerdo de
+5 Financiamiento y Contrato de Imposición.
+6 (a) El Gravamen C-PACE constituye un gravamen estatutario sobre la Propiedad
+7 Comercial y entrará en vigor automáticamente una vez presentado el Aviso de
+8 Acuerdo de Financiamiento y Contrato de Imposición en el Registro de la
+9 Propiedad. El monto del Gravamen C-PACE será igual al monto de la Imposición
+10 Especial y cualquier interés, multa, penalidad, costo o recargo sobre este conforme
+11 provea el Contrato de Imposición. Desde la fecha de vigencia de esta Ley, la
+12 prelación estatutaria de gravámenes sobre la Propiedad Comercial será la siguiente:
+13 (1) el gravamen sobre la Propiedad Comercial a favor del Centro de
+14 Recaudaciones de Ingresos Municipales (CRIM), por concepto del cobro
+15 de contribuciones sobre propiedad inmueble;
+16 (2) el gravamen que garantiza las deudas contributivas morosas transferidas,
+17 conforme a las disposiciones de la Ley 21- 1997, según enmendada,
+18 conocida como la “Ley de Venta de Deuda Contributiva”, o cualquier ley
+19 sucesora;
+20 (3) el Gravamen C-PACE constituido a tenor con esta Ley;
+21 (4) el gravamen por concepto de cargos por beneficios establecidos en
+22 Distritos de Mejoramiento Turístico, según definidos por la Ley 207- 1998,
+
+39
+1 según enmendada, conocida como la “Ley de Distritos de Mejoramiento
+2 Turístico de 1998”, o cualquier ley sucesora;
+3 (5) el gravamen por concepto de una contribución especial establecida en un
+4 Distrito de Mejoramiento Comercial o Zonas de Mejoramiento Residencial
+5 establecidas al amparo de la Ley Núm. 81 de 30 de agosto de 1991, según
+6 enmendada, conocida como la “Ley de Municipios Autónomos de 1991”,
+7 o cualquier ley sucesora, incluyendo el Código Municipal; y
+8 (6) cualquier gravamen legal tácito que garantice el pago de cualesquiera
+9 cargos por beneficios que se utilice para financiar proyectos públicos.
+10 (b) Cualquier gravamen que haya sido constituido e inscrito en el Registro de la
+11 Propiedad antes de la fecha de vigencia de esta Ley quedará subordinado al
+12 Gravamen C-PACE mediante el otorgamiento e inscripción de: (i) un
+13 Consentimiento y Subordinación por Titular de Derechos Reales sobre la
+14 Propiedad; o (ii) un Consentimiento y Subordinación por Titular de Acuerdo de
+15 Vivienda Asequible, según sea el caso, de conformidad con los requisitos
+16 especificados en el Artículo 5, Párrafos (a) y (b) de esta Ley.
+17 (c) El Gravamen C-PACE constituye una carga sobre el título de la Propiedad
+18 Comercial en cuestión. Todo monto no vencido de la Imposición Especial impuesta
+19 bajo el Contrato de Imposición, según enmendado de tiempo en tiempo, el cobro
+20 del cual no podrá acelerarse ni eliminarse como consecuencia de la ejecución del
+21 cobro de cantidades vencidas aseguradas por los gravámenes preferentes
+22 enumerados en los, incisos (1) al (2) del Párrafo (a) de este Artículo, ni por ninguna
+
+40
+1 otra ejecución sobre la titularidad del Propietario para hacer valer un Derecho Real o
+2 un embargo que grava la Propiedad Comercial, incluyendo pero sin limitarse a la
+3 ejecución de una hipoteca.
+4 Artículo 11. – Facturación y Cobro de la Imposición Especial; Permiso de Uso;
+5 Auditorías.
+6 (a) En el Contrato de Imposición, el Municipio Participante delegará exclusivamente al
+7 Proveedor de Capital las responsabilidades de facturación, cobro y cumplimiento con
+8 el Contrato de Imposición y la ejecución del Gravamen C-PACE.
+9 (b) Dentro de los treinta (30) días subsiguientes a la certificación del Ingeniero que el
+10 Proyecto Cualificado ha sido sustancialmente terminado, el Propietario le proveerá al
+11 Proveedor de Capital y al Municipio Participante copia de dicha certificación. Dentro
+12 de los quince (15) días calendarios a partir del recibo por el Propietario del Permiso
+13 de Uso para la Propiedad Comercial emitido por la Oficina de Gerencia y Permisos o
+14 su sucesor, el Propietario entregará el Permiso de Uso al Proveedor de Capital y al
+15 Municipio Participante.
+16 (c) El Propietario podría, a discreción del Administrador del Programa y según
+17 disponen las Guías del Programa, estar sujeto a una auditoría por una firma
+18 independiente de auditoría en Puerto Rico seleccionada por el Administrador del
+19 Programa respecto a la utilización de los fondos producto del Financiamiento C-
+20 PACE para confirmar el cumplimiento con las disposiciones de esta Ley. Copia del
+21 informe de la auditoría se le enviará al Propietario, al Proveedor de Capital y al
+22 Municipio Participante.
+
+41
+1 Artículo 12- Incumplimiento; Ejecución del Gravamen C-PACE y Venta en Pública
+2 Subasta.
+3 (a) El Proveedor de Capital tendrá todos los derechos y remedios provistos en el Acuerdo de
+4 Financiamiento y el Contrato de Imposición, esta Ley y todas las demás leyes y reglamentos
+5 aplicables tras la ocurrencia y continuación de un Evento de Incumplimiento. Nada en esta
+6 Ley o en las Guías del Programa se interpretará como un requisito de que el Proveedor de
+7 Capital acelere el monto principal del Financiamiento C-PACE, siendo la intención expresa
+8 de esta Ley permitir al Proveedor de Capital amplia discreción para negociar sus derechos y
+9 remedios con el Propietario.
+10 (b) El Propietario o cualquier otra parte, como, por ejemplo, un garantizador del Financiamiento
+11 C-PACE, tendrá el derecho a subsanar el incumplimiento según lo dispuesto en el Acuerdo
+12 de Financiamiento. Si el incumplimiento es subsanado en su totalidad dentro del período de
+13 subsanación aplicable, el Proveedor de Capital entregará una confirmación escrita de ello al
+14 Propietario y si la subsanación ocurrió después del envío de una Notificación de Ejecución,
+15 el Proveedor de Capital le enviará copia de dicha confirmación a todas las partes que
+16 recibieron la Notificación de Ejecución según requerido por el Contrato de Financiamiento y
+17 este Artículo 12 y no se tomará ninguna acción adicional de ejecución con respecto al
+18 incumplimiento subsanado.
+19 (c) A partir de la fecha de recibo o la fecha en que se presume se recibió el Aviso de
+20 Incumplimiento, el Propietario podrá impugnar el mismo ante el Tribunal de Primera
+21 Instancia de Puerto Rico con competencia dentro de un término improrrogable de sesenta
+22 (60) días naturales para residentes de Puerto Rico, o noventa (90) días naturales para no
+23 residentes.
+
+42
+1 (d) Si el incumplimiento no es subsanado dentro del período de subsanación y no se solicita
+2 revisión judicial, o si el Propietario solicita revisión y la demanda adviene final y firme en su
+3 contra, el Proveedor de Capital podrá en cualquier momento posterior otorgar y entregar
+4 una Notificación de Ejecución al Propietario, y a todas las personas según requerido por el
+5 Contrato de Financiamiento y este Artículo 12.
+6 (e) La Notificación de Ejecución se considerará para todos los propósitos del proceso de
+7 ejecución como el emplazamiento del Propietario. La Notificación de Ejecución se entregará
+8 al Propietario, a todas las personas según requerido por el Contrato de Financiamiento y al
+9 Municipio Participante en la dirección y de la manera provista en el Acuerdo de
+10 Financiamiento y el Contrato de Imposición, disponiéndose que, si el Acuerdo de
+11 Financiamiento o el Contrato de Imposición no incluye una disposición para notificaciones
+12 al Propietario, la Notificación de Ejecución se entregará mediante: (i) correo certificado con
+13 acuse de recibo a la dirección del Propietario en el Departamento de Estado de Puerto Rico o
+14 en cualquier otro registro público del Gobierno de Puerto Rico; (ii) entrega personal a través
+15 de un diligenciador autorizado en la dirección física de la Propiedad Comercial; (iii)
+16 inscripción de la instancia requerida por esta Ley en el Registro de la Propiedad; o (iv)
+17 publicación una vez en un periódico de circulación general en Puerto Rico.
+18 (f) Simultáneamente con la entrega de la Notificación de Ejecución al Propietario, el Proveedor
+19 de Capital entregará copia de la misma a: (i) todos los Acreedores Hipotecarios, Titulares de
+20 Derechos Reales y/o Titulares de Acuerdos de Vivienda Asequible sobre la Propiedad
+21 Comercial según conste en el Registro de la Propiedad; (ii) el CRIM; y (iii) el Departamento
+22 de Hacienda de Puerto Rico.
+23 (g) La Notificación de Ejecución incluirá (i) la descripción y datos de inscripción de la Propiedad
+24 Comercial en el Registro de la Propiedad; (ii) una referencia al Acuerdo de Financiamiento y
+
+43
+1 al Contrato de Imposición, y la nota marginal correspondiente; (iii) el monto adeudado al
+2 Proveedor de Capital a la fecha de la Notificación de Ejecución; (iv) una certificación de que
+3 la Notificación de Ejecución fue debidamente enviada a las partes correspondientes según
+4 requerido por este Artículo 12; (v) una declaración de que el período de subsanación
+5 aplicable ha expirado sin subsanación; (vi) la fecha, hora y lugar donde se celebrará la
+6 pública subasta de la Propiedad Comercial; y (vii) el monto mínimo de la oferta para la
+7 Propiedad Comercial en la pública subasta. La Notificación de Ejecución se radicará en la
+8 sección del Registro de la Propiedad correspondiente al Municipio donde se encuentre
+9 ubicada la Propiedad Comercial en cuestión mediante una instancia solicitando la
+10 inscripción de una nota marginal notificando la venta pública subastade la Propiedad
+11 Comercial.
+12 (h) La anotación de la Notificación de Ejecución en el Registro de la Propiedad servirá como
+13 notificación al público de la venta en pública subasta de la Propiedad Comercial,
+14 incluyendo, sin limitación, a los acreedores del Propietario y a posibles compradores.
+15 (j) Dentro de los siete (7) días posteriores a la emisión de la Notificación de Ejecución, el
+16 Proveedor de Capital publicará la Notificación de Ejecución en un periódico de circulación
+17 general en Puerto Rico.
+18 (k) (i) La pública subasta se llevará a cabo no menos de cinco (5) días después de la publicación
+19 de la Notificación de Ejecución, evidenciada por una declaración jurada otorgada por un
+20 representante autorizado del periódico de circulación general en cuestión, la cual será
+21 concluyente, salvo error manifiesto. La venta se llevará a cabo en la oficina del alcalde del
+22 Municipio Participante por el Notario de Venta en Pública Subasta bajo los procedimientos,
+23 términos y condiciones establecidos en esta Ley, su reglamento y/o las Guías del Programa.
+24 El Proveedor de Capital tendrá un crédito igual al monto adeudado por el Propietario bajo
+
+44
+1 el Acuerdo de Financiamiento más los honorarios y costos del proceso de ejecución, y podrá
+2 ofertar su crédito en la pública subasta. El pago por la Propiedad Comercial se realizará por
+3 el postor ganador en efectivo, mediante cheque certificado o transferencia bancaria a una
+4 cuenta designada por el Proveedor de Capital al adjudicarse la Propiedad Comercial al
+5 mejor postor.
+6 (ii) Si la oferta más alta por la Propiedad Comercial es inferior a la oferta mínima, el
+7 Proveedor de Capital podrá, a su discreción, (x) aceptar la oferta más alta y ejercer sus
+8 derechos y remedios bajo el Acuerdo de Financiamiento contra el Propietario para cobrar la
+9 diferencia entre la oferta más alta y el monto total adeudado al Proveedor de Capital, (y)
+10 adjudicarse la Propiedad Comercial, en cuyo caso el Proveedor de Capital podrá ejercer sus
+11 derechos y remedios bajo el Acuerdo de Financiamiento contra el Propietario para cobrar la
+12 diferencia entre la oferta más alta y el monto total adeudado al Proveedor de Capital, o (z)
+13 adjudicarse la Propiedad Comercial y liberar y exonerar al Propietario de todas las
+14 obligaciones bajo el Acuerdo de Financiamiento.
+15 (l) El título de la Propiedad Comercial objeto de la venta en pública subasta se transferirá al
+16 postor ganador mediante Escritura de Venta en Pública Subasta otorgada por el Proveedor
+17 de Capital y el postor ganador ante el Notario de Venta en Pública Subasta. La Escritura de
+18 Venta en Pública Subasta: (i) describirá la Propiedad Comercial, incluyendo sus datos de
+19 inscripción en el Registro de la Propiedad, (ii) incluirá el nombre del comprador y el precio
+20 de venta, (iii) describirá el historial procesal de la venta en pública subasta (incluyendo
+21 confirmación de que todos los requisitos estatutarios de notificación y publicación fueron
+22 cumplidos), (iv) declarará que las obligaciones garantizadas por el Gravamen C-PACE han
+23 sido satisfechas total, o parcialmente en el caso que el Proveedor de Capital acepte una
+24 oferta inferior a la oferta mínima, y el Proveedor de Capital haya decidido ejercer sus
+
+45
+1 derechos y remedios bajo el Acuerdo de Financiamiento contra el Propietario para cobrar la
+2 diferencia, e (v) incluirá cualquier otra información requerida por esta Ley, su reglamento
+3 y/o las Guías del Programa. Una copia certificada de la Escritura de Venta en Pública
+4 Subasta se radicará para inscripción en el Registro de la Propiedad. El Registrador inscribirá
+5 la transferencia de título al comprador y cancelará (a) la Notificación de Ejecución, (b)
+6 cualesquiera hipotecas, gravámenes y cargas subordinadas extinguidas por la venta en
+7 pública subasta, de conformidad con las reglas de prelación de gravámenes establecidas por
+8 esta Ley; y (c) todas las notas marginales correspondientes al Financiamiento C-PACE objeto
+9 de la venta en pública subasta.
+10 (m) Los fondos provenientes de la venta en pública subasta se distribuirán de la siguiente
+11 manera: (i) primero, al Proveedor de Capital para pagar o reembolsar los costos de la venta
+12 pública, incluyendo costos de publicación, aranceles y honorarios notariales, sellos de rentas
+13 internas, sellos forenses y aranceles del Registro de la Propiedad; (ii) segundo, al CRIM para
+14 pagar las contribuciones morosas sobre la propiedad inmueble; (iii) tercero, al Proveedor de
+15 Capital para satisfacer las obligaciones impagadas del Propietario conforme al Acuerdo de
+16 Financiamiento en el orden previsto en el mismo entre principal, intereses, penalidades,
+17 recargos, y costos y gastos; (iv) cuarto, a terceros para pagar obligaciones del Propietario a
+18 terceros garantizadas por hipotecas, gravámenes y cargas en el orden de prioridad
+19 establecido en el Artículo 10 de esta Ley; (v) quinto, al Propietario. Un resumen de la
+20 distribución de los fondos de la venta se incluirá en la Escritura de Pública Subasta. Una
+21 copia simple de la Escritura de Pública Subasta se entregará a las partes en el cuarto orden
+22 de prioridad en el inciso (iv) anterior.
+23 Artículo 13.- Acción Prohibida.
+
+46
+1 Ningún Propietario podrá ser obligado a participar en el Programa C-PACE
+2 como condición para la obtención de permisos, aprobaciones, autorizaciones, licencias,
+3 subvenciones, subsidios, decretos, concesiones u otros incentivos, exenciones o
+4 beneficios gubernamentales de cualquier índole.
+5 Artículo 14.- Exención de Responsabilidad.
+6 El Gobierno de Puerto Rico, sus municipios, funcionarios y empleados no serán
+7 responsables, en derecho o en equidad, por acciones tomadas conforme a esta Ley,
+8 excepto en casos de negligencia crasa o conducta dolosa.
+9 Artículo 15.- Prohibición de Uso de Fondos Públicos.
+10 No se utilizarán fondos públicos para solicitar o repagar los Financiamientos C-
+11 PACE, ni para cumplir con las obligaciones del Propietario bajo esta Ley, las Guías del
+12 Programa, el Acuerdo de Financiamiento, el Contrato de Imposición y/o el Gravamen
+13 C-PACE. En la implementación, operación y administración del Programa C-PACE, no
+14 se comprometerá la buena fe ni el crédito del Gobierno de Puerto Rico, sus
+15 corporaciones públicas, instrumentalidades, o municipios.
+16 Artículo 16.- Supremacía.
+17 Las disposiciones de esta Ley prevalecerán sobre cualquier otra disposición de
+18 ley, reglamento o norma que estuvieren en conflicto con ellas.
+19 Artículo 17.- Separabilidad
+20 (a) Si cualquier cláusula, párrafo, subpárrafo, oración, palabra, inciso, artículo,
+21 disposición, sección, subsección, título, capítulo, subcapítulo, acápite o parte de esta
+22 Ley fuera anulada o declarada inconstitucional, la resolución, dictamen o sentencia a
+
+47
+1 tal efecto dictada no afectará, perjudicará, ni invalidará el remanente de esta Ley. El
+2 efecto de dicha resolución, opinión o sentencia quedará limitado a la cláusula,
+3 párrafo, subpárrafo, oración, palabra, inciso, artículo, disposición, sección,
+4 subsección, título, capítulo, subcapítulo, acápite o parte de la misma que así hubiere
+5 sido anulada o declarada inconstitucional.
+6 (b) Si la aplicación a una Persona o a una circunstancia de cualquier cláusula, párrafo,
+7 subpárrafo, oración palabra, letra, artículo, disposición, sección, subsección, título,
+8 capítulo, subcapítulo, acápite o parte de esta Ley fuera invalidada o declarada
+9 inconstitucional, la resolución, dictamen o sentencia a tal efecto dictada no afectará
+10 ni invalidará la aplicación del remanente de esta Ley a aquellas Personas o
+11 circunstancias en que se pueda aplicar válidamente.
+12 (c) Si alguna disposición de esta Ley fuese objeto de reparo u objeción por parte de la
+13 Junta de Supervisión Fiscal creada al amparo del Puerto Rico Oversight,
+14 Management and Economic Stability Act (PROMESA), 48 USC §§ 2101 et seq., tal
+15 disposición se tendrá por no puesta, y las restantes disposiciones de esta Ley
+16 permanecerán inalteradas.
+17 Artículo 18.- Vigencia.
+18 Esta Ley entrará en vigor inmediatamente después de su aprobación.

@@ -1,0 +1,637 @@
+Title: 
+Official Title: 
+Source: versions - Radicado
+Media Type: application/pdf
+
+================================================================================
+
+A-131
+GOBIERNO DE PUERTO RICO
+20ma. Asamblea 4ta. Sesión
+Legislativa Ordinaria
+SENADO DE PUERTO RICO
+P. del S. 1406
+20 de agosto de 2026
+Presentado por los señores Rivera Schatz, Ríos Santiago, la señora Jiménez Santoni, los
+señores Matías Rosario, Morales Rodríguez, la señora Barlucea Rodríguez, los señores
+Colón La Santa, González López, las señoras Padilla Alvelo, Moran Trinidad, Pérez
+Soto, el señor Reyes Berríos, la señora Román Rodríguez, los señores Rosa Ramos,
+Sánchez Álvarez, Santos Ortiz, las señoras Soto Aguilú, Soto Tolentino, y el señor
+Toledo López
+Referido a la Comisión de Salud
+LEY
+Para enmendar la Ley 72-1993, según enmendada, mejor conocida como “Ley de la
+Administración de Seguros de Salud de Puerto Rico”, a los fines de consolidar la
+operación y administración de la Oficina del Programa de Medicaid de Puerto
+Rico, adscrita al Departamento de Salud, con la Administración de Seguros de
+Salud (ASES), designando la última como la Agencia Estatal Única (Single State
+Agency) para los fines de la Sección 1902 de la Ley de Seguridad Social federal
+(Social Security Act); para crear el Comité Asesor de Medicaid y el Consejo Asesor
+de Beneficiarios; para reestructurar la composición de la Junta de Directores de la
+ASES; enmendar el puesto de Director Ejecutivo de la ASES; para excluir a la ASES
+del régimen de compras centralizadas administrado por la Administración de
+Servicios Generales, autorizándola a establecer su propio proceso de compras
+aprobado por su Junta de Directores; y para otros fines relacionados.
+EXPOSICIÓN DE MOTIVOS
+En respuesta a la crisis económica y salubrista que se atravesaba en los Estados
+Unidos, el presidente Lyndon B. Johnson desarrolló en 1965 el proyecto político
+conocido como “La Gran Sociedad”. Dentro de las iniciativas más trascendentales
+
+2
+estaba reducir la pobreza y mejorar el acceso a la atención médica y los servicios a las
+comunidades, por lo que, en 1965, se enmendó el Título XIX de la Ley de Seguridad
+Social para establecer lo que actualmente se conoce como el programa Medicaid.
+Diseñado para proporcionar cobertura de atención médica a personas y familias
+de bajos ingresos, particularmente a aquellas que no cuentan con los recursos para
+sufragar los costos de un seguro médico privado, Medicaid es financiado
+conjuntamente entre el gobierno federal y los estados y territorios. Los estados
+administran el programa dentro de las pautas federales, lo que permite flexibilidad en
+la elegibilidad y la cobertura.
+En Puerto Rico se implementó Medicaid el 1 de enero de 1966, constituyendo
+uno de los programas de mayor alcance entre las comunidades de la isla. Sin embargo,
+conforme con las diversas exigencias de administración pública a través del tiempo, la
+estructura organizacional requerida por virtud federal para brindar los servicios de
+salud ha tenido que transformarse.
+En respuesta a los retos de política pública salubrista y las exigencias por parte
+del gobierno de los Estados Unidos, en 1993 se creó la Administración de Seguros de
+Salud de Puerto Rico (ASES) con la intención de optimizar los sistemas de salud
+mediante un modelo mediante el cual el Gobierno pacta una prima por persona por mes
+para brindar servicios de salud a sus asegurados, transfiriendo la responsabilidad de
+dichos servicios de salud del Gobierno a entidades privadas mediante contratación por
+el pago de dicha prima. ASES se creó como una corporación pública y no como una
+agencia del gobierno central, entre otras cosas, para dar más agilidad a sus procesos,
+ampliar su capacidad de financiar la parte del programa que corresponde al gobierno
+estatal mediante líneas de crédito, primero con el Banco Gubernamental de Fomento, y
+más recientemente con bancos comerciales e implementar los seguros de salud del
+gobierno de Puerto Rico.
+
+3
+El modelo creado en los años noventa, conocido popularmente como “la
+Reforma”, puso fin a la coexistencia de dos sistemas de salud: uno para las personas
+indigentes que tenían que conformarse con ser atendidas en facilidades públicas donde,
+a pesar del esfuerzo heroico de cientos de profesionales de salud, no se contaba con
+tecnología avanzada y estructuras físicas óptimas; y otro para quienes podían pagar un
+plan de salud privado que les aseguraba acceso a facilidades privadas en mejor estado
+físico y con mejores tecnologías. Bajo el paradigma de política pública creado por esta
+nueva estructura administrativa, aproximadamente 1.2 millones de ciudadanos se
+benefician de una amplia gama de servicios que cubren sus necesidades de salud y
+tienen acceso a las mismas facilidades de salud que el resto de la población a través de
+un programa de cuidado coordinado de salud.
+No obstante, pese al rol significativo que ha tenido ASES dentro del sistema de
+salud de Puerto Rico al amparo del programa Medicaid, la estructura actual –dividida
+entre ASES y la Oficina del Programa Medicaid adscrita al Departamento de Salud– ha
+confrontado una amplia gama de retos operacionales y administrativos, así como
+divergencias, tanto filosóficas como prácticas.
+Merece destacarse que la estructura administrativa actual, con dos entes
+separados con responsabilidades distintas sobre el programa de Medicaid, no tiene un
+equivalente a nivel de los Estados Unidos, ya que son los estados los que manejan todo
+lo relacionado con los servicios de salud de sus asegurados a través de una sola entidad
+a cargo de sus programas Medicaid, conocida como la Agencia Estatal Única (Single
+State Agency).
+La Ley del Nuevo Gobierno de Puerto Rico, Ley Núm. 122-2017, establece la
+política pública dirigida a reducir el gasto público mediante la reestructuración y
+consolidación de agencias, funciones, servicios y programas de la Rama Ejecutiva, con
+el propósito de lograr un gobierno ágil y eficiente en la prestación de servicios. En este
+contexto, el intercambio y la utilización conjunta de los recursos humanos entre la ASES
+
+4
+y el DEPARTAMENTO, así como la consolidación de oficinas, constituyen estrategias
+plenamente alineadas con la política pública dispuesta en la Ley Núm. 122-2017. Estas
+medidas permitirán alcanzar economías significativas en los costos administrativos de
+cada agencia, incluyendo gastos de renta, servicios públicos y otros costos
+operacionales.
+Además, y conforme con la reglamentación federal contenida en 42 CFR 431.12,
+se establecen los requisitos del Plan Estatal para la implementación de un Comité
+Asesor de Medicaid (Medicaid Advisory Committee) y un Consejo Asesor de Beneficiarios
+(Beneficiaries Advisory Committee) compuesto por beneficiarios de Medicaid, sus
+familiares y cuidadores, con la intención de asesorar a la agencia estatal de Medicaid
+sobre asuntos de interés relacionados con el desarrollo de políticas y la administración
+efectiva del programa.
+Asimismo, esta Asamblea Legislativa reconoce que un sistema de salud moderno
+y eficiente no puede limitarse exclusivamente al tratamiento de condiciones existentes,
+sino que debe incorporar de manera prioritaria estrategias robustas de prevención. La
+prevención de enfermedades particularmente en poblaciones vulnerables, en personas
+con enfermedades crónicas, adultos mayores y niños es una herramienta esencial de
+política pública para reducir complicaciones severas, mejorar la calidad de vida y
+disminuir gastos innecesarios en el sistema de salud. La consolidación administrativa
+entre ASES, el Programa Medicaid y la incorporación de cobertura a nuestros
+empleados estatales permitirá uniformar protocolos clínicos, optimizar programas
+preventivos, asegurar la implementación coordinada de guías basadas en evidencia y
+fortalecer iniciativas que promuevan diagnósticos tempranos y estilos de vida
+saludables. Esta visión preventiva es indispensable para garantizar la sostenibilidad
+fiscal del programa Medicaid y para mejorar los resultados de salud en Puerto Rico.
+A la luz de todo lo anterior, esta Asamblea Legislativa entiende pertinente la
+consolidación operacional y administrativa de la Oficina del Programa Medicaid en
+
+5
+Puerto Rico dentro de la Administración de Seguros de Salud de Puerto Rico, de forma
+tal que los componentes programáticos y operacionales de ambas entidades se
+consoliden en ASES, manteniendo esta última su naturaleza legal de corporación
+pública por sus beneficios operacionales y financieros.
+De esta manera, se busca que ASES opere, bajo el modelo que tienen el resto de
+los estados de la Unión, como la Agencia Estatal Única para los fines de la Sección
+1902(a)(5) de la Ley de Seguridad Social y 42 CFR 431.10, con personalidad jurídica
+propia, capacidad para demandar y ser demandada, y autonomía fiscal y
+administrativa.
+Asimismo, la Asamblea Legislativa reconoce la necesidad de que la ASES, como
+corporación pública y Single State Agency, cuente con un régimen de compras ágil y
+especializado, alineado con la naturaleza de sus funciones y responsabilidades sobre
+cientos de millones de dólares en fondos federales y estatales. En ejercicio de la potestad
+legislativa, se excluye a ASES del régimen de compras centralizado administrado por la
+Administración de Servicios Generales, facultándola para adoptar su propio proceso de
+compras mediante reglamento aprobado por su Junta de Directores, en armonía con las
+leyes aplicables y las disposiciones de PROMESA.
+Finalmente, se reafirma que ASES podrá administrar otros planes y cubiertas de
+seguros de salud que se creen por ley o que le sean asignados mediante designación
+administrativa del Gobernador, garantizando así una administración integrada y
+eficiente de la política pública de salud.
+DECRÉTASE POR LA ASAMBLEA LEGISLATIVA DE PUERTO RICO:
+1 Sección 1.- Se enmienda el Artículo II de la Ley 72-1993, según enmendada, para
+2 que se lea como sigue:
+3 “ARTÍCULO II. — DECLARACIÓN DE INTENCIÓN LEGISLATIVA.
+
+6
+1 Como parte de una reforma radical de los servicios de salud en Puerto Rico, se
+2 establece la presente ley para crear la Administración de Seguros de Salud de Puerto
+3 Rico. Se trata de una corporación pública con plena capacidad para desarrollar las
+4 funciones que la ley le encomienda.
+5 …
+6 La Administración también deberá establecer mecanismos de control dirigidos a
+7 evitar un alza injustificada en los costos de los servicios de salud y en las primas de los
+8 seguros.
+9 Se declara expresamente que la Administración será la “Oficina Estatal de Medicaid del
+10 Gobierno de Puerto Rico” y la Agencia Estatal Única (“Single State Agency”) para los fines de
+11 la Sección 1902(a)(5) de la Ley de Seguridad Social y de 42 CFR 431.10.
+12 De igual manera, se considera fundamental la composición de un Comité Asesor de
+13 Medicaid y de un Consejo Asesor de Beneficiarios de Medicaid, para dar fiel cumplimiento al
+14 mandato federal de ampliar el espectro de participación en la política pública salubrista,
+15 separados de la Junta de Directores, pero con la encomienda de proveer asesoramiento a la Junta
+16 y al director ejecutivo de ASES.
+17 Asimismo, se establece como política pública que ASES podrá administrar y operar otros
+18 seguros y planes de salud creados por ley o que le sean designados administrativamente por el
+19 Gobernador de Puerto Rico, incluyendo el plan de salud de los empleados públicos del Estado
+20 Libre Asociado de Puerto Rico.”
+21 Sección 2.- Se enmienda el Artículo III, Sección 1 de la Ley 72-1993, según
+22 enmendada, para que se lea como sigue:
+
+7
+1 “Sección 1.- Término y Frases.
+2 Para fines de esta ley, los siguientes términos y frases tendrán el
+3 significado que se expone a continuación:
+4 (a) …
+5 …
+6 (i) Comité Asesor de Medicaid: organismo creado por mandato federal en 42 CFR 431.12
+7 para asesorar y colaborar con el director ejecutivo y la Junta de Directores sobre las
+8 políticas, procesos y procedimientos dentro de las contrataciones relacionadas con el
+9 Plan de Salud Gubernamental y el funcionamiento del programa Medicaid.
+10 [(i)] (j) …
+11 (k) Consejo Asesor de Beneficiarios de Medicaid: grupo exigido por la reglamentación
+12 federal en 42 CFR 431.12, compuesto por personas que actualmente son o han sido
+13 beneficiarios de Medicaid e individuos con experiencia directa en el apoyo a
+14 beneficiarios de Medicaid (familiares y cuidadores remunerados o no remunerados de
+15 aquellos inscritos en Medicaid), para asesorar al director ejecutivo acerca de su
+16 experiencia con el programa Medicaid, así como sobre asuntos relacionados con el
+17 desarrollo de políticas y con la administración efectiva del programa Medicaid.
+18 [(j)] (l) …
+19 [(k)] (m) …
+20 [(l)] (n) …
+21 [(m)] (o) …
+22 [(n)] (p) …
+
+8
+1 [(o)] (q) …
+2 [(p)] (r) …
+3 [(q)] (s) …
+4 [(r)] (t) …
+5 [(s)] (u) …
+6 [(t)] (v) …
+7 [(u)] (w) …
+8 [(v)] (x) …
+9 (y) Oficina Estatal de Medicaid: la Administración, en su carácter de Oficina Estatal de
+10 Medicaid del Gobierno de Puerto Rico y agencia estatal única (“Single State
+11 Agency”) para la administración del programa Medicaid en Puerto Rico.
+12 [(w)] (z) …
+13 [(x)] (aa) …
+14 [(y)] (bb) …
+15 [(z)] (cc) …
+16 [(aa)] (dd) …
+17 [(bb)] (ee) …
+18 [(cc)] (ff) …
+19 [(dd)] (gg) …
+20 [(ee)] (hh) …
+21 [(ff)] (ii) …
+22 [(gg)] (jj) …
+
+9
+1 [(hh)] (kk) …”
+2 Sección 3.- Se enmienda el Artículo IV de la Ley 72-1993, según enmendada, para
+3 que se lea como sigue:
+4 “ARTÍCULO IV. — ADMINISTRACIÓN DE SEGUROS DE SALUD DE PUERTO
+5 RICO
+6 Sección 1. —…
+7 Sección 2.- Propósitos, Funciones y Poderes [:].
+8 La Administración será el organismo gubernamental encargado de la
+9 implantación de las disposiciones de esta ley. A esos fines, tendrá los siguientes
+10 poderes, funciones, que radicarán su Junta de Directores:
+11 (a) [Implantar planes de servicios médico-hospitalarios basados en seguros de
+12 salud.] Establecer planes de servicios médico-hospitalarios de acuerdo con la
+13 normativa relacionada con los seguros de salud.
+14 (b) …
+15 (c) …
+16 …
+17 …
+18 …
+19 …
+20 (t) Fungir como administrador único del Plan Estatal (State Plan) de Medicaid en
+21 Puerto Rico, en virtud de la exención otorgada bajo la Ley de Cooperación
+
+10
+1 Intergubernamental de 1968 (Intergovernmental Cooperation Act of 1968) y de las
+2 disposiciones de la Sección 1902 de la Ley de Seguridad Social.
+3 (u) Administrar los fondos locales y federales adscritos al programa Medicaid de acuerdo
+4 con las disposiciones del Plan Estatal (State Plan), los requisitos establecidos entre los
+5 Títulos XI y XIX de la Ley de Seguridad Social, la reglamentación federal aplicable y
+6 directrices oficiales de los Centros de Servicios de Medicare y Medicaid (CMS, por
+7 sus siglas en inglés).
+8 (v) Supervisar todo lo relacionado con los procedimientos apelativos por parte de
+9 organizaciones de atención médica administrada (MCO), administradores de
+10 beneficios de farmacias (PBM), proveedores, organizaciones Medicare Advantage
+11 (MAO) y beneficiarios, en cumplimiento con las leyes, normas, reglamentos, políticas
+12 y directrices estatales y federales que rigen el programa Medicaid.
+13 (w) Administrar y operar el plan de seguro de salud que el Gobierno de Puerto Rico
+14 provea a sus empleados públicos, según establecido por ley o mediante designación
+15 administrativa del Gobernador de Puerto Rico, así como cualesquiera otros planes o
+16 programas de seguros de salud que se creen por ley o que le sean asignados por el
+17 Gobernador.
+18 (x) Cualquier otra facultad y responsabilidad necesaria para cumplir con los propósitos
+19 de esta Ley y con los requisitos federales aplicables al programa Medicaid ahora parte
+20 de la ASES y a los demás programas de salud que administre. Incluyendo pero no
+21 limitándose a solicitar fondos adicionales que puedan impactar el costo de los
+22 beneficios.
+
+11
+1 Sección 2-A. —…
+2 Sección 2-B. —…
+3 Sección 3.- Composición de la Junta de Directores [:].
+4 La Junta de Directores de la Administración estará compuesta por [once (11)
+5 miembros. Seis (6) de ellos serán miembros ex officio y cinco (5) serán nombrados
+6 por el Gobernador de Puerto Rico con el consejo y consentimiento del Senado.] los
+7 siguientes siete (7) miembros:
+8 (a) El Secretario del Departamento de Salud
+9 (b) El Comisionado de Seguros
+10 (c) El Administrador de la Administración de Servicios de Salud Mental y Contra la
+11 Adicción (ASSMCA)
+12 (d) El Director Ejecutivo de la Corporación del Fondo del Seguro del Estado (CFSE)
+13 (e) El Secretario del Departamento de Hacienda
+14 (f) El Director Ejecutivo de la Oficina de Gerencia y Presupuesto (OGP)
+15 (g) El Director Ejecutivo de la Autoridad de Asesoría Financiera y Agencia Fiscal
+16 (AAFAF)
+17 `De surgir algún conflicto de interés, el miembro de la Junta de Directores concernido
+18 deberá abstenerse de cualquier discusión y deliberación, relacionada directa o indirectamente, con
+19 su interés ante la consideración del organismo, y así debe quedar consignado en la minuta
+20 correspondiente.
+21 [Sección 4. — Miembros ex officio.
+
+12
+1 Los Secretarios de Salud y de Hacienda, el Administrador de la
+2 Administración de Servicios de Salud Mental y Contra la Adicción (ASSMCA), el
+3 Director de la Oficina de Gerencia y Presupuesto, el Presidente del Banco
+4 Gubernamental de Fomento para Puerto Rico y el Comisionado de Seguros, o sus
+5 delegados, serán los seis (6) miembros ex officio de la Junta de Directores.
+6 Sección 5. — Calificaciones de los Miembros de la Junta de Directores por
+7 Nombramientos.
+8 Los cinco (5) miembros de la Junta de Directores que no sean natos deberán
+9 ser personas de reconocida probidad moral. De éstos uno (1) será profesional
+10 competente en la industria de seguros; dos (2) serán proveedores competentes dentro
+11 de la Reforma de Salud, de los cuales uno será médico primario; uno (1) representará
+12 a los beneficiarios del seguro médico-hospitalario; y uno (1) será un representante del
+13 interés público. Este último no podrá tener intereses ni podrá pertenecer a grupos ya
+14 representados en la Junta ni podrá tener relaciones comerciales ni contractuales con
+15 instalaciones médico-hospitalarias, ni con la industria de seguros de salud, ni con
+16 proveedores de servicio de salud que no sean las de asegurador-asegurado,
+17 asegurador reclamante, paciente-médico o paciente-hospital.]
+18 Sección [6] 4.- Término de los Miembros de la Junta de Directores.
+19 [Los miembros de la Junta de Directores que no sean miembros natos serán
+20 nombrados por términos de seis (6) años cada uno y ocuparán sus posiciones hasta
+21 que sus sucesores sean nombrados. Los nombramientos originales serán uno (1) por
+22 dos (2) años; uno (1) por cuatro (4) años; y dos (2) por seis (6) años.] Los miembros de la
+
+13
+1 Junta de Directores ocuparán sus posiciones hasta que estos dejen sus puestos de jefe de sus
+2 respectivas agencias.
+3 En caso de que un miembro de la Junta de Directores no pueda concluir su
+4 término por razón de renuncia, destitución, incapacidad o muerte, el sucesor de este
+5 dentro de su agencia correspondiente ya sea interino, designado o en propiedad, ocupará su
+6 puesto por el resto del término.
+7 Sección [7] 5.- Oficiales de la Junta de Directores.
+8 [El Gobernador de Puerto Rico nombrará al Presidente de la Junta de
+9 Directores de entre sus miembros.] El Presidente de la Junta de Directores será el Secretario
+10 de Salud de Puerto Rico. La Junta de Directores seleccionará de entre sus miembros: un
+11 vicepresidente, quien sustituirá al presidente en ausencia de éste, así como a un
+12 secretario.”
+13 Sección [8] 6.- Reuniones y Quórum.
+14 (a) …
+15 (b) La mayoría de los miembros de la Junta de Directores constituirá quórum
+16 para las reuniones. Todo acuerdo o determinación de la Junta requerirá el
+17 voto afirmativo de [por lo menos cinco (5) miembros.] la mayoría de los
+18 miembros. La función de cada miembro de la Junta, así como su asistencia a las
+19 reuniones, será indelegable.”
+20 Sección [9] 7.- Compensación.
+21 Los miembros [natos] de la Junta de Directores no recibirán remuneración
+22 alguna por el desempeño de sus funciones. [Aquellos miembros de la Junta de
+
+14
+1 Directores que no sean funcionarios o empleados públicos tendrán derecho al pago
+2 de una dieta diarias que no excederá de cien dólares ($100.00) por cada reunión a la
+3 que asista.]
+4 Sección [10] 8. — [Remoción:] Régimen de Compras; exclusión de la Administración
+5 de Servicios Generales.
+6 Los miembros de la Junta de Directores que no sean miembros natos podrán
+7 ser removidos por el Gobernador de Puerto Rico por incompetencia en el desempeño
+8 de sus deberes, o por cualquier otra causa justificada, previa formulación de cargos y
+9 la oportunidad de ser oídos ante la Junta.]
+10 No obstante lo dispuesto en la Ley 73-2019, según enmendada, conocida como “Ley de la
+11 Administración de Servicios Generales para la Centralización de las Compras del Gobierno de
+12 Puerto Rico de 2019”, la Administración, en su carácter de corporación pública y con los poderes
+13 y funciones delegados a través de esta Ley, se declara entidad exenta del régimen de compras
+14 centralizadas administrado por la Administración de Servicios Generales, para la adquisición de
+15 bienes, obras y servicios no profesionales necesarios para la operación de los programas de salud
+16 que administra.
+17 (a) ASES adoptará, mediante reglamento aprobado por su Junta de Directores y conforme
+18 a la Ley 38-2017, un proceso de compras y contratación propio, ágil y competitivo,
+19 que garantice el uso eficiente y transparente de los fondos públicos, la libre
+20 competencia, la igualdad de oportunidades entre suplidores y el cumplimiento con las
+21 disposiciones aplicables de PROMESA, así como con los requisitos de los fondos
+22 federales, incluyendo los de Medicaid.
+
+15
+1 (b) El proceso de compras de ASES deberá:
+2 1) Establecer procedimientos claros para la planificación, subasta,
+3 adjudicación y formalización de contratos de bienes, obras y servicios no
+4 profesionales;
+5 2) Incluir controles internos adecuados para la prevención, detección y
+6 corrección de riesgos de fraude, desperdicio y abuso en la contratación;
+7 3) Prever la participación de la Junta de Directores en la aprobación de las
+8 políticas de compras y en la supervisión general del programa de
+9 adquisiciones;
+10 4) Estar alineado con los principios de economía, eficiencia y eficacia
+11 requeridos por el Gobierno Federal para la utilización de fondos de
+12 Medicaid y otros fondos federales relacionados.
+13 (c) A los fines de hacer efectiva la exención aquí dispuesta, se autoriza a la Asamblea
+14 Legislativa a enmendar, según sea necesario, la Ley 73-2019, según enmendada,
+15 para incluir a ASES como entidad exenta expresa de su aplicación, y a ASES para
+16 adoptar cualquier disposición reglamentaria interna necesaria para la implantación
+17 de esta Sección.
+18 Sección [11] 9.- Aplicación de las Disposiciones de la Ley de Ética Gubernamental
+19 [:].
+20 Los miembros de la Junta de Directores estarán sujetos a las disposiciones de la
+21 Ley [Núm. 12 de 24 de julio de 1985, conocida como "Ley de Ética Gubernamental de
+
+16
+1 Puerto Rico"] 1-2012, según enmendada, mejor conocida como “Ley Orgánica de la Oficina de
+2 Ética Gubernamental de Puerto Rico”, particularmente lo relacionado con la radicación de
+3 Sección [12] 10. — Inmunidad
+4 …”
+5 Artículo 4.- Se enmienda el Artículo V de la Ley 72-1993, según enmendada,
+6 mejor conocida como “Ley de la Administración de Seguros de Salud de Puerto Rico”,
+7 para que se lea como sigue:
+8 “ARTÍCULO V. — DIRECTOR EJECUTIVO
+9 Sección 1.- Nombramiento del Director Ejecutivo.
+10 El Presidente de la [La] Junta de Directores nombrará a un Director Ejecutivo,
+11 quien será responsable del buen funcionamiento de la Administración. El nombramiento
+12 del Director Ejecutivo deberá ser aprobado por los miembros de la Junta de Directores, ya sea
+13 mediante reunión ordinaria o extraordinaria.
+14 Sección 2.- Calificaciones del Director Ejecutivo.
+15 El Director Ejecutivo deberá ser una persona de comprobada probidad moral y
+16 [reconocido peritaje en el área de la agencia de seguros de salud.] poseer suficientes
+17 conocimientos, experiencia y reconocido peritaje en el área de seguros de salud y administración
+18 de programas de salud, incluyendo el funcionamiento de Medicaid.
+19 Sección 3.- Término del Nombramiento y Remuneración.
+20 El Director Ejecutivo ocupará su cargo a voluntad del Presidente de la Junta de
+21 Directores, y desempeñará sus funciones con arreglos a las normas y condiciones que
+
+17
+1 esta Ley establezca. La Junta [también] fijará la remuneración y los demás beneficios
+2 del Director Ejecutivo.”
+3 Sección 4.- Funciones y Deberes del Director Ejecutivo.
+4 [EL] El Director Ejecutivo tendrá todos los Poderes y facultades que le
+5 sean delegados por la Junta de Directores, incluyendo los que se enumeran a
+6 continuación, sin ánimo de limitarlos.
+7 (a) …
+8 (b) …
+9 (c) …
+10 (d) …
+11 (e) …
+12 (f) Ejercer la función nominadora, pudiendo nombrar, contratar, trasladar, remover,
+13 asignar responsabilidades y conferir facultades al personal de la Administración a
+14 base de criterios que propicien el uso más eficiente de sus recursos.
+15 (g) Delegar en sus subalternos aquellas facultades, poderes, deberes y responsabilidades
+16 que entienda convenientes para agilizar los trámites administrativos y la prestación
+17 de los servicios.
+18 (h) Contratar personal de otros departamentos y agencias, instrumentalidades,
+19 corporaciones públicas y municipios fuera de sus horas regulares de trabajo que sean
+20 indispensables para el funcionamiento de la Administración y de sus programas, sin
+21 sujeción a lo dispuesto en el Artículo 177 del Código Político de Puerto Rico, previa
+22 autorización del jefe del organismo gubernamental correspondiente. Con relación a la
+
+18
+1 contratación del personal técnico especializado de otras agencias, el director ejecutivo
+2 deberá realizar gestiones con la Oficina de Administración y Transformación de los
+3 Recursos Humanos y con Servicios de Empleo, dejando constancia escrita de los
+4 esfuerzos por reclutar el personal necesario para los programas de la Administración
+5 y de la imposibilidad de conseguir ese personal de las agencias gubernamentales.
+6 (i) Realizar estudios e investigaciones, incluyendo aquellos de naturaleza social,
+7 científica y técnica, que sean necesarios para llevar a cabo sus funciones y para
+8 brindar asesoramiento a instituciones y organizaciones públicas y privadas.
+9 (j) Promulgar, enmendar y derogar normas y reglamentos para el funcionamiento
+10 interno de la Administración y aquellos que sean necesarios para poner en vigor esta
+11 ley.
+12 (k) Revisar y estudiar la legislación, reglamentación y órdenes administrativas que rigen
+13 las funciones, programas y organismos gubernamentales que se han transferido a la
+14 Administración y someter a la Junta las recomendaciones que entienda necesarias y
+15 convenientes.
+16 (l) Solicitar y obtener la cooperación de otros departamentos, instrumentalidades y
+17 corporaciones públicas o municipios, en cuanto al uso de personal, oficinas, equipo,
+18 materiales y otros. Estos organismos quedan autorizados para prestar dicha
+19 cooperación a la Administración.
+20 (m) Formular y someter, con el concurso del secretario de Salud, la petición de
+21 presupuesto a la Oficina de Gerencia y Presupuesto.
+
+19
+1 (n) Adquirir equipo, materiales y la propiedad mueble e inmueble que sean necesarias
+2 para el funcionamiento de la Administración.
+3 (o) Administrar cualquier programa federal que, por su naturaleza, propósito y alcance
+4 esté relacionado con las funciones de la Administración. A estos fines concertará los
+5 convenios o acuerdos necesarios para que el Gobierno de Puerto Rico pueda recibir
+6 dichos fondos y beneficios.
+7 (p) Concertar acuerdos con los correspondientes organismos gubernamentales de los
+8 varios estados de la Unión y del Gobierno Federal sobre el intercambio de información
+9 de programas, estudios e investigaciones relacionados con las funciones que le han
+10 sido encomendadas por esta ley.
+11 (q) Negociar los acuerdos con las aseguradoras que administran el plan y contratar
+12 firmas actuariales para que apoyen en dicho proceso y certifiquen la razonabilidad
+13 actuarial de las primas negociadas.
+14 (r) Promover un ambiente de colaboración y coordinación entre todos los componentes
+15 del programa Medicaid, incluyendo los proveedores, las aseguradoras, PBM, entre
+16 otros.
+17 (s) Cualquier otra que la Junta de Directores entienda meritoria para lograr los
+18 propósitos enumerados en esta ley y el cumplimiento de los requisitos federales y
+19 estatales aplicables.”
+20 Artículo 5.- Se crea un nuevo Artículo X en la Ley Ley 72-1993, según
+21 enmendada, para que se lea como sigue:
+
+20
+1 “ARTÍCULO X. – CONSOLIDACIÓN CON EL PROGRAMA DE MEDICAID DE
+2 PUERTO RICO.
+3 Sección 1.- Consolidación.
+4 Se dispone que la Oficina del Programa de Medicaid de Puerto Rico se consolidará bajo la
+5 Administración y se designa expresamente como la Agencia Estatal Única (“Single State
+6 Agency”) del Gobierno de Puerto Rico para la administración del programa Medicaid, conforme
+7 a la Sección 1902(a)(5) de la Ley de Seguridad Social y 42 CFR 431.10.
+8 Se consolidan en la Administración todas las funciones operacionales y administrativas
+9 de la actual Oficina del Programa Medicaid adscrita al Departamento de Salud.
+10 Como corporación pública, la Administración continuará teniendo existencia perpetua
+11 con personalidad jurídica independiente y separada de cualquier otra entidad, agencia,
+12 departamento o instrumentalidad del Gobierno de Puerto Rico y estará regida por una Junta de
+13 Directores.
+14 Sección 2.- Creación y Composición del Comité Asesor de Medicaid (“Medicaid Advisory
+15 Committee”).
+16 Se crea dentro de la Administración un Comité Asesor de Medicaid (“Medicaid Advisory
+17 Committee”), el cual es un organismo asesor requerido por mandato federal, conforme con el 42
+18 CFR 431.12, cuyos miembros serán nombrados por el Presidente de la Junta de Directores de la
+19 ASES, de conformidad con las disposiciones de dicho reglamento federal en cuanto a
+20 composición, representación de beneficiarios y demás requisitos aplicables.
+21 El Comité Asesor estará compuesto por diecisiete (17) miembros.
+
+21
+1 Los nombramientos deberán realizarse de manera tal que se cumpla con los requisitos de
+2 representación de beneficiarios y partes interesadas establecidos en 42 CFR 431.12, según
+3 enmendado.
+4 Sección 3.- Creación y Composición del Consejo Asesor de Beneficiarios (“Beneficiaries
+5 Advisory Committee”)
+6 Se crea dentro de la Administración un Consejo Asesor de Beneficiarios (“Beneficiaries
+7 Advisory Committee”), requerido por mandato federal, conforme con el 42 CFR 431.12,
+8 compuesto por personas que actualmente son o han sido beneficiarios de Medicaid/ASES y
+9 personas con experiencia directa en el apoyo a beneficiarios de Medicaid/ASES (familiares y
+10 cuidadores remunerados o no remunerados de personas inscritas en Medicaid/ASES), para
+11 asesorar al director ejecutivo sobre su experiencia con las cubiertas establecidas en esta Ley, sobre
+12 asuntos de interés relacionados con el desarrollo de políticas públicas y asuntos relacionados con
+13 la administración eficiente del Plan de Salud según estipulado.
+14 Los miembros del Consejo Asesor de Beneficiarios serán nombrados por el presidente de la
+15 Junta de Directores de la Administración, de conformidad con las disposiciones aplicables de 42
+16 CFR 431.12 y demás reglamentación federal, garantizando la representación significativa de
+17 beneficiarios, cuidadores y otras partes interesadas.
+18 (a) Veinticinco por ciento (25%) de los miembros del Comité Asesor de Medicaid
+19 establecidos en la Sección 17 de esta ley también deberán ser miembros del Consejo
+20 Asesor de Beneficiarios.
+
+22
+1 (b) Previo a sus reuniones entre ambos organismos, el Consejo Asesor de Beneficiarios
+2 deberá reunirse por separado del Comité Asesor de Medicaid, con la frecuencia que
+3 establezca el director ejecutivo.
+4 Sección 4.- Participación y Alcance de los Organismos Asesores.
+5 Los participantes de ambos organismos asesorarán y darán su insumo al director
+6 ejecutivo sobre asuntos relacionados con el desarrollo de políticas y con la administración
+7 eficaz incluidos en esta Ley. Como mínimo, estos organismos asesores deberán determinar,
+8 en colaboración con el director ejecutivo, sobre cuáles temas brindar asesoramiento en
+9 relación con:
+10 (a) Propuestas de cambios a los servicios de salud;
+11 (b) Coordinación de la atención de salud;
+12 (c) Calidad de los servicios de salud;
+13 (d) Procesos de elegibilidad, inscripción y renovación de los planes bajo la ASES;
+14 (e) Comunicaciones con los beneficiarios y proveedores por parte de la Administración y
+15 de las MCO de Medicaid, los PIHP, los PAHP, las entidades PCCM o los PCCM,
+16 según se definen en la sección 438.2 de CFR;
+17 (f) Acceso lingüístico, equidad en la salud, así como disparidades y sesgos en el programa
+18 Medicaid;
+19 (g) Acceso a los servicios; y
+20 (h) Cualquier otro asunto que afecte la prestación o los resultados de los servicios de
+21 atención médica y de salud en el programa de Medicaid, según lo determine el director
+22 ejecutivo.
+
+23
+1 Sección 5.- Transferencias.
+2 Sujeto a lo establecido en esta ley, se transferirán a Administración todas las obligaciones
+3 contraídas por la Oficina del Programa Medicaid de Puerto Rico. Para esto, dentro de los
+4 siguientes treinta (30) días calendario posteriores a la aprobación del Plan de Transición por
+5 parte de CMS, la Autoridad de Asesoría Financiera y Agencia Fiscal de Puerto Rico (AAFAF),
+6 con la asistencia de la Oficina de Gerencia y Presupuesto (OGP), habilitarán y comenzarán un
+7 procedimiento de consolidación del presupuesto operacional, activos, pasivos y deudas existentes
+8 de ambas dependencias. Dicho procedimiento se completará dentro de los siguientes noventa (90)
+9 días calendario luego de haber comenzado el procedimiento de consolidación, siguiendo los
+10 parámetros de la Ley 2-2017, según enmendada, mejor conocida como “Ley de la Autoridad de
+11 Asesoría Financiera y Agencia Fiscal de Puerto Rico”, la Ley Federal PROMESA, y según el
+12 marco legal establecido en la Ley 53 de 26 de octubre de 2021, conocida como “Ley para Ponerle
+13 Fin a la Quiebra de Puerto Rico”, entre otras leyes aplicables.
+14 Para cumplir con lo dispuesto en el inciso (a), el director de OGP, a solicitud del director
+15 ejecutivo de la Administración, tendrá el poder para realizar los movimientos de personal,
+16 inventario y de presupuesto que entienda pertinentes.
+17 Sección 6.- Disposiciones Relacionadas al Capital Humano, Derechos de los Empleados y
+18 Funcionarios y Retiro.
+19 Los empleados que, a la fecha en que entre en vigor esta ley, ocupaban puestos regulares
+20 con funciones permanentes en la Oficina del Programa Medicaid Estatal serán trasladados a la
+21 Administración con el estatus de nombramiento que poseían al momento de la aprobación de esta
+22 ley.
+
+24
+1 El personal de la Oficina del Programa Medicaid Estatal conservará todos los derechos,
+2 obligaciones, beneficios, condiciones y situaciones, incluyendo la antigüedad que tenían al
+3 momento de la aprobación de esta ley y el derecho, según aquellas leyes o reglamentos vigentes al
+4 momento de la aprobación de esta ley, en la respectiva entidad en la cual trabajaban, con respecto
+5 al empleo o reempleo en el servicio del Gobierno. Si el empleado fuere beneficiario de cualquier
+6 sistema o sistemas de pensión, retiro o fondo de ahorro y préstamos, retendrá los derechos,
+7 privilegios, obligaciones y estado de pensión, retiro o fondo de ahorro y préstamos, respecto a los
+8 mismos que la ley prescribe para el personal de la Oficina del Programa Medicaid Estatal.
+9 Para lograr el objetivo de retención e integración de los recursos humanos, el director de la
+10 OGP podrá adoptar todas las medidas y decisiones que sean necesarias relacionadas con la
+11 administración del personal transferido y existente, que permitan una adecuada y flexible
+12 integración de puestos y clases, conforme a sus poderes y facultades contenidos en la legislación
+13 aplicable.
+14 La Junta de Directores aprobará un plan de clasificación y retribución y un reglamento de
+15 personal para que aplique a la administración de los recursos humanos, conforme se establece
+16 mediante esta ley, de conformidad a la legislación aplicable sobre esta materia. Disponiéndose
+17 que, en esta reglamentación, sin que constituya una limitación, se incluirán disposiciones que
+18 permitan la asignación del personal donde se estime conveniente y necesario por el director
+19 ejecutivo, a fin de asegurar la prestación eficiente y eficaz de los servicios.
+20 Ni las disposiciones de esta ley, ni las disposiciones de otra ley general o supletoria podrán
+21 ser utilizadas durante el proceso de reorganización como fundamento para el despido de ningún
+22 empleado o empleada con un puesto regular de las agencias que mediante esta ley se reorganizan.
+
+25
+1 Sección 7.- Divulgación.
+2 Se autoriza a la Administración a educar e informar a los ciudadanos sobre el impacto del
+3 proceso de consolidación establecido en esta ley, con la intención de asegurar que los ciudadanos
+4 estén informados sobre los cambios en los deberes y funciones de las agencias concernidas, los
+5 nuevos procedimientos a seguir y los derechos y obligaciones de los ciudadanos.
+6 Sección 8.- Reglamentación.
+7 Se ordena a ASES a tomar todas las medidas administrativas y reglamentarias necesarias
+8 a fin de lograr la efectiva consecución de lo dispuesto en esta ley durante los próximos noventa
+9 (90) días a partir de la aprobación final del plan de transición como dispuesto en la Sección 9 de
+10 este Artículo, en coordinación con la OGP y con la AAFAF.
+11 Sección 9.- Plan de Transición.
+12 El Secretario de Salud, en conjunto con la Puerto Rico Federal Affairs Administration
+13 (PRFAA, por sus siglas en inglés) y el Director Ejecutivo de la Administración, deberán elaborar
+14 un plan de transición, el cual será enviado a los Centros de Servicios de Medicare y Medicaid
+15 (CMS, por sus siglas en inglés) para su aprobación.”
+16 Artículo 6.- Separabilidad.
+17 Si cualquier cláusula, párrafo, subpárrafo, oración, palabra, letra, artículo,
+18 disposición, sección, subsección, título, capítulo, subcapítulo, acápite o parte de esta ley
+19 fuera anulada o declarada inconstitucional, la resolución, dictamen o sentencia a tal
+20 efecto dictada no afectará, perjudicará ni invalidará el remanente de la ley.
+21 Artículo 7.- Enmiendas al Plan Estatal.
+
+26
+1 El Secretario del Departamento de Salud, en conjunto con el PRFAA y el Director
+2 Ejecutivo de la Administración de Seguros de Salud (ASES), tendrán la responsabilidad
+3 de llevar a cabo las gestiones necesarias para asegurar que los Centros de Servicios de
+4 Medicare y Medicaid (CMS, por sus siglas en inglés) realicen las enmiendas necesarias
+5 al Plan Estatal (“State Plan”) para convertir a la ASES en la Agencia Estatal Única
+6 (“Single State Agency”) para el Gobierno de Puerto Rico.
+7 Artículo 8.- Relación con otras leyes.
+8 La Administración de Seguros de Salud estará exenta de las disposiciones de la
+9 Ley 73-2019, según enmendada, mejor conocida como “Ley de la Administración de
+10 Servicios Generales para la Centralización de las Compras del Gobierno de Puerto Rico
+11 de 2019”.
+12 Artículo 9.- Vigencia.
+13 Esta Ley entrará en vigor sesenta (60) días después de la aprobación del plan de
+14 transición y las enmiendas al Plan Estatal de parte de los CMS.

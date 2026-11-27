@@ -1,0 +1,336 @@
+Title: 
+Official Title: 
+Source: versions - Radicado
+Media Type: application/pdf
+
+================================================================================
+
+A-135
+GOBIERNO DE PUERTO RICO
+20 ma. Asamblea 4ta. Sesión
+Legislativa Ordinaria
+SENADO DE PUERTO RICO
+P. del S. 1411
+20 de agosto de 2026
+Presentado por los señores Rivera Schatz, Ríos Santiago, la señora Jiménez Santoni, los
+señores Matías Rosario, Morales Rodríguez, la señora Barlucea Rodríguez, los señores Colón
+La Santa, González López, las señoras Padilla Alvelo, Moran Trinidad, Pérez Soto, el señor
+Reyes Berríos, la señora Román Rodríguez, los señores Rosa Ramos, Sánchez Álvarez, Santos
+Ortiz, las señoras Soto Aguilú, Soto Tolentino, y el señor Toledo López
+Referido a la Comisión de Innovación, Reforma y Nombramientos
+LEY
+Para enmendar las Secciones 8 y 9 de la Ley Núm. 139 de 26 de junio de 1968, según
+enmendada, conocida como “Ley de Beneficios por Incapacidad Temporal”;
+enmendar los Artículos 1 y 12 de la Ley Núm. 428 de 15 de mayo de 1950, según
+enmendada, conocida como “Ley del Seguro para Chóferes y Otros Empleados”,
+a los fines de consolidar y uniformar la fecha de radicación de las planillas
+relacionadas con las contribuciones sobre los salarios pagados a los empleados,
+en cumplimiento con lo dispuesto en el Artículo 33 de la Ley Núm. 65-2025;
+armonizar las disposiciones aplicables al pago de dichas contribuciones; y para
+otros fines relacionados.
+EXPOSICIÓN DE MOTIVOS
+El Gobierno de Puerto Rico tiene el compromiso de facilitar los servicios que reciben
+los ciudadanos y simplificar los procesos que deben cumplir los patronos y las empresas.
+Como parte de este esfuerzo, se han impulsado iniciativas dirigidas a modernizar la
+administración pública, reducir trámites innecesarios y promover una gestión
+gubernamental más ágil y eficiente.
+
+2
+En esa dirección, se aprobó la Ley Núm. 65 de 17 de julio de 2025, con el propósito
+de simplificar y uniformar las fechas de presentación de distintas planillas e informes
+requeridos a los negocios en Puerto Rico, así como facilitar la integración y transferencia
+digital de información entre las agencias gubernamentales.
+Particularmente, el Artículo 33 de la Ley Núm. 65-2025 dispone que el Secretario de
+Hacienda y la Secretaria del Trabajo y Recursos Humanos suscriban un acuerdo
+colaborativo para consolidar, en un solo formulario por período, las planillas trimestrales
+y anuales relacionadas con los impuestos de nómina que presentan los patronos sobre los
+salarios pagados. Asimismo, dispone que la presentación y el pago correspondiente se
+realicen a través del Sistema Unificado de Rentas Internas (SURI), o cualquier sistema
+que en el futuro lo sustituya.
+La consolidación de las fechas de radicación de estas planillas constituye un paso
+necesario para alcanzar ese objetivo. La existencia de fechas y ciclos contributivos
+distintos obliga a los patronos a cumplir con calendarios y procesos separados para
+obligaciones relacionadas con una misma actividad: el pago de salarios a sus empleados.
+Esta fragmentación genera trámites adicionales y dificulta la integración de los procesos
+administrativos y tecnológicos del Gobierno.
+El Departamento del Trabajo y Recursos Humanos administra diversos programas
+dirigidos a proteger la seguridad económica de los trabajadores ante determinadas
+circunstancias que les impiden continuar generando ingresos. Entre las leyes que forman
+parte de este marco se encuentran la Ley Núm. 74 de 21 de junio de 1956, según
+enmendada, conocida como “Ley de Seguridad en el Empleo de Puerto Rico”; la Ley
+Núm. 428 de 15 de mayo de 1950, según enmendada, conocida como “Ley de Seguro
+Social para Chóferes y Otros Empleados”; y la Ley Núm. 139 de 26 de junio de 1968, según
+enmendada, conocida como “Ley de Beneficios por Incapacidad Temporal”.
+
+3
+Estos programas forman parte de la legislación social del trabajo y son financiados,
+en todo o en parte, mediante contribuciones relacionadas con la nómina. Sin embargo, las
+Leyes Núm. 139 y Núm. 428 establecen ciclos contributivos que no están uniformados
+con los aplicables a otras obligaciones administradas por el Departamento del Trabajo y
+Recursos Humanos. Como resultado, los patronos deben atender distintas fechas de
+radicación y pago para obligaciones de naturaleza relacionada.
+La uniformidad de estas fechas permitirá simplificar el cumplimiento patronal,
+reducir la duplicidad de trámites y facilitar la consolidación de las planillas relacionadas
+con la nómina. Asimismo, permitirá una integración más efectiva de estos procesos con
+SURI y facilitará el intercambio de información entre el Departamento del Trabajo y
+Recursos Humanos y el Departamento de Hacienda.
+Esta consolidación también permitirá al Gobierno administrar de manera más
+eficiente la información contributiva, reducir cargas administrativas y establecer un
+proceso más sencillo y predecible para los patronos. De esta manera, se adelanta el
+propósito de que obligaciones contributivas relacionadas puedan ser atendidas bajo
+fechas y procesos uniformes, en lugar de mantener calendarios separados que dificulten
+su cumplimiento.
+Por tanto, esta Asamblea Legislativa entiende necesario enmendar las Leyes Núm.
+139 y Núm. 428 para consolidar y uniformar las fechas de radicación de las planillas
+correspondientes, armonizar sus ciclos contributivos y facilitar su integración con los
+procesos establecidos en el Artículo 33 de la Ley Núm. 65-2025. Con ello, se promueve un
+sistema de cumplimiento más sencillo, eficiente y uniforme para los patronos de Puerto
+Rico.
+DECRÉTASE POR LA ASAMBLEA LEGISLATIVA DE PUERTO RICO:
+
+A-135
+1 Artículo 1. – Se enmienda la Sección 8 de la Ley Núm. 139 de 26 de junio de 1968,
+2 según enmendada, conocida como la Ley de Beneficios por Incapacidad Temporal, para
+3 que se lea como sigue:
+4 “Sección 8. —
+5 (a) Pago de contribuciones por los patronos. —…
+6 (b)…
+7 (c) Pago de Contribuciones
+8 [Las contribuciones se acumularán y serán pagaderas por cada patrono según el
+9 Secretario lo disponga por reglamento.] Las contribuciones deberán pagarse por cada
+10 trimestre natural que concluya el 31 de marzo, 30 de junio, 30 de septiembre y 31 de diciembre,
+11 sobre los salarios pagados durante el trimestre correspondiente. Dichas contribuciones se
+12 acumularán, vencerán y serán pagaderas no más tarde del último día del mes siguiente al cierre de
+13 cada trimestre natural. El Secretario queda facultado para establecer, mediante reglamento,
+14 excepciones al término dispuesto para el pago de dichas contribuciones.
+15 (d) Penalidades y Recargos-
+16 Cada patrono rendirá aquellos informes que el Secretario requiera mediante reglamento,
+17 normas y/o procedimientos para asegurar el pago de contribuciones y la administración
+18 de esta ley.
+19 (1) Penalidad por no rendir informe para determinar la contribución.— Cualquier
+20 patrono que dejare de rendir cualquier informe o declaración para determinar la
+21 contribución en el término [prescrito por el Secretario de conformidad con esta ley]
+22 establecido en el inciso (c ) de esta Sección, vendrá obligado a pagar, [en adición] además de
+
+5
+1 [a] la contribución impuesta [y como parte de la misma], una penalidad equivalente al
+2 cinco por ciento (5%) de la contribución adeudada por mes natural o fracción de mes en
+3 que dicha omisión exista hasta un máximo de veinticinco por ciento (25%), a menos que
+4 demuestre que tal omisión se deba a circunstancias ajenas al patrono. Estas circunstancias
+5 serán determinadas por el Secretario mediante reglamento, en coordinación con el
+6 Secretario de Hacienda, dentro de los próximos sesenta (60) días a partir de la fecha de
+7 vigencia de esta ley. La reglamentación establecida para fines de esta cláusula será
+8 también de aplicación para fines de la cláusula (2) de este inciso y de la Sección 9 (a).
+9 (2) Recargo por no pagar [a tiempo] la contribución dentro del término dispuesto. —
+10 [Cualquier] Todo patrono que no pague la contribución [determinada] correspondiente
+11 dentro de los [60] treinta (30) días siguientes [a la fecha en que debió efectuar el pago de
+12 la misma] al cierre del trimestre natural correspondiente vendrá obligado a pagar, [en adición
+13 a] además, de los intereses y penalidades impuestas por este capítulo, un recargo de cinco
+14 por ciento (5%) de la [cantidad de contribuciones] contribución adeudada[s].
+15 Disponiéndose, que la penalidad y el recargo impuesto por este inciso serán cobrados
+16 como parte de la contribución al mismo tiempo y en la misma forma que ésta, a menos
+17 que la contribución haya sido pagada con anterioridad al descubrimiento de la omisión,
+18 en cuyo caso las cantidades adicionadas serán cobradas en la misma forma que la
+19 contribución.
+20 …”
+
+6
+1 Artículo 2- Se enmienda la Sección 9 de la Ley Núm. 139 de 26 de junio de 1968, según
+2 enmendada, conocida como Ley de Beneficios por Incapacidad Temporal, para que se lea
+3 como sigue:
+4 “SECCIÓN 9
+5 COBRO DE CONTRIBUCIONES ATRASADAS E IMPUGNADAS
+6 Sección 9. —
+7 (a) Interés sobre contribuciones vencidas. —
+8 Si las contribuciones no fueren satisfechas en la fecha en que vencieren y fueren
+9 pagaderas según [lo que dispusiere el Secretario al efecto] dispone la Sección 8 de esta ley,
+10 la totalidad o aquella parte de las mismas que quedaren en descubierto devengarán, [en
+11 adición] además a dichas contribuciones [y como parte de las mismas], interés a razón de
+12 0.75 por ciento por mes o cualquier fracción de mes a partir de la fecha en que se adeuden
+13 y hasta que las mismas sean recibidas por el Secretario de Hacienda.
+14 Artículo 3- Se enmiendan los incisos (d) e (i) del Artículo 1 de la Ley Núm. 428 de 15
+15 de mayo de 1950, según enmendada, conocida como Ley del Seguro de Chóferes y Otros
+16 Empleados, para que lean de la siguiente manera:
+17 (d) Trimestre de contribución. — [Significa el período de trece (13) o catorce (14)
+18 semanas, según sea el caso, que termina el último sábado de cada trimestre calendario,
+19 de tal manera que dicho período incluya todas las semanas cuyo sábado cae dentro de
+20 dicho trimestre, considerándose que la semana comienza el domingo. Un trimestre
+21 calendario consiste de un período de tres (3) meses naturales consecutivos terminando
+22 en Marzo 31, Junio 30, Septiembre 30 y Diciembre 31.] Significa un período contributivo
+
+7
+1 de tres (3) meses naturales consecutivos, que concluye el 31 de marzo, 30 de junio, 30 de septiembre
+2 o 31 de diciembre de cada año.
+3 (e)…
+4 …
+5 …
+6 (i) [Cotización o c]Contribución. — Significa [el importe que debe] las aportaciones de
+7 dinero que se le requieren pagar, tanto el chófer o empleado como el patrono, según lo
+8 dispone el Artículo 12 de esta ley.
+9 …”
+10 Artículo 4.- Se enmienda el Artículo 12 de la Ley Núm. 428 de 15 de mayo de 1950,
+11 según enmendada, conocida como “Ley del Seguro para Chóferes y otros Empleados”,
+12 para que se lea como sigue:
+13 “Artículo 12- [Cotización de Cuotas] Contribuciones; cobro
+14 (a) Todos los asegurados empleados de Puerto Rico cubiertos por el Artículo 1
+15 deberán pagar semanalmente al Fondo para el Seguro Social de los Chóferes y Otros
+16 Empleados que establece esta ley una [cotización] contribución de cincuenta centavos (.50)
+17 por cada semana o fracción de ésta trabajada, debiendo pagar su cotización por conducto
+18 de sus respectivos patronos según se determina en el inciso (c) de este Artículo.
+19 Todo asegurado que trabaja por su cuenta deberá pagar semanalmente al Fondo del
+20 Seguro Social para Chóferes y Otros Empleados [que establece] establecidos por esta Ley
+21 una [cotización] contribución de ochenta centavos ($0.80) [semanales] por cada semana o
+
+8
+1 fracción [de ésta] semana trabajada[,]. Dichas [debiendo pagar su cotización por su propio
+2 conducto, según se determina en el inciso (d) del Artículo 1 de la presente ley]
+3 contribuciones deberán ser remitidas por el propio asegurado no más tarde del último día del mes
+4 siguiente al cierre del trimestre natural correspondiente.
+5 Todo asegurado puede voluntariamente continuar el pago de la [cotización]
+6 contribución correspondiente a las semanas en que no se hallare trabajando por haber
+7 cesado en su empleo, o descontinuado en la ocupación y hallarse realizando otras labores
+8 para el mismo patrono, o para cualquier otro patrono. Podrá hacerse ese pago siempre
+9 que dicha cesantía u otras labores no se deban a hallarse incapacitado el asegurado para
+10 trabajar como tal, pero en ningún caso se aceptarán pagos en exceso de seis (6) meses,
+11 período que comenzará a contarse desde la fecha en que cese en su empleo o desde la
+12 fecha en que comience el asegurado al realizar otras labores que no sean propiamente las
+13 que efectuaba. Cuando el asegurado sea su propio patrono podrá también continuar el
+14 pago de la [cotización] contribución durante el término ya expresado si su vehículo no se
+15 hallare en condiciones de prestar servicios y fuera así notificado al Director. Los
+16 asegurados con licencia de conducir suspendidas por el Departamento de Transportación
+17 y Obras Públicas no podrán pagar sus [cotizaciones] contribuciones correspondientes a
+18 tal período. En tal caso la cotización a pagar será de ochenta ($0.80) centavos semanales
+19 por cada semana o fracción de ella trabajada en otras labores o por cada semana o fracción
+20 de ella transcurrida desde que cesó en su empleo.
+21 (b) Todo patrono que emplee una o más personas cubiertas por las definiciones del
+22 Artículo 1 de esta ley deberá pagar semanalmente al fondo que establece esta ley una
+
+9
+1 [cotización] contribución de treinta centavos ($0.30) por cada una que tenga trabajando.
+2 Debiendo, además, remesar la [cotización] contribución de cincuenta centavos ($0.50)
+3 impuesta por el inciso (a) de este Artículo.
+4 (c) Todo patrono que emplee una o más personas cubiertas por las definiciones del
+5 Artículo 1 de esta ley deberá notificarlo inmediatamente al Director del Negociado de
+6 Beneficios a Chóferes y a Personas con Incapacidad No Ocupacional dando los nombres,
+7 números de sus licencias, números de seguro social, sus direcciones residenciales y
+8 retener semanalmente del salario o compensación de cada una que tenga en su empleo
+9 durante cada semana o fracción de ésta la [cotización] contribución de cincuenta centavos
+10 ($0.50) impuesta a cada empleado por el inciso (a) de este Artículo y pagar dicha cantidad
+11 por cada trimestre de contribución dentro de los [sesenta (60) días siguientes al final de
+12 dicho trimestre] treinta (30) días siguientes al cierre del trimestre natural correspondiente,
+13 acompañando el importe con una lista de los nombres y dos apellidos, número de sus
+14 respectivas licencias de conducir vehículos de motor, sus correspondientes números de
+15 seguro social y el número de semanas de cotizaciones que cubre el pago por cada uno
+16 [conjuntamente] en conjunto con la [cotización] contribución que se le impone por el inciso
+17 (b) de este Artículo, al Fondo para el Seguro Social de los Chóferes y Otros Empleados
+18 que establece esta Ley, en la forma que proveerá la reglamentación del Secretario de
+19 Hacienda para el cobro de las [cotizaciones] contribuciones impuestas por la misma. Los
+20 chóferes que sean sus propios patronos deberán también pagar las [cotizaciones]
+21 contribuciones impuestas por esta Ley por cada trimestre de contribución [dentro de los
+
+10
+1 sesenta (60) días siguientes al final de dicho trimestre] dentro de los treinta (30) días
+2 siguientes al cierre del trimestre natural correspondiente, acompañando el importe con su
+3 nombre y dos apellidos, el número de su licencia de conducir vehículos de motor y la del
+4 vehículo de motor que opera en la forma que se provea en dicha reglamentación.
+5 Toda persona natural o jurídica que ceda en arrendamiento uno o más vehículos de
+6 motor con propósitos comerciales o de servicio a otra persona natural o jurídica que no
+7 lo opera como chófer, deberá notificarlo dentro de los cinco (5) días del inicio del
+8 arrendamiento al Director dando los números de las licencias de los vehículos de motor
+9 y los nombres y direcciones de los arrendatarios. Disponiéndose, que a los efectos de esta
+10 Ley toda persona natural o jurídica que ceda en arrendamiento un vehículo de motor
+11 autorizado por ley al servicio de transportación pública según definido en el Artículo 1(b)
+12 de este título a un chófer que lo va a operar en la prestación de dicho servicio según lo
+13 define el Artículo 1(a)(1), deberá pagar una [cotización] contribución de treinta centavos
+14 ($0.30) por cada vehículo de motor cedido en arrendamiento por cada semana o fracción
+15 de ésta por el período de arrendamiento; debiendo además pagar la [cotización]
+16 contribución impuesta por el inciso (a) de este Artículo a cada chófer.
+17 Todo arrendatario de vehículo de motor que emplee un chófer o conductor para
+18 operarlo deberá cumplir con todo lo que se dispone en los incisos (a), (b) y (c) de este
+19 Artículo.
+
+11
+1 En ningún caso podrá pagarse ni acreditarse la [cotización] contribución que fija esta
+2 Ley mientras en el mismo no se disponga lo contrario, por semanas en que el asegurado
+3 está enfermo o está disfrutando de vacaciones por accidentes o enfermedad.
+4 El Secretario del Trabajo y Recursos Humanos podrá denegar los beneficios que
+5 concede este capítulo a cualquier asegurado o a sus beneficiarios cuando determine
+6 mediante una investigación que las [cotizaciones] contribuciones acreditadas que darían
+7 derecho a tal beneficio fueron pagadas apartándose de las disposiciones que rigen su
+8 procedimiento de pago o que el pago de las [cotizaciones] contribuciones se hizo después
+9 del asegurado haber contraído la enfermedad o incapacidad o de haberle sobrevenido la
+10 muerte a éste, su cónyuge o un hijo hasta quince (15) años de edad. En tales casos se
+11 procederá a devolver la [cotización] contribución así pagada.
+12 Cualquier patrono que dejare de pagar las [cotizaciones] contribuciones a que viniere
+13 obligado por disposición de esta Ley, podrá ser demandado ante el tribunal competente
+14 por cualquier perjudicado o sus beneficiarios por el montante de los beneficios que
+15 correspondan al perjudicado o a sus beneficiarios, más una suma igual en concepto de
+16 compensación adicional a daños liquidados (Liquidated Damages), pudiendo utilizarse a
+17 esos fines el procedimiento de querella establecido en las Ley Núm. 2 de 17 de octubre de
+18 1961, según enmendada.
+19 El perjudicado o sus beneficiarios que entablaran dicha acción tendrán derecho, sin
+20 prestar fianza, a embargar bienes del patrono por el montante de la reclamación,
+21 incluyendo la compensación adicional, siempre que la corte estime que existe una justa
+
+12
+1 causa de acción luego del examen de la demanda, la cual deberá ser jurada. Dicho
+2 embargo asegurará el pago de la sentencia que en su día recaiga en el caso, la cual incluirá
+3 costas, gastos y honorarios de abogado. En esta acción no constituirá defensa para el
+4 patrono el hecho de que el asegurado o empleado se hubiere negado a entregar o permitir
+5 que se le retuviere de su salario o compensación la cotización semanal correspondiente
+6 al mismo.
+7 El Secretario de Hacienda tendrá facultad para disponer por reglamento todas las
+8 medidas necesarias para la imposición y cobro de las [cotizaciones o] contribuciones
+9 impuestas por esta Ley. Los reglamentos que al efecto emita el Secretario de Hacienda no
+10 podrán contravenir con los que emita el Secretario del Trabajo y Recursos Humanos. El
+11 Secretario del Trabajo y Recursos Humanos o sus representantes autorizados tienen el
+12 deber de velar por el cumplimiento de esta Ley y de los reglamentos antes mencionados
+13 y a ese fin se les concede autoridad para solicitar de los choferes y otros empleados que
+14 les muestren la licencia que los autoriza a conducir un vehículo de motor, así como la
+15 licencia del vehículo de motor que operan y las cuales deberán mostrar ambas a
+16 satisfacción del solicitante.”
+17 Artículo 5 – Intercambio Electrónico de Información.
+18 El Departamento de Hacienda y el Departamento del Trabajo y Recursos Humanos
+19 establecerán mecanismos de intercambio electrónico de datos para compartir la
+20 información incluida en la planilla trimestral.
+
+13
+1 Toda información sometida por un patrono mediante dicha planilla podrá ser
+2 utilizada por ambas agencias para la administración, fiscalización, determinación, cobro
+3 y adjudicación de las contribuciones, beneficios y programas autorizados por ley.
+4 Las agencias deberán evitar la duplicidad de requerimientos, formularios y procesos
+5 administrativos, procurando que los patronos suministren la información una sola vez
+6 para todos los fines gubernamentales compatibles con las leyes aplicables.
+7 Artículo 6 — Supremacía.
+8 Las disposiciones de esta Ley prevalecerán sobre cualquier otra disposición de ley o
+9 reglamento que no estuviere en armonía con lo aquí establecido.
+10 Artículo 7 - Separabilidad.
+11 Si cualquier cláusula, párrafo, subpárrafo, oración, palabra, letra, artículo,
+12 disposición, sección, subsección, título, capítulo, subcapítulo, acápite o parte de esta Ley
+13 fuera anulada o declarada inconstitucional, la resolución, dictamen o sentencia a tal efecto
+14 dictada no afectará, perjudicará, ni invalidará el remanente de esta Ley. El efecto de dicha
+15 sentencia quedará limitado a la cláusula, párrafo, subpárrafo, oración, palabra, letra,
+16 artículo, disposición, sección, subsección, título, capítulo, subcapítulo, acápite o parte de
+17 esta Ley fuera invalidada o declarada inconstitucional, la resolución, dictamen o
+18 sentencia a tal efecto dictada no afectará ni invalidará la aplicación del remanente de esta
+19 Ley a aquellas personas o circunstancias en que se pueda aplicar válidamente.
+20 Artículo 8.- Disposiciones Transitorias.
+
+14
+1 Las contribuciones, declaraciones, informes, pagos, intereses, recargos, penalidades y
+2 cualquier otra obligación relacionada con períodos contributivos iniciados con
+3 anterioridad a la fecha de vigencia de esta Ley continuarán rigiéndose por las
+4 disposiciones legales y reglamentarias vigentes al momento de originarse la obligación
+5 contributiva.
+6 Las disposiciones de esta Ley aplicarán únicamente a los períodos contributivos que
+7 comiencen a partir de su fecha de vigencia. El Secretario de Hacienda y el Secretario del
+8 Trabajo y Recursos Humanos adoptarán las medidas administrativas, reglamentarias y
+9 operacionales necesarias para garantizar una transición ordenada hacia el nuevo ciclo
+10 contributivo establecido en esta Ley, incluyendo la adopción de la reglamentación,
+11 formularios, sistemas y procedimientos necesarios para implantar la Planilla Trimestral
+12 Consolidada de Nómina y cualquier otro mecanismo de integración de información
+13 requerido para cumplir con lo dispuesto en el Artículo 33 de la Ley Núm. 65 de 17 de
+14 julio de 2025. Dichas medidas deberán adoptarse dentro de un término no mayor de
+15 ciento ochenta (180) días contados a partir de la vigencia de esta Ley.
+16 Artículo 9.- Vigencia.
+17 Esta Ley entrará en vigor inmediatamente después de su aprobación.

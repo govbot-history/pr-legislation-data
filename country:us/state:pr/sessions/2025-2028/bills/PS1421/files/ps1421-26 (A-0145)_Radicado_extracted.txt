@@ -1,0 +1,528 @@
+Title: 
+Official Title: 
+Source: versions - Radicado
+Media Type: application/pdf
+
+================================================================================
+
+A-145
+GOBIERNO DE PUERTO RICO
+20ma. Asamblea 4ta. Sesión
+Legislativa Ordinaria
+SENADO DE PUERTO RICO
+P. del S. 1421
+20 de agosto de 2026
+Presentado por los señores Rivera Schatz, Ríos Santiago, la señora Jiménez Santoni, los
+señores Matías Rosario, Morales Rodríguez, la señora Barlucea Rodríguez, los señores Colón
+La Santa, González López, las señoras Padilla Alvelo, Moran Trinidad, Pérez Soto, el señor
+Reyes Berríos, la señora Román Rodríguez, los señores Rosa Ramos, Sánchez Álvarez, Santos
+Ortiz, las señoras Soto Aguilú, Soto Tolentino, y el señor Toledo López
+Referido a la Comisión de Hacienda, Presupuesto y PROMESA
+LEY
+Para crear el Fondo de Proyectos de Capital Público del Gobierno de Puerto Rico; añadir
+la sub-claúsula (i) a la Cláusula (A), del Sub-inciso (1) del Inciso (b) del Artículo 3 de
+la Ley Núm. 147 de 18 de junio de 1980, según enmendada y conocida como “Ley
+Orgánica de la Oficina de Gerencia y Presupuesto”, para delegar el establecimiento
+y la administración del Fondo de Proyectos de Capital Público del Gobierno de
+Puerto Rico, delimitar su alcance, deberes, obligaciones y facultades, en la Oficina de
+Gerencia y Presupuesto; y para otros fines relacionados.
+EXPOSICIÓN DE MOTIVOS
+Durante décadas el Gobierno de Puerto Rico ha enfrentado retos fiscales
+significativos marcados por estructuras ineficientes, procesos administrativos
+fragmentados, duplicidad de funciones y la ausencia de una planificación coherente de
+la inversión pública. Esta falta de coordinación ha provocado que gran parte de la
+infraestructura gubernamental – incluyendo instalaciones, edificios y activos esenciales
+para la prestación de servicios públicos—se encuentre en condiciones deficientes como
+resultado de retrasos en mantenimiento, sustituciones no programadas y la ausencia de
+un plan estratégico que asegure el uso adecuado y ordenado de los fondos.
+
+2
+El Gobierno de Puerto Rico ha implementado una serie de reformas, a través de la
+Autoridad de Asesoría Financiera y Agencia Fiscal (AAFAF), la Oficina de Gerencia y
+Presupuesto (OGP), y del Departamento de Hacienda, dirigidas a fortalecer la
+planificación fiscal, modernizar el proceso presupuestario a uno más estructurado y
+orientado a mejorar la disciplina presupuestaria, anclado en mejores prácticas
+presupuestarias del sector público nacional, fortalecer la capacidad analítica del Gobierno
+de Puerto Rico mediante herramientas permanentes de coordinación interagencial,
+análisis económicos y monitoreo del gasto público. De igual forma se han implementado
+reformas estructurales que fortalecen y promueven una gestión gubernamental
+responsable.
+Como parte de este proceso de modernización institucional, el equipo fiscal ha
+desarrollado diversos instrumentos dirigidos a fortalecer la estructura del proceso
+presupuestario y promover una mayor disciplina fiscal, tales como la reducción drástica
+del gasto público innecesario, el Manual Presupuestario, alineación con el Plan Fiscal
+certificado y el Programa de Gobierno de la Gobernadora Jenniffer González Colón,
+identificación de riesgos fiscales, justificación de gastos operacionales y de capital,
+demostración de capacidad de ejecución, incorporación de indicadores de desempeño
+medibles, elaboración de solicitudes presupuestarias con proyecciones a cinco años,
+clasificación de gastos recurrentes y no recurrentes, establecimiento de reservas de
+control presupuestario, y preparación de planes de reclutamiento de personal, entre
+otros.
+Ahora bien, lo anterior, nos ha permitido identificar deficiencias que deben ser
+atendidas prontamente, entre ellas, el que aún no se cuente con un eje central que
+establezca un orden integrado en las necesidades de inversión de capital para obra
+permanente, y que asegure que los recursos destinados a infraestructura se utilicen de
+manera eficiente, estratégica, con métricas y fiscalmente sostenible.
+Con esto en consideración, es medular distinguir el proceso presupuestario para
+fines de gastos operacionales recurrentes de aquellas inversiones de capital en
+
+3
+infraestructura a largo plazo. Esta distinción es una práctica común a nivel de otros
+estados de la Nación como un elemento de orden, disciplina fiscal, transparencia y
+planificación presupuestaria moderna. Es por esto importante reconocer que la inversión
+en infraestructura debe tratarse como una categoría presupuestaria aparte del
+presupuesto operacional o de gasto recurrente. En esa dirección la Government Finance
+Officers Association (GFOA) ha recomendado la adopción de planes de capital integrales,
+recomendando la incorporación de políticas de planificación de capital, planes maestros
+y planes de mejoras capitales, planificación multianual, gestión de activos de capital
+públicos, comunicación de estrategias de inversión en infraestructura y monitoreo e
+informes de proyectos.
+Esta Ley asegura que el Gobierno de Puerto Rico establezca, por primera vez, un
+marco estructural de gobernanza del gasto de inversión pública como una partida en el
+presupuesto, diferenciada en su totalidad de las partidas para gastos operacionales
+recurrentes. De este modo, el Fondo de Proyectos de Capital Público del Gobierno de
+Puerto Rico fortalece la disciplina fiscal, mejora la transparencia y maximiza el valor
+público de la inversión en infraestructura y activos estratégicos, dando un paso adicional
+para recobrar el control de nuestras finanzas públicas.
+DECRÉTASE POR LA ASAMBLEA LEGISLATIVA DE PUERTO RICO:
+1 Artículo 1. – Título.
+2 Esta Ley se denomina “Ley Habilitadora para el Fondo de Proyectos de Capital
+3 Público del Gobierno de Puerto Rico”.
+4 Artículo 2. – Creación del Fondo de Proyectos de Capital Público del Gobierno de
+5 Puerto Rico.
+6 (a) Se crea en el Tesoro del Gobierno de Puerto Rico, el Fondo de Proyectos de
+7 Capital Público del Gobierno de Puerto Rico (Fondo), el cual se clasifica como un Fondo
+8 Gubernamental dentro de la estructura presupuestaria del Gobierno de Puerto Rico.
+
+4
+1 (b) El Fondo de Proyectos de Capital Público del Gobierno de Puerto Rico es
+2 uno de carácter permanente, bajo la administración de la Oficina de Gerencia y
+3 Presupuesto. Este constituye el instrumento programático principal para la planificación,
+4 inversión y financiamiento del gasto de inversión pública de obras y mejoras
+5 permanentes en Activos de Capital públicos e infraestructura relacionada del Gobierno
+6 de Puerto Rico.
+7 Artículo 3. – Estructura de Financiamiento del Fondo de Proyectos de Capital
+8 Público del Gobierno de Puerto Rico.
+9 El Fondo de Proyectos de Capital Público del Gobierno de Puerto Rico será nutrido
+10 por depósitos del Fondo General, el Tesoro (Treasury Single Account) y el Fideicomiso
+11 de Puerto Rico (Puerto Rico Trust Fund) al inicio de cada año fiscal y durante el mismo,
+12 según los recursos financieros estén disponibles, de acuerdo con el calendario y los
+13 términos establecidos en la legislación. El Fondo de Proyectos de Capital Público del
+14 Gobierno de Puerto Rico recibirá anualmente el treinta y cinco por ciento (35%) del total
+15 de los fondos que se reciban anualmente del Fideicomiso de Puerto Rico (Puerto Rico
+16 Trust Fund).
+17 Además, el Fondo de Proyectos de Capital Público del Gobierno de Puerto Rico
+18 podrá nutrirse de fondos federales dirigidos a proyectos capitalizables, reembolsos
+19 derivados de proyectos cofinanciados, consolidaciones o transferencias de fondos
+20 existentes destinados a dichos esfuerzos de mejoras de capital y cualquier otra fuente
+21 legalmente disponible destinadas a mejoras de capital permanentes.
+
+5
+1 Los intereses y los rendimientos generados, netos de cualquier servicio bancario,
+2 ingresarán al fondo general.
+3 Artículo 4. – Uso del Fondo de Proyectos de Capital Público del Gobierno de
+4 Puerto Rico.
+5 El Fondo de Proyectos de Capital Público del Gobierno de Puerto Rico se usará
+6 exclusivamente para apoyar a las agencias e instrumentalidades del Gobierno de Puerto
+7 Rico y municipios que se nutren del Fondo General en obra permanente conforme al
+8 Programa de Gobierno; además incluirá aquellas entidades cuyo mandato principal
+9 descanse en atender mejoras permanentes en infraestructura vial o inmuebles
+10 gubernamentales.
+11 Artículo 5. – Política Pública y propósito del Fondo de Proyectos de Capital Público
+12 del Gobierno de Puerto Rico.
+13 El Fondo de Proyectos de Capital Público del Gobierno de Puerto Rico tiene como
+14 propósito principal distinguir en el presupuesto del Gobierno de Puerto Rico aquellos
+15 fondos necesarios para la planificación, priorización, programación y financiamiento de
+16 la inversión pública de obra permanente del Gobierno de Puerto Rico, para fortalecer la
+17 disciplina fiscal y sostenibilidad presupuestaria de las decisiones de inversión en
+18 infraestructura, inmuebles o activos de larga vida útil.
+19 Se declara política pública que los recursos del Fondo de Proyectos de Capital
+20 Público del Gobierno de Puerto Rico se destinarán exclusivamente a financiar proyectos
+21 de inversión pública que cumplan con los criterios de elegibilidad establecidos en esta
+22 Ley. Estos proyectos deberán alinearse con las prioridades estratégicas del Gobierno de
+
+6
+1 Puerto Rico, promover la eficiencia operativa del Estado, mejorar la prestación de
+2 servicios públicos o fortalecer la capacidad productiva y resiliente de la infraestructura
+3 gubernamental.
+4 El Fondo de Proyectos de Capital Público del Gobierno de Puerto Rico tendrá
+5 como propósito institucionalizar una política permanente de separación estructural entre
+6 el gasto operacional y la inversión pública de capital para obra permanente, a fin de
+7 garantizar que toda decisión relativa al financiamiento de proyectos de capital se adopte
+8 conforme a criterios técnicos, fiscales y programáticos debidamente fundamentados y
+9 medibles. Dichas decisiones deberán considerar, entre otros factores, el costo total del
+10 ciclo de vida de los activos, los riesgos fiscales inherentes y el impacto presupuestario
+11 proyectado para ejercicios fiscales futuros.
+12 El uso de los recursos del Fondo de Proyectos de Capital Público del Gobierno de
+13 Puerto Rico estará sujeto a las reglas fiscales y parámetros de sostenibilidad financiera
+14 aplicables al Gobierno de Puerto Rico. En consecuencia, toda inversión pública de capital
+15 deberá ejecutarse de manera responsable, ordenada y coherente con la estabilidad fiscal
+16 y económica de la Isla.
+17 Artículo 6. – Definiciones.
+18 Para los propósitos de esta Ley las siguientes palabras y frases tendrán el
+19 significado que se indica a continuación:
+20 1. Activo de Capital Público – todo bien mueble, inmueble, tangible o
+21 intangible adquirido, construido, desarrollado o mejorado para el cumplimiento de
+22 funciones gubernamentales o la prestación de servicios públicos, cuya utilidad se
+
+7
+1 extienda más allá del año fiscal corriente y que, conforme a las normas contables y
+2 administrativas aplicables, deba reconocerse como activo capitalizable y ser objeto de
+3 depreciación o amortización, según corresponda.
+4 2. Capital – conjunto de recursos financieros, patrimoniales, físicos o de otra
+5 naturaleza económica disponibles o susceptibles de ser asignados para sostener la
+6 adquisición, construcción, rehabilitación, modernización u otra mejora permanente de
+7 activos, infraestructura o proyectos de largo alcance del Gobierno de Puerto Rico.
+8 3. CapEx - fondos de inversión en obras y mejoras permanentes o capitales
+9 destinados a comprar, extender la vida útil o mejorar activos públicos de larga duración,
+10 tales como carreteras, edificios, instalaciones, sistemas de información y demás bienes de
+11 infraestructura. Incluye los desembolsos necesarios para preparar un activo para su uso
+12 previsto y no comprende mantenimiento ordinario ni mejoras periódicas.
+13 4. Fondo de Proyectos de Capital Público del Gobierno de Puerto Rico - fondo
+14 para proyectos de capital del Gobierno de Puerto Rico separado y destinado
+15 exclusivamente al financiamiento de proyectos públicos de inversión de capital elegibles
+16 incluyendo diseño, adquisición, construcción, reconstrucción, rehabilitación,
+17 modernización y demás mejoras permanentes a activos e infraestructura pública.
+18 5. Gastos capitalizables - aquellos desembolsos directamente atribuibles a la
+19 adquisición, diseño, desarrollo, construcción, instalación, rehabilitación, ampliación o
+20 preparación de un activo o proyecto de capital para su uso previsto, siempre que
+21 incrementen su valor, extiendan su vida útil, aumenten su capacidad o mejoren
+
+8
+1 sustancialmente su eficiencia. No incluyen gastos ordinarios de operación ni
+2 mantenimiento rutinario.
+3 6. Gobierno de Puerto Rico - incluye a la Rama Ejecutiva, sus agencias,
+4 departamentos, instrumentalidades, subdivisiones políticas, juntas, negociados, oficinas,
+5 municipios, corporaciones públicas, así como sus afiliadas y subsidiarias, según sea
+6 aplicable al contexto jurídico, presupuestario o administrativo de que se trate.
+7 7. Infraestructura - conjunto de obras, sistemas, redes, instalaciones,
+8 facilidades y demás activos de apoyo físico requeridos para la prestación continua, segura
+9 y eficiente de servicios esenciales y para el funcionamiento del Gobierno, incluyendo,
+10 entre otros, transportación, agua, energía, telecomunicaciones, instalaciones públicas y
+11 otras estructuras críticas.
+12 8. Inversión de Capital - aplicación, asignación o compromiso de recursos
+13 públicos para adquirir, desarrollar, construir, reconstruir, rehabilitar, modernizar o
+14 mejorar activos de larga duración o infraestructura pública, con el propósito de preservar,
+15 ampliar o aumentar la capacidad del Estado para prestar servicios y cumplir sus objetivos
+16 estratégicos.
+17 9. Plan Maestro de Mejoras de Capital - instrumento integrado de
+18 planificación y gerencia mediante el cual se identifican, justifican, priorizan, programan
+19 y escalonan, a corto, mediano y largo plazo, las necesidades y los proyectos de mejoras
+20 permanentes del Gobierno de Puerto Rico, en armonía con la política pública, la
+21 capacidad fiscal, el Plan Fiscal certificado y los demás instrumentos oficiales de
+22 planificación aplicables.
+
+9
+1 10. Plan de Financiamiento de Capital - significa el marco multianual
+2 preparado por la Oficina de Gerencia y Presupuesto conforme a esta legislación, que
+3 identifica las fuentes, el calendario y los mecanismos de financiamiento para proyectos
+4 de capital financiados a través del Fondo de Proyectos de Capital Público del Gobierno
+5 de Puerto Rico, incluyendo ingresos proyectados, instrumentos de financiamiento,
+6 asignaciones a nivel de proyecto y una evaluación del impacto fiscal y la sostenibilidad,
+7 por un período no menor de cinco (5) años fiscales.
+8 11. Presupuesto por Proyecto - modalidad de formulación, asignación y control
+9 presupuestario mediante la cual los recursos se autorizan, programan y monitorean
+10 individualmente para cada proyecto identificado, con especificación de su alcance, costo
+11 estimado, fuente de fondos, calendario de ejecución y resultados esperados.
+12 12. Prioridad estratégica - determinación programática y fiscal mediante la cual
+13 la Gobernadora identifica aquellas iniciativas que deben recibir atención preferente en la
+14 asignación de recursos por su relación directa con servicios esenciales, infraestructura
+15 crítica, salud y seguridad pública, emergencias, mandatos legales o judiciales,
+16 sostenibilidad fiscal, reducción de costos, aumento de ingresos o desarrollo económico.
+17 13. Programación multianual - proceso de planificación, calendarización y
+18 asignación de recursos que incorpora proyecciones, fases de ejecución, compromisos y
+19 necesidades de financiamiento para el año fiscal corriente y los años fiscales
+20 subsiguientes, con el fin de asegurar la continuidad, secuencia y sostenibilidad de
+21 programas, activos y proyectos de capital. Esa programación debe efectuarse a término
+22 de cinco (5) años, actualizado anualmente.
+
+10
+1 14. Proyecto de capital - iniciativa delimitada por un alcance, costo,
+2 cronograma y fuente de financiamiento, dirigida a la adquisición, diseño, construcción,
+3 reconstrucción, rehabilitación, remodelación o mejora mayor de un activo o de
+4 infraestructura pública, de la cual resulte un activo nuevo o una mejora sustancial a un
+5 activo existente.
+6 15. Proyecto elegible - proyecto que cumple con los criterios legales,
+7 programáticos, fiscales, técnicos y administrativos requeridos para ser considerado y
+8 financiado con fondos de capital, incluyendo su alineación con las prioridades
+9 estratégicas aprobadas, su viabilidad de ejecución, la disponibilidad de fondos, su
+10 inclusión en los instrumentos de planificación aplicables y la documentación que sustente
+11 su implantación.
+12 Artículo 7. — Reglamentación.
+13 La Oficina de Gerencia y Presupuesto queda autorizada a adoptar reglamentos
+14 que establezcan los criterios y las normas que regirán sus funciones con el objetivo de
+15 llevar a cumplimiento las disposiciones y el espíritu de esta Ley, sin estar sujeta a los
+16 parámetros dispuestos en la Ley 38–2017, según enmendada, conocida como “Ley de
+17 Procedimiento Administrativo Uniforme del Gobierno de Puerto Rico”. Además, podrá
+18 emitir los pronunciamientos que resulten necesarios para la implantación efectiva de esta
+19 Ley. La Oficina de Gerencia y Presupuesto establecerá, mediante reglamento, el
+20 calendario, los procedimientos y los criterios aplicables a la implantación ordenada del
+21 proceso de transición e integración al Fondo de Proyectos de Capital Público del
+22 Gobierno de Puerto Rico, dispuesto en el Artículo 12 de esta Ley. De igual forma,
+
+11
+1 establecerá, mediante reglamento, los procedimientos para la constitución,
+2 administración, utilización y reposición de la reserva programática de capital dispuesta
+3 en el Artículo 14 de esta Ley, asegurando la transparencia, trazabilidad y adecuada
+4 fiscalización de su uso.
+5 De igual forma, la Oficina de Gerencia y Presupuesto, el Departamento de
+6 Hacienda y la Autoridad de Asesoría Financiera y Agencia Fiscal adoptarán las medidas
+7 administrativas y reglamentarias necesarias para la implantación efectiva de las
+8 disposiciones de esta Ley dentro de un término no mayor de ciento veinte días (120) días
+9 contados a partir de su aprobación, sin menoscabo de la integración progresiva de los
+10 procesos de planificación y programación del gasto de inversión pública conforme al
+11 calendario de transición que establezca la Oficina de Gerencia y Presupuesto. Dicha
+12 reglamentación conjunta deberá establecer, entre otros asuntos, los procedimientos
+13 aplicables al registro, contabilización, reposición y reutilización programática de los
+14 recursos reintegrados al Fondo de Proyectos de Capital Público del Gobierno de Puerto
+15 Rico conforme al Artículo 11 de esta Ley.
+16 Artículo 8. – Constitución y Administración del Fondo de Proyectos de Capital
+17 Público del Gobierno de Puerto Rico.
+18 El Fondo de Proyectos de Capital del Gobierno de Puerto Rico se clasifica como un
+19 Fondo Gubernamental según la clasificación establecida por el Government Accounting
+20 Standards Board (GASB), y deberá prepararse, actualizarse y modificarse de
+21 conformidad con los principios de contabilidad generalmente aceptados en los Estados
+22 Unidos (GAAP), incluyendo el método de devengo modificado (“modified accrual”).
+
+12
+1 El Fondo de Proyectos de Capital Público del Gobierno de Puerto Rico será
+2 establecido en las cuentas del Departamento de Hacienda y administrado por la Oficina
+3 de Gerencia y Presupuesto, quién será responsable de la administración programática y
+4 fiscal del dicho Fondo y del Plan Maestro de Mejoras de Capital. En el ejercicio de dicha
+5 responsabilidad, estará facultada para establecer los criterios técnicos y fiscales aplicables
+6 a la evaluación, priorización, certificación y programación de los proyectos de inversión
+7 pública de capital financiados con cargo al Fondo de Proyectos de Capital Público del
+8 Gobierno de Puerto Rico.
+9 Corresponderá crear la cuenta a la Oficina de Gerencia y Presupuesto y al
+10 Departamento de Hacienda llevar la contabilidad, registro y desembolso de los recursos
+11 del Fondo de Proyectos de Capital del Gobierno de Puerto Rico, de conformidad con la
+12 Ley Núm. 230 de 23 de julio de 1974, según enmendada, conocida como “Ley de
+13 Contabilidad del Gobierno de Puerto Rico”, legislación fiscal vigente, los principios de
+14 contabilidad gubernamental generalmente aceptados y las certificaciones emitidas por la
+15 Oficina de Gerencia y Presupuesto, según corresponda.
+16 La Oficina de Gerencia y Presupuesto podrá requerir a las agencias
+17 gubernamentales, instrumentalidades o municipios sujetas a esta Ley la presentación de
+18 información técnica, financiera o programática relacionada con los proyectos de capital,
+19 así como informes periódicos sobre su progreso físico y financiero. Ello, con el propósito
+20 de asegurar la adecuada supervisión del uso de los recursos públicos y la consistencia de
+21 la inversión con las prioridades estratégicas del Gobierno de Puerto Rico.
+
+13
+1 Ninguna obligación, compromiso, contrato, desembolso o utilización de recursos
+2 provenientes del Fondo de Proyectos de Capital Público del Gobierno de Puerto Rico
+3 podrá efectuarse sin la previa certificación escrita de disponibilidad y compatibilidad
+4 fiscal emitida por la Oficina de Gerencia y Presupuesto.
+5 Dicha certificación constituirá un requisito indispensable para la autorización del
+6 uso de los recursos del Fondo de Proyectos de Capital Público y deberá acreditar que el
+7 proyecto de inversión de capital propuesto cuenta con asignación programática
+8 disponible, es consistente con las prioridades establecidas por la Gobernadora y cumple
+9 con los parámetros de sostenibilidad fiscal establecidos.
+10 La Oficina de Gerencia y Presupuesto evaluará, previo a emitir la certificación
+11 correspondiente, el impacto presupuestario presente y futuro del proyecto, incluyendo
+12 los costos de operación y mantenimiento del activo, los riesgos fiscales identificables, la
+13 disponibilidad de fuentes de financiamiento y la alineación del proyecto con las
+14 prioridades estratégicas del Gobierno.
+15 Ninguna agencia sujeta a esta Ley podrá iniciar procesos de contratación y
+16 adjudicación, con cargo a obligación del Fondo de Proyectos de Capital Público del
+17 Gobierno de Puerto Rico, o ejecución física de proyectos de inversión pública de capital
+18 financiados, total o parcialmente, con recursos del dicho Fondo sin haber obtenido
+19 previamente la certificación de disponibilidad y compatibilidad fiscal requerida por este
+20 Artículo.
+
+14
+1 El Departamento de Hacienda no podrá efectuar desembolso alguno con cargo al
+2 Fondo de Proyectos de Capital Público del Gobierno de Puerto Rico sin que conste en el
+3 expediente fiscal la certificación emitida por la Oficina de Gerencia y Presupuesto.
+4 La certificación emitida conforme a este Artículo no se interpretará como
+5 autorización automática para la obligación de recursos en ejercicios fiscales
+6 subsiguientes, por lo que las agencias deberán cumplir con todos los procesos
+7 presupuestarios aplicables para cada ejercicio fiscal.
+8 Artículo 9. – Reembolsos.
+9 El Fondo de Proyectos de Capital Público del Gobierno de Puerto Rico podrá
+10 utilizarse para mantener la continuidad de los proyectos gubernamentales en caso de
+11 posibles fluctuaciones en fondos federales, el flujo de dichos fondos y el tiempo de los
+12 reembolsos federales al Gobierno de Puerto Rico para proyectos de capital financiados
+13 en todo o en parte con fondos federales, aun cuando el proyecto no requiera una
+14 aportación estatal permanente. En caso de que estos proyectos experimenten
+15 fluctuaciones en costos, incluyendo aumentos inesperados, el Fondo podrá utilizarse
+16 para mantener la continuidad de los proyectos, siempre y cuando en todo momento los
+17 compromisos y obligaciones no excedan los recursos disponibles y el Gobierno de Puerto
+18 Rico priorice los proyectos de manera que se mantengan niveles de sostenibilidad
+19 consistentes con el balance del Fondo de Proyectos de Capital Público. A tales efectos, se
+20 dispone que el balance disponible para adelantos se entenderá como un mecanismo
+21 rotativo y será repuesto anualmente, en la medida en que se reciban y contabilicen los
+22 reembolsos correspondientes, de forma que se restituya la capacidad del Fondo para
+
+15
+1 autorizar nuevos adelantos conforme a los requisitos aquí establecidos. El importe total
+2 de todos los adelantos del Fondo no deberá exceder el veinticinco por ciento (25%) del
+3 balance del Fondo al momento del adelanto. Los adelantos reembolsables autorizados
+4 con cargo al Fondo de Proyectos de Capital Público estarán limitados a los siguientes
+5 propósitos:
+6 i. cubrir gastos de proyectos de capital que se encuentren en espera de
+7 desembolso de fondos federales ya asignados o comprometidos; y
+8 ii. cubrir necesidades adicionales de financiamiento estrictamente necesarias
+9 para la continuidad de proyectos de capital financiados con fondos
+10 federales, siempre que: (a) dichas erogaciones estén expresamente
+11 contempladas como elegibles para reembolso bajo los términos del acuerdo
+12 federal aplicable; (b) exista evidencia documental de la obligación o
+13 compromiso de dichos fondos federales; (c) se cuente con certificación
+14 previa de la Oficina de Gerencia y Presupuesto; y (d) los fondos adelantados
+15 estén sujetos a reembolso íntegro dentro de los términos y plazos
+16 establecidos en dicho acuerdo.
+17 Cuando los recursos del Fondo de Proyectos de Capital Público del Gobierno de
+18 Puerto Rico se utilicen como adelanto estatal para proyectos co-financiados con fondos
+19 federales u otras fuentes externas, los reembolsos correspondientes deberán reintegrarse
+20 al dicho Fondo una vez sean recibidos, con el propósito de preservar la continuidad
+21 programática de la inversión pública y fortalecer la sostenibilidad fiscal del mecanismo
+22 de financiamiento de capital. Disponiéndose, que la agencia, instrumentalidad o
+
+16
+1 Municipio debe informar al Departamento de Hacienda el reembolso de los fondos en o
+2 antes de 10 días una vez aprobados por el Gobierno Federal, deberá transferirse dentro
+3 de los 10 días luego de ser recibidos y los mismos serán contabilizados en el fondo de
+4 Proyectos de Capital Público del Gobierno de Puerto Rico. Los adelantos autorizados con
+5 cargo al Fondo de Proyectos de Capital Público y los reembolsos a dicho Fondo deberán
+6 desglosarse y reportarse trimestralmente en el Plan Financiero a Cinco (5) años y en los
+7 récords del Fondo de Proyectos de Capital Público del Gobierno de Puerto y el Plan de
+8 Financiamiento de Capital.
+9 Ninguna agencia sujeta a esta Ley, incluyendo la Oficina de Gerencia y
+10 Presupuesto, podrá retener, redistribuir o utilizar para fines distintos a los aquí
+11 autorizados los recursos provenientes de reembolsos relacionados con proyectos
+12 financiados con cargo al Fondo de Proyectos de Capital Público del Gobierno de Puerto
+13 Rico.
+14 Los recursos reintegrados al Fondo de Proyectos de Capital Público del Gobierno
+15 de Puerto Rico conservarán su naturaleza de inversión pública de capital y deberán ser
+16 programados conforme al Plan Maestro de Mejoras de Capital y a los parámetros de
+17 sostenibilidad fiscal establecidos.
+18 Artículo 10. – Servicio a la Deuda.
+19 Todos los fondos depositados anualmente en el Fondo de Proyectos de Capital Público
+20 provenientes de los recaudos del Tesoro de los Estados Unidos relacionados con el
+21 Fideicomiso de Puerto Rico (Puerto Rico Trust Fund) (equivalente al treinta y cinco por
+22 ciento (35%) del total de los fondos que reciba anualmente el Fideicomiso de Puerto Rico)
+
+17
+1 deberán mantenerse en una cuenta segregada dentro del Fondo de Proyectos de Capital
+2 Público. Dichos recaudos se utilizarán exclusivamente para financiar Activos de Capital
+3 Públicos hasta el momento en que sean pignorados para el repago de principal e intereses
+4 de bonos y pagarés emitidos por el Gobierno de Puerto Rico para infraestructura, de
+5 conformidad con el propósito de este fondo de Proyectos de Capital Público.
+6 Artículo 11. - Transición.
+7 A partir de la vigencia de esta Ley, toda asignación o fondo de capital en el sistema
+8 financiero del Gobierno de Puerto Rico destinada a proyectos de inversión pública de
+9 capital se transfiere al Fondo de Proyectos de Capital Público del Gobierno de Puerto
+10 Rico, a fin de ser programada, registrada y ejecutada con cargo a dicho fondo, conforme
+11 a los procedimientos establecidos por la Oficina de Gerencia y Presupuesto. Ninguna
+12 agencia, dependencia, programa u oficina del Gobierno de Puerto Rico sujeta a esta Ley
+13 podrá programar, obligar, comprometer o desembolsar recursos destinados a proyectos
+14 de inversión pública de capital fuera del marco programático establecido para fines del
+15 Fondo de Proyectos de Capital Público.
+16 Toda apropiación legislativa de naturaleza capitalizable dirigida a agencias,
+17 instrumentalidades o Municipios del Gobierno de Puerto Rico deberá integrarse
+18 programáticamente al Fondo de Proyectos de Capital Público del Gobierno de Puerto
+19 Rico y estará sujeta a los procesos de planificación, certificación fiscal, priorización y
+20 programación multianual establecidos en esta Ley, sin perjuicio de la facultad
+21 constitucional de la Asamblea Legislativa para autorizar asignaciones presupuestarias.
+
+18
+1 La Oficina de Gerencia y Presupuesto, en coordinación con el Departamento de
+2 Hacienda y la Autoridad de Asesoría Financiera y Agencia Fiscal, adoptará las medidas
+3 administrativas y fiscales necesarias para la consolidación programática de los recursos
+4 de capital existentes, incluyendo la identificación, reclasificación o transferencia de
+5 asignaciones presupuestarias, reservas de capital, fondos especiales o cualquier otra
+6 estructura contable de naturaleza análoga utilizada para financiar mejoras permanentes
+7 del Gobierno de Puerto Rico.
+8 Ninguna agencia sujeta a esta Ley podrá establecer fondos especiales, cuentas
+9 separadas o mecanismos presupuestarios alternos para la programación de proyectos de
+10 inversión pública de capital sin la autorización expresa de la Oficina de Gerencia y
+11 Presupuesto y la correspondiente integración programática al Fondo de Proyectos de
+12 Capital Público del Gobierno de Puerto Rico.
+13 Durante el período de transición que determine la Oficina de Gerencia y
+14 Presupuesto, las asignaciones de capital vigentes al momento de la aprobación de esta
+15 Ley continuarán ejecutándose conforme a sus términos, sujeto a la integración progresiva
+16 de su programación, seguimiento y contabilización dentro del marco de gobernanza
+17 establecido en esta Ley.
+18 La Oficina de Gerencia y Presupuesto tendrá la responsabilidad de diseñar,
+19 desarrollar e implementar todas aquellas disposiciones relacionadas con esta Ley,
+20 utilizando para ello los recursos disponibles en su presupuesto operacional. En el caso de
+21 que el Director de la Oficina de Gerencia y Presupuesto determine que se requieren
+22 fondos operacionales adicionales para garantizar la implementación efectiva de esta Ley,
+
+19
+1 deberá solicitar un aumento a su presupuesto operacional conforme al proceso
+2 presupuestario anual.
+3 Artículo 12. – Plan Maestro de Mejoras de Capital.
+4 Comenzando no más tardar del 1 de julio de 2027, la Oficina de Gerencia y
+5 Presupuesto, en estrecha coordinación con la Gobernadora, deberá desarrollar un Plan
+6 Maestro de Mejoras de Capital y el Plan de Financiamiento de Capital. Este plan deberá
+7 ser un programa integral de capital y financiamiento y estar acorde con el programa de
+8 inversiones del Gobierno, mediante el cual se establecerán los compromisos planificados
+9 por funciones y propósitos principales.
+10 La Oficina de Gerencia y Presupuesto desarrollará guías mediante las cuales se
+11 establecerán los lineamientos del Plan Maestro de Mejoras de Capital, incluyendo el
+12 balance mínimo del Fondo de Proyectos de Capital Público del Gobierno de Puerto Rico.
+13 Artículo 13. – Se añade la sub-claúsula (i) a la Cláusula (A), del Subinciso (1) del
+14 Inciso (b) del Artículo 3 de la Ley Núm. 147‑1980, según enmendada, conocida como la
+15 “Ley Orgánica de la Oficina de Gerencia y Presupuesto”, la cual se leerá como sigue:
+16 "Artículo 3. — Facultades y Deberes de la Oficina de Gerencia y Presupuesto.
+17 (a) La Oficina de Gerencia y Presupuesto...
+18 (b) La Oficina tendrá las siguientes facultades:
+19 (1) Facultades relacionadas con la formulación del presupuesto:
+20 (A) Requerir de los distintos organismos, corporaciones públicas y
+21 subdivisiones políticas del Gobierno de Puerto Rico…
+
+20
+1 ... Concurrente y anualmente deberá preparar un presupuesto de capital y un plan de
+2 financiamiento. En el caso de peticiones presupuestarias sobre inversiones o mejoras de capital,
+3 separar en su presupuesto las partidas correspondientes al Fondo de Proyectos de Capital Público
+4 del Gobierno de Puerto Rico creado mediante legislación especial y establecer en conjunto con la
+5 Gobernadora un Plan Maestro de Mejoras de Capital, con el fin de coordinar, implantar y
+6 supervisar el sistema de planificación, programación, priorización, presentación y evaluación de la
+7 inversión pública de capital del Gobierno de Puerto Rico, para fines de la administración
+8 programática. En el desempeño de esta función, deberá incorporar y promover estándares técnicos
+9 reconocidos a nivel nacional, incluyendo mejores prácticas desarrolladas por organizaciones
+10 profesionales especializadas en planificación y administración del gasto de capital en otros estados.
+11 En el ejercicio de dichas funciones, deberá llevar a cabo las siguientes funciones, incluyendo, pero
+12 sin limitarse a:
+13 (i) Adoptar y mantener actualizado el Plan Maestro de Mejoras de Capital y el Plan de
+14 Financiamiento de Capital.
+15 (ii) Establecer criterios técnicos y fiscales uniformes para la evaluación, priorización y
+16 certificación de proyectos de inversión pública.
+17 (iii) Certificar la disponibilidad y compatibilidad fiscal de los proyectos de inversión de
+18 capital.
+19 (iv) Coordinar con el Departamento de Hacienda, la Autoridad de Asesoría Financiera y
+20 Agencia Fiscal, y demás entidades gubernamentales pertinentes, la programación financiera de la
+21 inversión pública de capital.
+
+21
+1 (v) Establecer métricas uniformes para la evaluación del desempeño de la inversión pública
+2 de capital y requerir informes periódicos sobre la ejecución física y financiera de los proyectos
+3 llevados a cargo por las agencias pertinentes, con cargo al Fondo de Proyectos de Capital Público
+4 del Gobierno de Puerto Rico.
+5 (vi) Asegurar la separación estructural entre el gasto operacional y la inversión pública de
+6 capital dentro del proceso presupuestario del Gobierno de Puerto Rico.
+7 I. Establecer estándares uniformes para la preparación y presentación del presupuesto
+8 de inversión de capital, incorporando, en la medida aplicable, mejores prácticas
+9 ampliamente reconocidas en materia de: políticas de planificación de capital,
+10 II. planes maestros y planificación de mejoras capitalizables,
+11 III. planificación multianual,
+12 IV. gerencia de activos de capital públicos,
+13 V. comunicación de estrategias de inversión,
+14 VI. monitoreo y presentación de informes sobre proyectos de capital, y
+15 VII. Herramientas de seguimiento y visualización de proyectos.
+16 (viii) Velar porque la presentación del presupuesto de capital incluya, como mínimo, una
+17 sección de resumen y puntos destacados, el detalle de los principales proyectos de inversión y los
+18 impactos operacionales futuros, con el fin de fortalecer la transparencia y la rendición de cuentas
+19 al público.
+20 …”
+21 Artículo 14. –Supremacía.
+
+22
+1 Las disposiciones de esta Ley prevalecerán sobre cualquier otra disposición de ley,
+2 reglamento o norma que no estuviere en armonía con ellas.
+3 Artículo 15. – Cláusula de Separabilidad.
+4 Si alguna de las disposiciones de esta Ley o su aplicación fuere declarada
+5 inconstitucional o nula, tal dictamen de invalidez o nulidad no afectará la ejecución y
+6 vigor de las restantes disposiciones que no hayan sido objeto de dictamen adverso.
+7 Artículo 16. - Vigencia
+8 Esta Ley comenzará a regir inmediatamente después de su aprobación.

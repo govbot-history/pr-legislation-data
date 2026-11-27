@@ -93,6 +93,10 @@
   },
   "_processing": {
     "logs_latest_update": "2026-09-15T10:24:36Z",
-    "text_extraction_latest_update": "2026-11-27T17:54:02.065692Z"
+    "text_extraction_latest_update": "2026-11-27T17:54:02.065692Z",
+    "text_extraction_unavailable": {
+      "reason": "no_versions_found",
+      "checked_at": "2026-11-27T20:26:51.727736Z"
+    }
   }
 }
