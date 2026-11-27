@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC0569",
   "title": "Para crear la \u201cLey de Transici\u00f3n y Reitegraci\u00f3n Laboral de Polic\u00edas Estatales Retirados de Puerto Rico\u201d; establecer el Programa de Transici\u00f3n y Reintegraci\u00f3n Laboral de Polic\u00edas Estatales Retirados de Puerto Rico, adscrito al Departamento del Trabajo y Recursos Humanos, delinear sus objetivos y criterios de elegibilidad; crear el Comit\u00e9 Interagencial y Multidisciplinario a cargo de la implementaci\u00f3n del Programa y establecer su composici\u00f3n, facultades y deberes; entre otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"lower\"}",
+  "from_organization": "~{\"classification\": \"upper\"}",
   "classification": [
     "bill"
   ],

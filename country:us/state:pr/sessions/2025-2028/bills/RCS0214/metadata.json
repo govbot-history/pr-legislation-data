@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "RCS0214",
   "title": "Para ordenar al Departamento de Educaci\u00f3n de Puerto Rico a identificar, segregar y\ntransferir para uso y beneficio de la Escuela Especializada Biling\u00fce Sim\u00f3n Madera\nla porci\u00f3n de los terrenos de la antigua Escuela Luis A. Rivera, localizada en el\nMunicipio de Guayama, en la cual ubica la cancha de dicha escuela, incluyendo las\n\u00e1reas inmediatamente circundantes que resulten necesarias para garantizar su\nacceso, uso, seguridad, mantenimiento y adecuado funcionamiento; disponer que\nla configuraci\u00f3n de la porci\u00f3n segregada procure su integraci\u00f3n f\u00edsica y funcional\ncon los terrenos de la Escuela Especializada Biling\u00fce Sim\u00f3n Madera; autorizar la\nrealizaci\u00f3n de mensuras, deslindes, estudios de t\u00edtulo, segregaciones, inscripciones\ny dem\u00e1s tr\u00e1mites necesarios para perfeccionar dicha transferencia; y para otros fines\nrelacionados.",
-  "from_organization": "~{\"classification\": \"lower\"}",
+  "from_organization": "~{\"classification\": \"upper\"}",
   "classification": [
     "resolution"
   ],

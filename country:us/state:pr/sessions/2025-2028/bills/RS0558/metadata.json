@@ -1,7 +1,7 @@
 {
   "legislative_session": "2025-2028",
   "identifier": "RS0558",
-  "title": "Para enmendar la Secci\u00f3n 3 de la Resoluci\u00f3n del Senado 464, seg\u00fan aprobada el 11 de\nmayo de 2026, que le ordena a la Comisi\u00f3n de Salud del Senado de Puerto Rico\nrealizar una exhaustiva investigaci\u00f3n sobre el impacto que tiene en la salud de las\npersonas la utilizaci\u00f3n de la sustancia Phenibut; y para otros fines relacionados.",
+  "title": "Para enmendar la Secci\u00f3n 3 de la Resoluci\u00f3n del Senado 464, seg\u00fan aprobada el 11 de mayo de 2026, que le ordena a la Comisi\u00f3n de Salud del Senado de Puerto Rico realizar una exhaustiva investigaci\u00f3n sobre el impacto que tiene en la salud de las personas la utilizaci\u00f3n de la sustancia Phenibut; y para otros fines relacionados.",
   "from_organization": "~{\"classification\": \"upper\"}",
   "classification": [
     "resolution"
@@ -98,6 +98,17 @@
       "links": [
         {
           "url": "https://sutra.oslpr.org/SutraFilesGen/161622/votRS558.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "2026-06-30",
+      "classification": ""
+    },
+    {
+      "note": "Texto de Aprobaci\u00f3n Final en Senado",
+      "links": [
+        {
+          "url": "https://sutra.oslpr.org/SutraFilesGen/161622/rs0558a-26.pdf",
           "media_type": "application/pdf"
         }
       ],

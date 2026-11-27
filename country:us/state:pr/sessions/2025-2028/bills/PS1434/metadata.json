@@ -17,15 +17,12 @@
   "actions": [
     {
       "description": "Radicado",
-      "date": "2026-08-24T04:00:00+00:00",
+      "date": "2026-08-20T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"legislature\"}",
       "classification": [
         "introduction"
       ],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-08-25T05:48:54Z"
-      }
+      "related_entities": []
     },
     {
       "description": "Aparece en Primera Lectura del Senado",
@@ -63,7 +60,19 @@
     }
   ],
   "related_bills": [],
-  "versions": [],
+  "versions": [
+    {
+      "note": "Radicado",
+      "links": [
+        {
+          "url": "https://sutra.oslpr.org/SutraFilesGen/162023/ps1434-26.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "2026-08-20",
+      "classification": ""
+    }
+  ],
   "documents": [],
   "citations": [],
   "sources": [

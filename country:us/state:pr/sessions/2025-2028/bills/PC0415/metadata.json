@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC0415",
   "title": "Para enmendar los Art\u00edculos 3 y 8 de la Ley N\u00fam. 29-2009, seg\u00fan enmendada, mejor conocida como \u201cLey de las Alianzas P\u00fablico Privadas\u201d con el prop\u00f3sito de incluir como objeto para convertirse en Contrato de Alianza la construcci\u00f3n, mantenimiento u operaci\u00f3n de edificaciones cuyo \u00fanico prop\u00f3sito sea albergar a mujeres v\u00edctimas de alg\u00fan delito de violencia dom\u00e9stica en Puerto Rico; establecer la composici\u00f3n del Comit\u00e9 de Alianza para este prop\u00f3sito; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"lower\"}",
+  "from_organization": "~{\"classification\": \"upper\"}",
   "classification": [
     "bill"
   ],

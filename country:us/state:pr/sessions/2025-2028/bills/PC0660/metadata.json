@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC0660",
   "title": "Para declarar Patrimonio del Pueblo de Puerto Rico la colecci\u00f3n arqueol\u00f3gica conocida como las Piedras del Padre Nazario, descubierta a finales del siglo XIX en Guayanilla, y ordenar al Instituto de Cultura Puertorrique\u00f1a establecer un plan para su protecci\u00f3n, conservaci\u00f3n, estudio, divulgaci\u00f3n y posible repatriaci\u00f3n; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"lower\"}",
+  "from_organization": "~{\"classification\": \"upper\"}",
   "classification": [
     "bill"
   ],

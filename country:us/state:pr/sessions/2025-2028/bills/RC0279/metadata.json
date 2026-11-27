@@ -1,8 +1,8 @@
 {
   "legislative_session": "2025-2028",
   "identifier": "RC0279",
-  "title": "Para ordenar a la Comisi\u00f3n de Vivienda y Desarrollo Urbano, realizar una investigaci\u00f3n sobre la situaci\u00f3n actual de la titularidad de los terrenos ocupados por la comunidad La Alegr\u00eda Chang\u00e1i del Municipio de Toa Alta, con el fin de establecer los procesos necesarios para viabilizar la legalizaci\u00f3n y otorgamiento de t\u00edtulos de propiedad a los residentes; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"lower\"}",
+  "title": "Para ordenar a la Comisi\u00f3n de Vivienda y Desarrollo Urbano de la C\u00e1mara de Representantes, realizar una investigaci\u00f3n sobre la situaci\u00f3n actual de la titularidad de los terrenos ocupados por la comunidad La Alegr\u00eda Chang\u00e1i, ubicada en el municipio de Toa Alta, con el fin de establecer los procesos necesarios para viabilizar la legalizaci\u00f3n y otorgamiento de t\u00edtulos de propiedad a los residentes; y para otros fines relacionados.",
+  "from_organization": "~{\"classification\": \"upper\"}",
   "classification": [
     "resolution"
   ],
@@ -183,6 +183,17 @@
         }
       ],
       "date": "2025-06-30",
+      "classification": ""
+    },
+    {
+      "note": "Texto de Aprobaci\u00f3n Final en C\u00e1mara",
+      "links": [
+        {
+          "url": "https://sutra.oslpr.org/SutraFilesGen/155383/RC0279 -ta.docx",
+          "media_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+        }
+      ],
+      "date": "2026-08-24",
       "classification": ""
     }
   ],

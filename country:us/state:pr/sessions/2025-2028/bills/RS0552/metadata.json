@@ -1,7 +1,7 @@
 {
   "legislative_session": "2025-2028",
   "identifier": "RS0552",
-  "title": "Para enmendar la Secci\u00f3n 5 de la Resoluci\u00f3n del Senado 429, seg\u00fan aprobada el 16 de\nabril de 2026, que ordena a la Comisi\u00f3n de Relaciones Federales y Viabilizaci\u00f3n del\nMandato del Pueblo para la Soluci\u00f3n del Estatus del Senado de Puerto Rico, realizar\nuna investigaci\u00f3n sobre la capacidad administrativa, t\u00e9cnica y fiscal del Gobierno\nde Puerto Rico para manejar y cumplir con los requisitos asociados a los fondos\nfederales que recibe, incluyendo aquellos otorgados mediante procesos de Notice of\nFunding Opportunity (NOFO), la fiscalizaci\u00f3n de dichos fondos desde su\notorgaci\u00f3n hasta su impacto real en los servicios a la ciudadan\u00eda, la identificaci\u00f3n de\ndeficiencias en su manejo y ejecuci\u00f3n.",
+  "title": "Para enmendar la Secci\u00f3n 5 de la Resoluci\u00f3n del Senado 429, seg\u00fan aprobada el 16 de abril de 2026, que ordena a la Comisi\u00f3n de Relaciones Federales y Viabilizaci\u00f3n del Mandato del Pueblo para la Soluci\u00f3n del Estatus del Senado de Puerto Rico, realizar una investigaci\u00f3n sobre la capacidad administrativa, t\u00e9cnica y fiscal del Gobierno de Puerto Rico para manejar y cumplir con los requisitos asociados a los fondos federales que recibe, incluyendo aquellos otorgados mediante procesos de Notice of Funding Opportunity (NOFO), la fiscalizaci\u00f3n de dichos fondos desde su otorgaci\u00f3n hasta su impacto real en los servicios a la ciudadan\u00eda y la identificaci\u00f3n de deficiencias en su manejo y ejecuci\u00f3n.",
   "from_organization": "~{\"classification\": \"upper\"}",
   "classification": [
     "resolution"
@@ -98,6 +98,17 @@
       "links": [
         {
           "url": "https://sutra.oslpr.org/SutraFilesGen/161553/votRS552.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "2026-06-22",
+      "classification": ""
+    },
+    {
+      "note": "Texto de Aprobaci\u00f3n Final en Senado",
+      "links": [
+        {
+          "url": "https://sutra.oslpr.org/SutraFilesGen/161553/rs0552a-26.pdf",
           "media_type": "application/pdf"
         }
       ],

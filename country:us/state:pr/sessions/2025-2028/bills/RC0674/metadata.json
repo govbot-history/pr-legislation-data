@@ -1,7 +1,7 @@
 {
   "legislative_session": "2025-2028",
   "identifier": "RC0674",
-  "title": "Para enmendar la Secci\u00f3n 3 de la R. de la C. 201, a los fines de extender el t\u00e9rmino de tiempo de la Comisi\u00f3n de Adultos Mayores y Bienestar Social de la C\u00e1mara de Representantes de Puerto Rico, para rendir su informe final; y para otros fines relacionados.",
+  "title": "Para enmendar la Secci\u00f3n 2 de la R. de la C. 201, aprobada el 11 de septiembre de 2025, a los fines de extender hasta que culmine la Vig\u00e9sima Asamblea Legislativa, el t\u00e9rmino concedido a la Comisi\u00f3n de Adultos Mayores y Bienestar Social de la C\u00e1mara de Representantes de Puerto Rico, para rendir su informe final; y para otros fines relacionados.",
   "from_organization": "~{\"classification\": \"upper\"}",
   "classification": [
     "resolution"
@@ -181,6 +181,17 @@
         }
       ],
       "date": "2026-07-07",
+      "classification": ""
+    },
+    {
+      "note": "Texto de Aprobaci\u00f3n Final en C\u00e1mara",
+      "links": [
+        {
+          "url": "https://sutra.oslpr.org/SutraFilesGen/160999/RC0674-ta.doc",
+          "media_type": "application/msword"
+        }
+      ],
+      "date": "2026-08-17",
       "classification": ""
     }
   ],

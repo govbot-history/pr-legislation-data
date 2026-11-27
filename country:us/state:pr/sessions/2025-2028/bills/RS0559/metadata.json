@@ -1,7 +1,7 @@
 {
   "legislative_session": "2025-2028",
   "identifier": "RS0559",
-  "title": "Para enmendar la Secci\u00f3n 3 de la Resoluci\u00f3n del Senado 497, seg\u00fan aprobada el 8 de junio\nde 2026, que le ordena a las Comisiones de Salud; y de Hacienda, Presupuesto y\nPROMESA del Senado de Puerto Rico a realizar un estudio sobre la viabilidad de\naumentar el salario a los profesionales de enfermer\u00edas tanto del sector p\u00fablico y\nprivado de Puerto Rico.",
+  "title": "Para enmendar la Secci\u00f3n 3 de la Resoluci\u00f3n del Senado 497, seg\u00fan aprobada el 8 de junio de 2026, que le ordena a las Comisiones de Salud; y de Hacienda, Presupuesto y PROMESA del Senado de Puerto Rico a realizar un estudio sobre la viabilidad de aumentar el salario a los profesionales de enfermer\u00edas tanto del sector p\u00fablico y privado de Puerto Rico.",
   "from_organization": "~{\"classification\": \"upper\"}",
   "classification": [
     "resolution"
@@ -98,6 +98,17 @@
       "links": [
         {
           "url": "https://sutra.oslpr.org/SutraFilesGen/161623/votRS559.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "2026-06-30",
+      "classification": ""
+    },
+    {
+      "note": "Texto de Aprobaci\u00f3n Final en Senado",
+      "links": [
+        {
+          "url": "https://sutra.oslpr.org/SutraFilesGen/161623/rs0559a-26.pdf",
           "media_type": "application/pdf"
         }
       ],

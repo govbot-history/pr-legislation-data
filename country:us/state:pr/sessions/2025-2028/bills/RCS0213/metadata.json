@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "RCS0213",
   "title": "Para designar con el nombre de \u201cCapit\u00e1n Jorge L. \u2018Borgie\u2019 Ramos Pe\u00f1a\u201d la Estaci\u00f3n de\nBomberos del Negociado del Cuerpo de Bomberos de Puerto Rico ubicada en el\nMunicipio de Arroyo; autorizar la instalaci\u00f3n de la rotulaci\u00f3n correspondiente y la\ncelebraci\u00f3n de las actividades protocolares relacionadas con dicha designaci\u00f3n; y\npara otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"lower\"}",
+  "from_organization": "~{\"classification\": \"upper\"}",
   "classification": [
     "resolution"
   ],

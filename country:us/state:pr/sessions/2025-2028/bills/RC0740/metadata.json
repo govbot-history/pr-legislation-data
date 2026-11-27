@@ -63,7 +63,19 @@
     }
   ],
   "related_bills": [],
-  "versions": [],
+  "versions": [
+    {
+      "note": "Radicado",
+      "links": [
+        {
+          "url": "https://sutra.oslpr.org/SutraFilesGen/161629/RC0740.doc",
+          "media_type": "application/msword"
+        }
+      ],
+      "date": "2026-06-29",
+      "classification": ""
+    }
+  ],
   "documents": [],
   "citations": [],
   "sources": [

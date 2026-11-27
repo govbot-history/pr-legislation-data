@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "PC0598",
   "title": "Para crear la \u201cLey de Tratamiento Alternativo para Reclusos en Instituciones Carcelarias\u201d a los fines de incluir como m\u00e9todo alterno de tratamiento la pr\u00e1ctica de atenci\u00f3n plena, siempre y cuando, cumplan con los criterios y necesidad m\u00e9dica justificada para dicho tipo de terapia a favor de reclusos dentro de las instituciones carcelarias de Puerto Rico; y para otros fines.",
-  "from_organization": "~{\"classification\": \"lower\"}",
+  "from_organization": "~{\"classification\": \"upper\"}",
   "classification": [
     "bill"
   ],

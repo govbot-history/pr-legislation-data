@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "RCC0090",
   "title": "Para ordenar al Departamento de Agricultura y a la Autoridad de Tierras proceder con la liberaci\u00f3n de las restricciones y las condiciones sobre preservaci\u00f3n e indivisi\u00f3n previamente impuestas y anotadas seg\u00fan dispuesto por la Ley N\u00fam. 107 de 3 de julio de 1974, seg\u00fan enmendada, del predio de terreno marcado con el n\u00famero siete (7) en el plano de subdivisi\u00f3n de la finca Algarrobo, sita en el Barrio Cuy\u00f3n de la jurisdicci\u00f3n municipal de Coamo, Puerto Rico y adquirida por don V\u00edctor Soto D\u00edaz y do\u00f1a Guillermina Torres, hoy fallecidos, a los fines de permitir la segregaci\u00f3n de esta finca a favor de sus hijos herederos.",
-  "from_organization": "~{\"classification\": \"lower\"}",
+  "from_organization": "~{\"classification\": \"upper\"}",
   "classification": [
     "resolution"
   ],

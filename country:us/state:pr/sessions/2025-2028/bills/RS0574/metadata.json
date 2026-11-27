@@ -1,7 +1,7 @@
 {
   "legislative_session": "2025-2028",
   "identifier": "RS0574",
-  "title": "Para ordenar a la Comisi\u00f3n de Educaci\u00f3n, Arte y Cultura conjuntamente con la Comisi\u00f3n\nde Gobierno a realizar una investigaci\u00f3n exhaustiva sobre el estado de las estructuras\nde la antigua Escuela Luis Mu\u00f1oz Mar\u00edn que formaban parte de la Escuela Superior\nOcupacional y T\u00e9cnica de Yauco; las razones por las cuales, a m\u00e1s de seis a\u00f1os de los\nterremotos de 2020, dichas estructuras no han sido demolidas; el estado de los fondos\nestatales y federales destinados a su reconstrucci\u00f3n; el impacto que esta situaci\u00f3n ha\ntenido sobre la comunidad escolar; y las acciones necesarias para garantizar\ninstalaciones seguras, adecuadas y permanentes para dicha instituci\u00f3n educativa; y\npara otros fines relacionados.",
+  "title": "Para ordenar a la Comisi\u00f3n de Gobierno; y a la Comisi\u00f3n de Educaci\u00f3n, Arte y Cultura\ndel Senado de Puerto Rico a realizar una investigaci\u00f3n exhaustiva sobre el estado de\nlas estructuras que componen la antigua Escuela Luis Mu\u00f1oz Mar\u00edn, las cuales\nformaban parte de la Escuela Superior Ocupacional y T\u00e9cnica de Yauco; las razones\npor las cuales, a m\u00e1s de seis (6) a\u00f1os de los terremotos de 2020, dichas estructuras\nno han sido demolidas o restauradas; el estado de los fondos estatales y federales\ndestinados a su reconstrucci\u00f3n; el impacto que esta situaci\u00f3n ha tenido sobre la\ncomunidad escolar; y las acciones necesarias para garantizar instalaciones seguras,\nadecuadas y permanentes para dicha instituci\u00f3n educativa.",
   "from_organization": "~{\"classification\": \"upper\"}",
   "classification": [
     "resolution"
@@ -202,6 +202,17 @@
       "links": [
         {
           "url": "https://sutra.oslpr.org/SutraFilesGen/161800/RS574vot.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "2026-09-17",
+      "classification": ""
+    },
+    {
+      "note": "Texto de Aprobaci\u00f3n Final en Senado",
+      "links": [
+        {
+          "url": "https://sutra.oslpr.org/SutraFilesGen/161800/rs0574a-26.pdf",
           "media_type": "application/pdf"
         }
       ],

@@ -1,7 +1,7 @@
 {
   "legislative_session": "2025-2028",
   "identifier": "RS0557",
-  "title": "Para enmendar la Secci\u00f3n 3 de la Resoluci\u00f3n del Senado 319, seg\u00fan enmendada por la R.\ndel S. 494 y aprobada el 4 de mayo de 2026, que le ordena a la Comisi\u00f3n de Salud\ndel Senado de Puerto Rico realizar una investigaci\u00f3n exhaustiva sobre el efecto e\nimpacto de la Ley N\u00fam. 42-2017, seg\u00fan enmendada, conocida como \u201cLey para\nManejar el Estudio, Desarrollo e Investigaci\u00f3n del Cannabis para la Innovaci\u00f3n,\nNormas Aplicables y L\u00edmites (\u201cLey MEDICINAL\u201d)\u201d, evaluando el cumplimiento\nde la Junta Reglamentadora del Cannabis Medicinal con los deberes que le impone\nla Ley, as\u00ed como la transparencia, efectividad y resultados del sistema de cannabis\nmedicinal en Puerto Rico en sus aspectos administrativos, regulatorios, cient\u00edficos\ny socioecon\u00f3micos, incluyendo su impacto en la creaci\u00f3n de empleos, la salud y\ncalidad de vida de los pacientes.",
+  "title": "Para enmendar la Secci\u00f3n 3 de la Resoluci\u00f3n del Senado 319, seg\u00fan enmendada por la R. del S. 494 y aprobada el 4 de mayo de 2026, que le ordena a la Comisi\u00f3n de Salud del Senado de Puerto Rico realizar una investigaci\u00f3n exhaustiva sobre el efecto e impacto de la Ley N\u00fam. 42-2017, seg\u00fan enmendada, conocida como \u201cLey para Manejar el Estudio, Desarrollo e Investigaci\u00f3n del Cannabis para la Innovaci\u00f3n, Normas Aplicables y L\u00edmites (\u201cLey MEDICINAL\u201d)\u201d, evaluando el cumplimiento de la Junta Reglamentadora del Cannabis Medicinal con los deberes que le impone la Ley, as\u00ed como la transparencia, efectividad y resultados del sistema de cannabis medicinal en Puerto Rico en sus aspectos administrativos, regulatorios, cient\u00edficos y socioecon\u00f3micos, incluyendo su impacto en la creaci\u00f3n de empleos, la salud y calidad de vida de los pacientes.",
   "from_organization": "~{\"classification\": \"upper\"}",
   "classification": [
     "resolution"
@@ -98,6 +98,17 @@
       "links": [
         {
           "url": "https://sutra.oslpr.org/SutraFilesGen/161621/votRS557.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "2026-06-30",
+      "classification": ""
+    },
+    {
+      "note": "Texto de Aprobaci\u00f3n Final en Senado",
+      "links": [
+        {
+          "url": "https://sutra.oslpr.org/SutraFilesGen/161621/rs0557a-26.pdf",
           "media_type": "application/pdf"
         }
       ],

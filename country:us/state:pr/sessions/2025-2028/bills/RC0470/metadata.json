@@ -2,7 +2,7 @@
   "legislative_session": "2025-2028",
   "identifier": "RC0470",
   "title": "Para ordenar a las comisiones de Salud; y de Turismo de la C\u00e1mara de Representantes de Puerto Rico realizar una investigaci\u00f3n exhaustiva dirigida a examinar el impacto de la prestaci\u00f3n de servicios m\u00e9dicos a visitantes no residentes en los centros hospitalarios y de salud de Puerto Rico, incluyendo el monto de los servicios prestados y no sufragados; evaluar los mecanismos disponibles para el cobro de servicios m\u00e9dicos facturados y no pagados as\u00ed como su efecto en la sostenibilidad financiera de las instituciones de salud; analizar la viabilidad de esquemas de seguro temporero para visitantes; examinar el alcance de las facultades regulatorias del Gobierno de Puerto Rico en materia de seguros y salud, en armon\u00eda con el ordenamiento federal aplicable; considerar otras alternativas de pol\u00edtica p\u00fablica dirigidas a atender el impacto econ\u00f3mico que la falta de pago por servicios m\u00e9dicos genera en el sistema de salud; y para otros fines relacionados.",
-  "from_organization": "~{\"classification\": \"lower\"}",
+  "from_organization": "~{\"classification\": \"upper\"}",
   "classification": [
     "resolution"
   ],

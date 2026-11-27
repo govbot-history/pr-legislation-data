@@ -1,7 +1,7 @@
 {
   "legislative_session": "2025-2028",
   "identifier": "RS0478",
-  "title": "Para ordenar a la Comisi\u00f3n de Seguridad P\u00fablica y Veteranos del Senado de Puerto Rico,\nrealizar una investigaci\u00f3n abarcadora sobre los equipos, el personal y el estado\nf\u00edsico de centros de operaciones de Manejo de Emergencias y Administraci\u00f3n de\nDesastres del Gobierno de Puerto Rico.",
+  "title": "Para ordenar a la Comisi\u00f3n de Seguridad P\u00fablica y Asuntos del Veterano del Senado de Puerto Rico, a realizar una investigaci\u00f3n abarcadora sobre los equipos, el personal y el estado f\u00edsico de los centros de operaciones del Negociado de Manejo de Emergencias y Administraci\u00f3n de Desastres del Gobierno de Puerto Rico.",
   "from_organization": "~{\"classification\": \"upper\"}",
   "classification": [
     "resolution"
@@ -202,6 +202,17 @@
       "links": [
         {
           "url": "https://sutra.oslpr.org/SutraFilesGen/160886/votRS478.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "2026-06-30",
+      "classification": ""
+    },
+    {
+      "note": "Texto de Aprobaci\u00f3n Final en Senado",
+      "links": [
+        {
+          "url": "https://sutra.oslpr.org/SutraFilesGen/160886/rs0478a-26.pdf",
           "media_type": "application/pdf"
         }
       ],

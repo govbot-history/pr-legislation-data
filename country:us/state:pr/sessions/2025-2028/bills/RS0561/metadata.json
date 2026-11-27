@@ -1,7 +1,7 @@
 {
   "legislative_session": "2025-2028",
   "identifier": "RS0561",
-  "title": "Para enmendar la Secci\u00f3n 3 de la R. del S. 238, enmendada por la R. del S. 510 seg\u00fan\naprobada el 21 de mayo de 2026, a los fines de extender el t\u00e9rmino de tiempo de la\nComisi\u00f3n de Transportaci\u00f3n, Telecomunicaciones, Servicios P\u00fablicos y Asuntos del\nConsumidor del Senado de Puerto Rico, para rendir su informe final; y para otros\nfines relacionados.",
+  "title": "Para enmendar la Secci\u00f3n 3 de la R. del S. 238, enmendada por la R. del S. 510 seg\u00fan aprobada el 21 de mayo de 2026, a los fines de extender el t\u00e9rmino de tiempo de la Comisi\u00f3n de Transportaci\u00f3n, Telecomunicaciones, Servicios P\u00fablicos y Asuntos del Consumidor del Senado de Puerto Rico, para rendir su informe final; y para otros fines relacionados.",
   "from_organization": "~{\"classification\": \"upper\"}",
   "classification": [
     "resolution"
@@ -98,6 +98,17 @@
       "links": [
         {
           "url": "https://sutra.oslpr.org/SutraFilesGen/161632/votRS561.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "2026-06-30",
+      "classification": ""
+    },
+    {
+      "note": "Texto de Aprobaci\u00f3n Final en Senado",
+      "links": [
+        {
+          "url": "https://sutra.oslpr.org/SutraFilesGen/161632/rs0561a-26.pdf",
           "media_type": "application/pdf"
         }
       ],
